@@ -1,5 +1,5 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-15T16:06:33Z · batch B00.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-15T16:06:35Z · batch B00.*
 
 ## Where things stand
 - Newest vault: [ENG-VAULT-B00-20261215-1606-272r.json](vault/ENG-VAULT-B00-20261215-1606-272r.json) · 272 rows in all
@@ -12,6 +12,7 @@ Done
 
 Next (my work, in order)
 - Batch 0: verify blueprint from SQP 2026-27; verify syllabus; seed; vault round-trip test; mine SQP 2026-27 + scheme.
+- B0 S2a constants of the 2026-27 sample paper
 - 118 received file(s) waiting to be mined.
 
 Optional (yours)

@@ -1,5 +1,5 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-15T16:06:41Z · batch B00.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-15T16:06:44Z · batch B00.*
 
 ## Where things stand
 - Newest vault: [ENG-VAULT-B00-20261215-1606-272r.json](vault/ENG-VAULT-B00-20261215-1606-272r.json) · 272 rows in all
@@ -15,6 +15,7 @@ Next (my work, in order)
 - B0 S2a constants of the 2026-27 sample paper
 - B0 S3 SQP2627-301 ledger with its BLUEPRINTS row
 - B0 S5 SQP2627-301 scheme
+- B0 YC year check of the sample paper's rows (Y§11, year 2027)
 - 118 received file(s) waiting to be mined.
 
 Optional (yours)

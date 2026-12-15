@@ -60,3 +60,12 @@ Every line below was written by eng_gate.py from the data, never typed.
 ## 2026-12-15T16:13:36Z | checkpoint | B0 S3 notes, queue Q-001 to Q-003, CONVENTIONS English rows (B00)
 - validate: 16/16 checks pass
 - pack: ENG-VAULT-B00-20261215-1613-354r.json
+
+## 2026-12-15T16:19:43Z | SQP2627-301 | S5 | GATE PASS
+- part files: STEP-AWARDS 108, ERRATA 1
+- merged 108 row(s) into l1/STEP-AWARDS.csv · now 108
+- merged 1 row(s) into l1/ERRATA.csv · now 7
+- validate after merge: 16/16 checks pass
+- double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
+- PROGRESS: line ticked
+- pack: ENG-VAULT-B00-20261215-1619-463r.json

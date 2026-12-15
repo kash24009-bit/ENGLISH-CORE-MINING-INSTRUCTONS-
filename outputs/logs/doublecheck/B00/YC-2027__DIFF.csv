@@ -1,0 +1,4 @@
+instance_id,field,part_value,check_value,detail,resolved
+SQP2627-301-Q06A,numbers,12 120 150,12,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+SQP2627-301-Q09B-I,numbers,1 2 3 4 5,,"only in the checker's reading: -; only in the vault: ['1', '2', '3', '4', '5']",vault right
+SQP2627-301-Q13A,step_marks,? | ? | ? | 5,5,scoring-line marks differ,vault right

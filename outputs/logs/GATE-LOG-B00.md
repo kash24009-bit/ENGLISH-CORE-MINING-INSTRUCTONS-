@@ -56,3 +56,7 @@ Every line below was written by eng_gate.py from the data, never typed.
 - status erratum ER-B00-006: NEW -> IN-PROGRESS
 - PROGRESS: line ticked
 - pack: ENG-VAULT-B00-20261215-1613-354r.json
+
+## 2026-12-15T16:13:36Z | checkpoint | B0 S3 notes, queue Q-001 to Q-003, CONVENTIONS English rows (B00)
+- validate: 16/16 checks pass
+- pack: ENG-VAULT-B00-20261215-1613-354r.json

@@ -4,3 +4,10 @@ Every line below was written by eng_gate.py from the data, never typed.
 ## 2026-12-15T16:02:57Z | checkpoint | Batch 0: seed (ENG-05, ENG-06), inventory, guards G1-G9 in the ENG-03 addendum
 - validate: 16/16 checks pass
 - pack: ENG-VAULT-B00-20261215-1602-267r.json
+
+## 2026-12-15T16:05:36Z | SYL-B00 | OTHER | GATE PASS
+- part files: ERRATA 3
+- merged 3 row(s) into l1/ERRATA.csv · now 3
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: ENG-VAULT-B00-20261215-1605-270r.json

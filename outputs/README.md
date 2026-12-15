@@ -1,5 +1,5 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-15T16:19:43Z · batch B00.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-15T16:19:45Z · batch B00.*
 
 ## Where things stand
 - Newest vault: [ENG-VAULT-B00-20261215-1619-463r.json](vault/ENG-VAULT-B00-20261215-1619-463r.json) · 463 rows in all

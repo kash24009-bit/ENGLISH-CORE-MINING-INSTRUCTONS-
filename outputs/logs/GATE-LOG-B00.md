@@ -38,3 +38,8 @@ Every line below was written by eng_gate.py from the data, never typed.
 - validate: 16/16 checks pass
 - PROGRESS: open line added
 - pack: ENG-VAULT-B00-20261215-1606-272r.json
+
+## 2026-12-15T16:06:50Z | checkpoint | B0 S2a: no constants printed (B-ENG 10; S1-B00 p1 image)
+- validate: 16/16 checks pass
+- PROGRESS: line ticked
+- pack: ENG-VAULT-B00-20261215-1606-272r.json

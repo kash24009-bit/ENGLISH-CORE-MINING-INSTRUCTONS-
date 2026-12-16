@@ -1,18 +1,17 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-16T08:18:25Z · batch B01.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-16T08:23:37Z · batch B01.*
 
 ## Where things stand
-- Newest vault: [ENG-VAULT-B01-20261216-0818-2203r.json](vault/ENG-VAULT-B01-20261216-0818-2203r.json) · 2203 rows in all
+- Newest vault: [ENG-VAULT-B01-20261216-0823-2327r.json](vault/ENG-VAULT-B01-20261216-0823-2327r.json) · 2327 rows in all
 - Checks: 16/16 pass
 
 Status - batch 1 · 1349 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
-- 2026: 3 file(s) fully mined
+- 2026: 4 file(s) fully mined
 
 Next (my work, in order)
-- Y2026 S5 scheme 1/2/1 (English Core\XII_301_MS_1-2-1-25-Mar.pdf)
 - Y2026 S5 scheme 1/2/2 (English Core\XII_301_MS_1-2-2-25-Mar.pdf)
 - Y2026 S5 scheme 1/2/3 (English Core\XII_301_MS_1-2-3-25-Mar.pdf)
 - Y2026 S5 scheme 1/3/1 (English Core\XII_301_MS_1-3-1_UNSIGNED.pdf)
@@ -20,7 +19,8 @@ Next (my work, in order)
 - Y2026 S5 scheme 1/3/3 (English Core\XII_301_MS_1-3-3_UNSIGNED.pdf)
 - Y2026 S5 scheme 1/4/1 (English Core\XII_301_MS_1-4-1_unsigned.pdf)
 - Y2026 S5 scheme 1/4/2 (English Core\XII_301_MS_1-4-2_unsigned.pdf)
-- 95 received file(s) waiting to be mined.
+- Y2026 S5 scheme 1/4/3 (English Core\XII_301_MS_1-4-3_unsigned.pdf)
+- 94 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -31,7 +31,7 @@ Optional (yours)
 | 2026-111 | 1/1/1 | MAIN | 71 | 71 | 0 | 2 | 0 | 121 |
 | 2026-112 | 1/1/2 | MAIN | 71 | 15 | 56 | 2 | 0 | 34 |
 | 2026-113 | 1/1/3 | MAIN | 71 | 14 | 57 | 2 | 0 | 34 |
-| 2026-121 | 1/2/1 | MAIN | 71 | 71 | 0 | 3 | 0 | 0 |
+| 2026-121 | 1/2/1 | MAIN | 71 | 71 | 0 | 3 | 0 | 123 |
 | 2026-122 | 1/2/2 | MAIN | 71 | 15 | 56 | 3 | 0 | 0 |
 | 2026-123 | 1/2/3 | MAIN | 71 | 13 | 58 | 3 | 0 | 0 |
 | 2026-131 | 1/3/1 | MAIN | 71 | 71 | 0 | 1 | 0 | 0 |

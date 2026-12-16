@@ -1,25 +1,25 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-15T17:10:56Z · batch B00.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-16T07:00:56Z · batch B01.*
 
 ## Where things stand
-- Newest vault: [ENG-VAULT-B00-20261215-1710-1017r.json](vault/ENG-VAULT-B00-20261215-1710-1017r.json) · 1017 rows in all
+- Newest vault: [ENG-VAULT-B01-20261216-0700-1100r.json](vault/ENG-VAULT-B01-20261216-0700-1100r.json) · 1100 rows in all
 - Checks: 16/16 pass
 
-Status - batch 0 · 497 question rows saved · years closed: none yet
+Status - batch 1 · 568 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
 
 Next (my work, in order)
 - Y2026 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2026 S4 siblings 1/1: 2026-112, 2026-113
+- Y2026 S4 siblings 1/1: 2026-112 done (B01: 71 rows = 56 shuffle + 15 new; 2 figures, 0 formulae; check-paper PASS 13/13, 80/80; SINGLE READ (her decision 2026-10-03; the year check covers it)), 2026-113
 - Y2026 S4 siblings 1/2: 2026-122, 2026-123
 - Y2026 S4 siblings 1/3: 2026-132, 2026-133
 - Y2026 S4 siblings 1/4: 2026-142, 2026-143
 - Y2026 S4 siblings 1/5: 2026-152, 2026-153
 - Y2026 S4 siblings 1/7: 2026C-172, 2026C-173
 - Y2026 S5 scheme 1/1/1 (English Core\XII-2-301-1-1_updated.pdf)
-- 110 received file(s) waiting to be mined.
+- 109 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -28,6 +28,7 @@ Optional (yours)
 | paper | code | exam | rows | new | shuffles | figures | formulae | scoring lines |
 |---|---|---|---|---|---|---|---|---|
 | 2026-111 | 1/1/1 | MAIN | 71 | 71 | 0 | 2 | 0 | 0 |
+| 2026-112 | 1/1/2 | MAIN | 71 | 15 | 56 | 2 | 0 | 0 |
 | 2026-121 | 1/2/1 | MAIN | 71 | 71 | 0 | 3 | 0 | 0 |
 | 2026-131 | 1/3/1 | MAIN | 71 | 71 | 0 | 1 | 0 | 0 |
 | 2026-141 | 1/4/1 | MAIN | 71 | 71 | 0 | 1 | 0 | 0 |
@@ -40,3 +41,4 @@ Optional (yours)
 
 ## Gate logs (every save, every double-read decision)
 - [GATE-LOG-B00.md](logs/GATE-LOG-B00.md)
+- [GATE-LOG-B01.md](logs/GATE-LOG-B01.md)

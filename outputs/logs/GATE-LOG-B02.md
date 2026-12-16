@@ -1,0 +1,11 @@
+# Gate log - batch B02
+Every line below was written by eng_gate.py from the data, never typed.
+
+## 2026-12-16T09:52:44Z | 2026-123 | S5 | GATE PASS
+- part files: STEP-AWARDS 33, ERRATA 1
+- merged 33 row(s) into l1/STEP-AWARDS.csv · now 488
+- merged 1 row(s) into l1/ERRATA.csv · now 88
+- validate after merge: 16/16 checks pass
+- double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
+- PROGRESS: line ticked
+- pack: ENG-VAULT-B02-20261216-0952-2397r.json

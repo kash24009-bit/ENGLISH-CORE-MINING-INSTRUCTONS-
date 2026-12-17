@@ -179,3 +179,16 @@ Every line below was written by eng_gate.py from the data, never typed.
 - status erratum ER-B03-105: NEW -> IN-PROGRESS
 - PROGRESS: line ticked
 - pack: ENG-VAULT-B03-20261217-0928-3732r.json
+
+## 2026-12-17T09:35:01Z | 2025C-1S1 | S3 | GATE PASS
+- part files: BLUEPRINTS 1, CASES 8, INSTANCES 71, FIGURES 1
+- merged 1 row(s) into l1/BLUEPRINTS.csv · now 26
+- merged 8 row(s) into l1/CASES.csv · now 208
+- merged 71 row(s) into l1/INSTANCES.csv · now 1847
+- merged 1 row(s) into l1/FIGURES.csv · now 46
+- check-paper: PASS · 2025C-1S1 · answer Q10 any 5, Q11 any 2; 13/13 questions · total 80/80
+- validate after merge: 16/16 checks pass
+- double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
+- status erratum ER-B03-106: NEW -> IN-PROGRESS
+- PROGRESS: line ticked
+- pack: ENG-VAULT-B03-20261217-0935-3814r.json

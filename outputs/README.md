@@ -1,18 +1,17 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-17T07:35:37Z · batch B03.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-17T07:40:30Z · batch B03.*
 
 ## Where things stand
-- Newest vault: [ENG-VAULT-B03-20261217-0735-2893r.json](vault/ENG-VAULT-B03-20261217-0735-2893r.json) · 2893 rows in all
+- Newest vault: [ENG-VAULT-B03-20261217-0740-2924r.json](vault/ENG-VAULT-B03-20261217-0740-2924r.json) · 2924 rows in all
 - Checks: 16/16 pass
 
 Status - batch 3 · 1349 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
-- 2026: 13 file(s) fully mined
+- 2026: 14 file(s) fully mined
 
 Next (my work, in order)
-- Y2026 S5 scheme 1/5/2 (English Core\XII_301_MS_1-5-2_unsigned.pdf)
 - Y2026 S5 scheme 1/5/3 (English Core\XII_301_MS_1-5-3_unsigned.pdf)
 - Y2026 S5 scheme 1/7/1 (ENGLISH_CORE\Eng_core_3.pdf)
 - Y2026 S5 scheme 1/7/2 (ENGLISH_CORE\Eng_Core_2.pdf)
@@ -20,7 +19,8 @@ Next (my work, in order)
 - Y2026 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (ENG-08 Y§11)
 - Y2026 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; ENG-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- 85 received file(s) waiting to be mined.
+- Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
+- 84 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -41,7 +41,7 @@ Optional (yours)
 | 2026-142 | 1/4/2 | MAIN | 71 | 12 | 59 | 1 | 0 | 30 |
 | 2026-143 | 1/4/3 | MAIN | 71 | 12 | 59 | 1 | 0 | 30 |
 | 2026-151 | 1/5/1 | MAIN | 71 | 71 | 0 | 2 | 0 | 121 |
-| 2026-152 | 1/5/2 | MAIN | 71 | 12 | 59 | 2 | 0 | 0 |
+| 2026-152 | 1/5/2 | MAIN | 71 | 12 | 59 | 2 | 0 | 30 |
 | 2026-153 | 1/5/3 | MAIN | 71 | 12 | 59 | 2 | 0 | 0 |
 | 2026C-171 | 1/7/1 | COMPT | 71 | 71 | 0 | 2 | 0 | 0 |
 | 2026C-172 | 1/7/2 | COMPT | 71 | 12 | 59 | 2 | 0 | 0 |

@@ -1,18 +1,17 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-17T07:24:08Z · batch B03.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-17T07:28:26Z · batch B03.*
 
 ## Where things stand
-- Newest vault: [ENG-VAULT-B03-20261217-0724-2740r.json](vault/ENG-VAULT-B03-20261217-0724-2740r.json) · 2740 rows in all
+- Newest vault: [ENG-VAULT-B03-20261217-0728-2771r.json](vault/ENG-VAULT-B03-20261217-0728-2771r.json) · 2771 rows in all
 - Checks: 16/16 pass
 
 Status - batch 3 · 1349 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
-- 2026: 11 file(s) fully mined
+- 2026: 12 file(s) fully mined
 
 Next (my work, in order)
-- Y2026 S5 scheme 1/4/3 (English Core\XII_301_MS_1-4-3_unsigned.pdf)
 - Y2026 S5 scheme 1/5/1 (English Core\XII_301_MS_1-5-1_unsigned.pdf)
 - Y2026 S5 scheme 1/5/2 (English Core\XII_301_MS_1-5-2_unsigned.pdf)
 - Y2026 S5 scheme 1/5/3 (English Core\XII_301_MS_1-5-3_unsigned.pdf)
@@ -20,7 +19,8 @@ Next (my work, in order)
 - Y2026 S5 scheme 1/7/2 (ENGLISH_CORE\Eng_Core_2.pdf)
 - Y2026 S5 scheme 1/7/3 (ENGLISH_CORE\Eng_core_1.pdf)
 - Y2026 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (ENG-08 Y§11)
-- 87 received file(s) waiting to be mined.
+- Y2026 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; ENG-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
+- 86 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -39,7 +39,7 @@ Optional (yours)
 | 2026-133 | 1/3/3 | MAIN | 71 | 12 | 59 | 1 | 0 | 30 |
 | 2026-141 | 1/4/1 | MAIN | 71 | 71 | 0 | 1 | 0 | 127 |
 | 2026-142 | 1/4/2 | MAIN | 71 | 12 | 59 | 1 | 0 | 30 |
-| 2026-143 | 1/4/3 | MAIN | 71 | 12 | 59 | 1 | 0 | 0 |
+| 2026-143 | 1/4/3 | MAIN | 71 | 12 | 59 | 1 | 0 | 30 |
 | 2026-151 | 1/5/1 | MAIN | 71 | 71 | 0 | 2 | 0 | 0 |
 | 2026-152 | 1/5/2 | MAIN | 71 | 12 | 59 | 2 | 0 | 0 |
 | 2026-153 | 1/5/3 | MAIN | 71 | 12 | 59 | 2 | 0 | 0 |

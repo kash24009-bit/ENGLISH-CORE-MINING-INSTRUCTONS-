@@ -96,3 +96,8 @@ Every line below was written by eng_gate.py from the data, never typed.
 - validate: 16/16 checks pass
 - PROGRESS: planned Y2025: 42 lines written from FILES
 - pack: ENG-VAULT-B03-20261217-0846-3234r.json
+
+## 2026-12-17T08:46:26Z | checkpoint | Y2025 S2a: no constants printed (B-ENG 10; S1-2025 p1 images)
+- validate: 16/16 checks pass
+- PROGRESS: line ticked
+- pack: ENG-VAULT-B03-20261217-0846-3234r.json

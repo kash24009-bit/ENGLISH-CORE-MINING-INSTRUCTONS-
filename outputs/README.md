@@ -1,11 +1,11 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-17T09:35:02Z · batch B03.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-17T09:40:37Z · batch B03.*
 
 ## Where things stand
-- Newest vault: [ENG-VAULT-B03-20261217-0935-3814r.json](vault/ENG-VAULT-B03-20261217-0935-3814r.json) · 3814 rows in all
+- Newest vault: [ENG-VAULT-B03-20261217-0940-3897r.json](vault/ENG-VAULT-B03-20261217-0940-3897r.json) · 3897 rows in all
 - Checks: 16/16 pass
 
-Status - batch 3 · 1847 question rows saved · years closed: none yet
+Status - batch 3 · 1919 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
@@ -16,11 +16,11 @@ Next (my work, in order)
 - Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2025 S4 siblings 1/1: 2025-112, 2025-113
+- Y2025 S4 siblings 1/1: 2025-112 done (B03: 72 rows = 61 shuffle + 11 new; 1 figures, 0 formulae; check-paper PASS 13/13, 80/80; SINGLE READ (her decision 2026-10-03; the year check covers it)), 2025-113
 - Y2025 S4 siblings 1/2: 2025-122, 2025-123
 - Y2025 S4 siblings 1/4: 2025-142, 2025-143
 - Y2025 S4 siblings 1/5: 2025-152, 2025-153
-- 73 received file(s) waiting to be mined.
+- 72 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -29,6 +29,7 @@ Optional (yours)
 | paper | code | exam | rows | new | shuffles | figures | formulae | scoring lines |
 |---|---|---|---|---|---|---|---|---|
 | 2025-111 | 1/1/1 | MAIN | 72 | 72 | 0 | 1 | 0 | 0 |
+| 2025-112 | 1/1/2 | MAIN | 72 | 11 | 61 | 1 | 0 | 0 |
 | 2025-121 | 1/2/1 | MAIN | 71 | 71 | 0 | 2 | 0 | 0 |
 | 2025-141 | 1/4/1 | MAIN | 71 | 71 | 0 | 2 | 0 | 0 |
 | 2025-151 | 1/5/1 | MAIN | 71 | 71 | 0 | 2 | 0 | 0 |

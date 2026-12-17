@@ -1,23 +1,22 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-17T07:57:05Z · batch B03.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-17T08:01:12Z · batch B03.*
 
 ## Where things stand
-- Newest vault: [ENG-VAULT-B03-20261217-0757-3112r.json](vault/ENG-VAULT-B03-20261217-0757-3112r.json) · 3112 rows in all
+- Newest vault: [ENG-VAULT-B03-20261217-0801-3143r.json](vault/ENG-VAULT-B03-20261217-0801-3143r.json) · 3143 rows in all
 - Checks: 16/16 pass
 
 Status - batch 3 · 1349 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
-- 2026: 17 file(s) fully mined
+- 2026: 18 file(s) fully mined
 
 Next (my work, in order)
-- Y2026 S5 scheme 1/7/3 (ENGLISH_CORE\Eng_core_1.pdf)
 - Y2026 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (ENG-08 Y§11)
 - Y2026 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; ENG-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- 81 received file(s) waiting to be mined.
+- 80 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -42,7 +41,7 @@ Optional (yours)
 | 2026-153 | 1/5/3 | MAIN | 71 | 12 | 59 | 2 | 0 | 31 |
 | 2026C-171 | 1/7/1 | COMPT | 71 | 71 | 0 | 2 | 0 | 124 |
 | 2026C-172 | 1/7/2 | COMPT | 71 | 12 | 59 | 2 | 0 | 30 |
-| 2026C-173 | 1/7/3 | COMPT | 71 | 12 | 59 | 2 | 0 | 0 |
+| 2026C-173 | 1/7/3 | COMPT | 71 | 12 | 59 | 2 | 0 | 30 |
 | SQP2627-301 |  | SQP | 71 | 71 | 0 | 1 | 0 | 108 |
 
 ## Reports

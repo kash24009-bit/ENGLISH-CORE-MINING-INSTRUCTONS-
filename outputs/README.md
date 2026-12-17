@@ -1,8 +1,8 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-17T08:31:52Z · batch B03.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-17T08:32:43Z · batch B03.*
 
 ## Where things stand
-- Newest vault: [ENG-VAULT-B03-20261217-0831-3149r.json](vault/ENG-VAULT-B03-20261217-0831-3149r.json) · 3149 rows in all
+- Newest vault: [ENG-VAULT-B03-20261217-0832-3149r.json](vault/ENG-VAULT-B03-20261217-0832-3149r.json) · 3149 rows in all
 - Checks: 16/16 pass
 
 Status - batch 3 · 1349 question rows saved · years closed: none yet
@@ -12,7 +12,6 @@ Done
 - 2026: 18 file(s) fully mined
 
 Next (my work, in order)
-- Y2026 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (ENG-08 Y§11)
 - Y2026 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; ENG-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
@@ -45,6 +44,7 @@ Optional (yours)
 | SQP2627-301 |  | SQP | 71 | 71 | 0 | 1 | 0 | 108 |
 
 ## Reports
+- [ENG-YEARCHECK-2026.md](reports/ENG-YEARCHECK-2026.md)
 - [ENG-YEARCHECK-2027.md](reports/ENG-YEARCHECK-2027.md)
 
 ## Gate logs (every save, every double-read decision)

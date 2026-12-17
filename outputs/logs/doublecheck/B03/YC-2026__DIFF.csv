@@ -1,0 +1,55 @@
+instance_id,field,part_value,check_value,detail,resolved
+2026-112-Q05B,numbers,112 14 2 2026 40025,120 14 150 40025,"only in the checker's reading: ['120', '150']; only in the vault: -",vault right
+2026-112-Q10-v,numbers,,40 50,"only in the checker's reading: ['40', '50']; only in the vault: -",vault right
+2026-112-Q10-vi,numbers,,40 50,"only in the checker's reading: ['40', '50']; only in the vault: -",vault right
+2026C-172-Q05B,numbers,17 172 2 2026,120 150,"only in the checker's reading: ['120', '150']; only in the vault: -",vault right
+2026C-172-Q10-iii,numbers,,40 50,"only in the checker's reading: ['40', '50']; only in the vault: -",vault right
+2026C-172-Q10-iv,numbers,,40 50,"only in the checker's reading: ['40', '50']; only in the vault: -",vault right
+2026-111-Q05B,numbers,111 2 2026,120 150,"only in the checker's reading: ['120', '150']; only in the vault: -",vault right
+2026-121-Q01-iii,options,A) body’s natural rhythms no longer align with external time cues. | B) brain stops producing hormones due to stress.,A) body's natural rhythms no longer align with external time cues. | B) brain stops producing hormones due to stress.,options differ at A,vault right
+2026-121-Q05B,numbers,121 2026 3 52,120 150 52,"only in the checker's reading: ['120', '150']; only in the vault: -",vault right
+2026-121-Q06B,numbers,,120 150,"only in the checker's reading: ['120', '150']; only in the vault: -",vault right
+2026-121-Q12B,numbers,,120 150,"only in the checker's reading: ['120', '150']; only in the vault: -",vault right
+2026C-173-Q04B,numbers,,50,only in the checker's reading: ['50']; only in the vault: -,vault right
+2026C-173-Q05B,numbers,173 2 2026,120 150,"only in the checker's reading: ['120', '150']; only in the vault: -",vault right
+2026-142-Q05B,numbers,1 142 2026,120 150,"only in the checker's reading: ['120', '150']; only in the vault: -",vault right
+2026-123-Q01-iii,options,A) body’s natural rhythms no longer align with external time cues. | B) brain stops producing hormones due to stress.,A) body's natural rhythms no longer align with external time cues. | B) brain stops producing hormones due to stress.,options differ at A,vault right
+2026-123-Q04B,numbers,,50,only in the checker's reading: ['50']; only in the vault: -,vault right
+2026-123-Q05B,numbers,123 2026 3,120 150,"only in the checker's reading: ['120', '150']; only in the vault: -",vault right
+2026-133-Q05B,numbers,1 133 14 2026 41,120 14 150,"only in the checker's reading: ['120', '150']; only in the vault: -",vault right
+2026-133-Q10-i,numbers,,40 50,"only in the checker's reading: ['40', '50']; only in the vault: -",vault right
+2026-122-Q01-iii,options,A) body’s natural rhythms no longer align with external time cues. | B) brain stops producing hormones due to stress.,A) body's natural rhythms no longer align with external time cues. | B) brain stops producing hormones due to stress.,options differ at A,vault right
+2026-122-Q05B,numbers,122 2026 27 3,120 150,"only in the checker's reading: ['120', '150']; only in the vault: -",vault right
+2026-122-Q10-iv,numbers,,40 50,"only in the checker's reading: ['40', '50']; only in the vault: -",vault right
+2026-151-Q05B,numbers,10 14 151 2 2026,120 150,"only in the checker's reading: ['120', '150']; only in the vault: -",vault right
+2026-151-Q09B-i,options,A) work appears diverse but has the same core interests | B) multitasks constantly to prove his worth | C) hides his real work behind his many hobbies | D) doesn’t enjoy working on too many things,A) work appears diverse but has the same core interests | B) multitasks constantly to prove his worth | C) hides his real work behind his many hobbies | D) doesn't enjoy working on too many things,options differ at D,vault right
+2026-151-Q10-iii,numbers,,40 50,"only in the checker's reading: ['40', '50']; only in the vault: -",vault right
+2026-151-Q10-iv,numbers,,40 50,"only in the checker's reading: ['40', '50']; only in the vault: -",vault right
+2026-141-Q05B,numbers,1 141 2026 51,120 150 51,"only in the checker's reading: ['120', '150']; only in the vault: -",vault right
+2026-153-Q04B,numbers,,50,only in the checker's reading: ['50']; only in the vault: -,vault right
+2026-153-Q05B,numbers,153 2 2026,120 150,"only in the checker's reading: ['120', '150']; only in the vault: -",vault right
+2026-153-Q10-ii,numbers,,40 50,"only in the checker's reading: ['40', '50']; only in the vault: -",vault right
+2026-113-Q04B,numbers,,50,only in the checker's reading: ['50']; only in the vault: -,vault right
+2026-113-Q05B,numbers,113 2 2026,120 150,"only in the checker's reading: ['120', '150']; only in the vault: -",vault right
+2026-113-Q10-iii,numbers,,40 50,"only in the checker's reading: ['40', '50']; only in the vault: -",vault right
+2026-143-Q05B,numbers,1 143 2026,120 150,"only in the checker's reading: ['120', '150']; only in the vault: -",vault right
+2026-143-Q10-ii,numbers,,40 50,"only in the checker's reading: ['40', '50']; only in the vault: -",vault right
+2026-152-Q03B,numbers,,50,only in the checker's reading: ['50']; only in the vault: -,vault right
+2026-152-Q05B,numbers,152 2 2026 2030,120 150,"only in the checker's reading: ['120', '150']; only in the vault: -",vault right
+2026-152-Q10-iv,numbers,,40 50,"only in the checker's reading: ['40', '50']; only in the vault: -",vault right
+2026-131-Q05B,numbers,1 131 2026,120 150,"only in the checker's reading: ['120', '150']; only in the vault: -",vault right
+2026-131-Q10-v,numbers,,40 50,"only in the checker's reading: ['40', '50']; only in the vault: -",vault right
+2026-132-Q05B,numbers,1 132 2026 26,120 150 26,"only in the checker's reading: ['120', '150']; only in the vault: -",vault right
+2026-132-Q10-ii,numbers,,40 50,"only in the checker's reading: ['40', '50']; only in the vault: -",vault right
+2026C-171-Q05B,numbers,171 2 2026 34 7,120 150 34,"only in the checker's reading: ['120', '150']; only in the vault: -",vault right
+2026C-171-Q09A-iii,options,A) technical problems at the studio. | B) the poet’s discomfort with the heat. | C) the Boss struggling to be heard. | D) a dramatic performance by the Boss.,A) technical problems at the studio. | B) the poet's discomfort with the heat. | C) the Boss struggling to be heard. | D) a dramatic performance by the Boss.,options differ at B,vault right
+2026C-171-Q10-ii,numbers,,40 50,"only in the checker's reading: ['40', '50']; only in the vault: -",vault right
+2026C-171-Q13B,numbers,,120 150,"only in the checker's reading: ['120', '150']; only in the vault: -",vault right
+2026-131-Q08A-iii,step_marks,1,,scoring-line marks differ,vault right
+2026-131-Q08A-iii,key,A,,answer keys differ,vault right
+2026-121-Q13B,step_marks,? | ? | ? | 3 | 2,3 | 2,scoring-line marks differ,vault right
+2026-121-Q08B-ii,numbers,,1894,results the checker read that are in no scoring line: ['1894'],vault right
+2026-131-Q07A-vi,key,A,,answer keys differ,vault right
+2026-131-Q13B,step_marks,? | ? | ? | 3 | 2,3 | 2,scoring-line marks differ,vault right
+2026C-171-Q07B-i,key,B,,answer keys differ,vault right
+2026C-171-Q09B-i,key,B,,answer keys differ,vault right

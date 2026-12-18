@@ -14,3 +14,10 @@ Every line below was written by eng_gate.py from the data, never typed.
 - status erratum ER-B04-001: NEW -> IN-PROGRESS
 - PROGRESS: line ticked
 - pack: ENG-VAULT-B04-20261218-1340-3980r.json
+
+## 2026-12-18T13:41:39Z | FIX-2 | OTHER | GATE PASS
+- part files: ERRATA 1
+- merged 1 row(s) into l1/ERRATA.csv · now 201
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: ENG-VAULT-B04-20261218-1341-3981r.json

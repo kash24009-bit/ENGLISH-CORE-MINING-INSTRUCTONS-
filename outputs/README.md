@@ -1,11 +1,11 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-18T14:17:33Z · batch B04.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-18T14:24:54Z · batch B04.*
 
 ## Where things stand
-- Newest vault: [ENG-VAULT-B04-20261218-1417-4396r.json](vault/ENG-VAULT-B04-20261218-1417-4396r.json) · 4396 rows in all
+- Newest vault: [ENG-VAULT-B04-20261218-1424-4479r.json](vault/ENG-VAULT-B04-20261218-1424-4479r.json) · 4479 rows in all
 - Checks: 16/16 pass
 
-Status - batch 4 · 2346 question rows saved · years closed: none yet
+Status - batch 4 · 2417 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
@@ -16,11 +16,11 @@ Next (my work, in order)
 - Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2025 S4 siblings 1/5: 2025-152 done (B04: 71 rows = 60 shuffle + 11 new; 2 figures, 0 formulae; check-paper PASS 13/13, 80/80; SINGLE READ (her decision 2026-10-03; the year check covers it)), 2025-153
 - Y2025 S4 siblings 1/6: 2025-162, 2025-163
 - Y2025 S4 siblings 1/7: 2025-172, 2025-173
 - Y2025 S4 siblings 1/S: 2025C-1S2, 2025C-1S3
-- 66 received file(s) waiting to be mined.
+- Y2025 S5 scheme 1/1/1 (XII_301_English Core_MS_Set_1_1_.pdf)
+- 65 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -39,6 +39,7 @@ Optional (yours)
 | 2025-143 | 1/4/3 | MAIN | 71 | 11 | 60 | 2 | 0 | 0 |
 | 2025-151 | 1/5/1 | MAIN | 71 | 71 | 0 | 2 | 0 | 0 |
 | 2025-152 | 1/5/2 | MAIN | 71 | 11 | 60 | 2 | 0 | 0 |
+| 2025-153 | 1/5/3 | MAIN | 71 | 11 | 60 | 2 | 0 | 0 |
 | 2025-161 | 1/6/1 | MAIN | 71 | 71 | 0 | 2 | 0 | 0 |
 | 2025-171 | 1/7/1 | MAIN | 71 | 71 | 0 | 2 | 0 | 0 |
 | 2025C-1S1 | 1/S/1 | COMPT | 71 | 71 | 0 | 1 | 0 | 0 |

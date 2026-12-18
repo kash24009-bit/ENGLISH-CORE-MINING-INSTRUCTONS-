@@ -1,8 +1,8 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-18T15:19:02Z · batch B04.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-18T15:25:14Z · batch B04.*
 
 ## Where things stand
-- Newest vault: [ENG-VAULT-B04-20261218-1519-5154r.json](vault/ENG-VAULT-B04-20261218-1519-5154r.json) · 5154 rows in all
+- Newest vault: [ENG-VAULT-B04-20261218-1525-5211r.json](vault/ENG-VAULT-B04-20261218-1525-5211r.json) · 5211 rows in all
 - Checks: 16/16 pass
 
 Status - batch 4 · 2843 question rows saved · years closed: none yet
@@ -10,18 +10,18 @@ Status - batch 4 · 2843 question rows saved · years closed: none yet
 Done
 - 2027: 1 file(s) fully mined
 - 2026: 18 file(s) fully mined
-- 2025: 2 file(s) fully mined
+- 2025: 3 file(s) fully mined
 
 Next (my work, in order)
 - Y2026 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; ENG-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2025 S5 scheme 1/1/3 (XII_301_English Core_MS_Set_1_3.pdf)
 - Y2025 S5 scheme 1/2/1 (XII_301_English Core_MS_Set 2_1.pdf)
 - Y2025 S5 scheme 1/2/2 (XII_301_English Core_MS_Set 2_2.pdf)
 - Y2025 S5 scheme 1/2/3 (XII_301_English Core_MS_Set 2_3.pdf)
 - Y2025 S5 scheme 1/4/1 (XII_301_English Core_MS_Set_4-1.pdf)
-- 57 received file(s) waiting to be mined.
+- Y2025 S5 scheme 1/4/2 (XII_301_English Core_MS_Set_4-2.pdf)
+- 56 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -31,7 +31,7 @@ Optional (yours)
 |---|---|---|---|---|---|---|---|---|
 | 2025-111 | 1/1/1 | MAIN | 72 | 72 | 0 | 1 | 0 | 124 |
 | 2025-112 | 1/1/2 | MAIN | 72 | 11 | 61 | 1 | 0 | 53 |
-| 2025-113 | 1/1/3 | MAIN | 72 | 11 | 61 | 1 | 0 | 0 |
+| 2025-113 | 1/1/3 | MAIN | 72 | 11 | 61 | 1 | 0 | 56 |
 | 2025-121 | 1/2/1 | MAIN | 71 | 71 | 0 | 2 | 0 | 0 |
 | 2025-122 | 1/2/2 | MAIN | 71 | 13 | 58 | 2 | 0 | 0 |
 | 2025-123 | 1/2/3 | MAIN | 71 | 13 | 58 | 2 | 0 | 0 |

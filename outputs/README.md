@@ -1,11 +1,11 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-18T15:02:44Z · batch B04.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-18T15:07:31Z · batch B04.*
 
 ## Where things stand
-- Newest vault: [ENG-VAULT-B04-20261218-1502-4893r.json](vault/ENG-VAULT-B04-20261218-1502-4893r.json) · 4893 rows in all
+- Newest vault: [ENG-VAULT-B04-20261218-1507-4975r.json](vault/ENG-VAULT-B04-20261218-1507-4975r.json) · 4975 rows in all
 - Checks: 16/16 pass
 
-Status - batch 4 · 2772 question rows saved · years closed: none yet
+Status - batch 4 · 2843 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
@@ -16,11 +16,11 @@ Next (my work, in order)
 - Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2025 S4 siblings 1/S: 2025C-1S2 done (B04: 71 rows = 60 shuffle + 11 new; 1 figures, 0 formulae; check-paper PASS 13/13, 80/80; SINGLE READ (her decision 2026-10-03; the year check covers it)), 2025C-1S3
 - Y2025 S5 scheme 1/1/1 (XII_301_English Core_MS_Set_1_1_.pdf)
 - Y2025 S5 scheme 1/1/2 (XII_301_English Core_MS_Set_1_2.pdf)
 - Y2025 S5 scheme 1/1/3 (XII_301_English Core_MS_Set_1_3.pdf)
-- 60 received file(s) waiting to be mined.
+- Y2025 S5 scheme 1/2/1 (XII_301_English Core_MS_Set 2_1.pdf)
+- 59 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -48,6 +48,7 @@ Optional (yours)
 | 2025-173 | 1/7/3 | MAIN | 71 | 11 | 60 | 2 | 0 | 0 |
 | 2025C-1S1 | 1/S/1 | COMPT | 71 | 71 | 0 | 1 | 0 | 0 |
 | 2025C-1S2 | 1/S/2 | COMPT | 71 | 11 | 60 | 1 | 0 | 0 |
+| 2025C-1S3 | 1/S/3 | COMPT | 71 | 11 | 60 | 1 | 0 | 0 |
 | 2026-111 | 1/1/1 | MAIN | 71 | 71 | 0 | 2 | 0 | 121 |
 | 2026-112 | 1/1/2 | MAIN | 71 | 15 | 56 | 2 | 0 | 34 |
 | 2026-113 | 1/1/3 | MAIN | 71 | 14 | 57 | 2 | 0 | 34 |

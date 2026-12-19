@@ -126,3 +126,12 @@ Every line below was written by eng_gate.py from the data, never typed.
 - double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
 - PROGRESS: line ticked
 - pack: ENG-VAULT-B05-20261219-1001-6463r.json
+
+## 2026-12-19T10:06:22Z | 2025C-1S3 | S5 | GATE PASS
+- part files: STEP-AWARDS 30, ERRATA 1
+- merged 30 row(s) into l1/STEP-AWARDS.csv · now 2720
+- merged 1 row(s) into l1/ERRATA.csv · now 234
+- validate after merge: 16/16 checks pass
+- double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
+- PROGRESS: line ticked
+- pack: ENG-VAULT-B05-20261219-1006-6494r.json

@@ -1,27 +1,27 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-19T06:04:22Z · batch B04.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-19T08:45:39Z · batch B05.*
 
 ## Where things stand
-- Newest vault: [ENG-VAULT-B04-20261219-0604-5486r.json](vault/ENG-VAULT-B04-20261219-0604-5486r.json) · 5486 rows in all
+- Newest vault: [ENG-VAULT-B05-20261219-0845-5605r.json](vault/ENG-VAULT-B05-20261219-0845-5605r.json) · 5605 rows in all
 - Checks: 16/16 pass
 
-Status - batch 4 · 2843 question rows saved · years closed: none yet
+Status - batch 5 · 2843 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
 - 2026: 18 file(s) fully mined
-- 2025: 6 file(s) fully mined
+- 2025: 7 file(s) fully mined
 
 Next (my work, in order)
 - Y2026 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; ENG-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2025 S5 scheme 1/4/1 (XII_301_English Core_MS_Set_4-1.pdf)
 - Y2025 S5 scheme 1/4/2 (XII_301_English Core_MS_Set_4-2.pdf)
 - Y2025 S5 scheme 1/4/3 (XII_301_English Core_MS_Set_4-3.pdf)
 - Y2025 S5 scheme 1/5/1 (XII_301_English Core_MS_Set 5_1.pdf)
 - Y2025 S5 scheme 1/5/2 (XII_301_English Core_MS_Set 5_2.pdf)
-- 53 received file(s) waiting to be mined.
+- Y2025 S5 scheme 1/5/3 (XII_301_English Core_MS_Set 5_3.pdf)
+- 52 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -35,7 +35,7 @@ Optional (yours)
 | 2025-121 | 1/2/1 | MAIN | 71 | 71 | 0 | 2 | 0 | 133 |
 | 2025-122 | 1/2/2 | MAIN | 71 | 13 | 58 | 2 | 0 | 64 |
 | 2025-123 | 1/2/3 | MAIN | 71 | 13 | 58 | 2 | 0 | 75 |
-| 2025-141 | 1/4/1 | MAIN | 71 | 71 | 0 | 2 | 0 | 0 |
+| 2025-141 | 1/4/1 | MAIN | 71 | 71 | 0 | 2 | 0 | 118 |
 | 2025-142 | 1/4/2 | MAIN | 71 | 11 | 60 | 2 | 0 | 0 |
 | 2025-143 | 1/4/3 | MAIN | 71 | 11 | 60 | 2 | 0 | 0 |
 | 2025-151 | 1/5/1 | MAIN | 71 | 71 | 0 | 2 | 0 | 0 |
@@ -80,3 +80,4 @@ Optional (yours)
 - [GATE-LOG-B02.md](logs/GATE-LOG-B02.md)
 - [GATE-LOG-B03.md](logs/GATE-LOG-B03.md)
 - [GATE-LOG-B04.md](logs/GATE-LOG-B04.md)
+- [GATE-LOG-B05.md](logs/GATE-LOG-B05.md)

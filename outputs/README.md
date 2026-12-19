@@ -1,8 +1,8 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-19T09:31:47Z · batch B05.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-19T09:38:45Z · batch B05.*
 
 ## Where things stand
-- Newest vault: [ENG-VAULT-B05-20261219-0931-6100r.json](vault/ENG-VAULT-B05-20261219-0931-6100r.json) · 6100 rows in all
+- Newest vault: [ENG-VAULT-B05-20261219-0938-6230r.json](vault/ENG-VAULT-B05-20261219-0938-6230r.json) · 6230 rows in all
 - Checks: 16/16 pass
 
 Status - batch 5 · 2843 question rows saved · years closed: none yet
@@ -10,18 +10,18 @@ Status - batch 5 · 2843 question rows saved · years closed: none yet
 Done
 - 2027: 1 file(s) fully mined
 - 2026: 18 file(s) fully mined
-- 2025: 15 file(s) fully mined
+- 2025: 16 file(s) fully mined
 
 Next (my work, in order)
 - Y2026 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; ENG-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2025 S5 scheme 1/7/1 (XII_301_English Core_MS_Set 7_1.pdf)
 - Y2025 S5 scheme 1/7/2 (XII_301_English Core_MS_Set_7_2.pdf)
 - Y2025 S5 scheme 1/7/3 (XII_301_English Core_MS_Set 7_3.pdf)
 - Y2025 S5 scheme 1/S/1 (XII_301_MS_1.pdf)
 - Y2025 S5 scheme 1/S/2 (XII_301_MS_2.pdf)
-- 44 received file(s) waiting to be mined.
+- Y2025 S5 scheme 1/S/3 (XII_301_MS_3.pdf)
+- 43 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -44,7 +44,7 @@ Optional (yours)
 | 2025-161 | 1/6/1 | MAIN | 71 | 71 | 0 | 2 | 0 | 136 |
 | 2025-162 | 1/6/2 | MAIN | 71 | 11 | 60 | 2 | 0 | 30 |
 | 2025-163 | 1/6/3 | MAIN | 71 | 11 | 60 | 2 | 0 | 30 |
-| 2025-171 | 1/7/1 | MAIN | 71 | 71 | 0 | 2 | 0 | 0 |
+| 2025-171 | 1/7/1 | MAIN | 71 | 71 | 0 | 2 | 0 | 129 |
 | 2025-172 | 1/7/2 | MAIN | 71 | 11 | 60 | 2 | 0 | 0 |
 | 2025-173 | 1/7/3 | MAIN | 71 | 11 | 60 | 2 | 0 | 0 |
 | 2025C-1S1 | 1/S/1 | COMPT | 71 | 71 | 0 | 1 | 0 | 0 |

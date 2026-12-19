@@ -246,3 +246,7 @@ Every line below was written by eng_gate.py from the data, never typed.
 - double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
 - PROGRESS: line ticked
 - pack: ENG-VAULT-B04-20261218-1547-5486r.json
+
+## 2026-12-19T06:04:21Z | checkpoint | B04 usage stop: helper scripts saved to outputs/tools/b01-helpers
+- validate: 16/16 checks pass
+- pack: ENG-VAULT-B04-20261219-0604-5486r.json

@@ -1,8 +1,8 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-21T09:36:44Z · batch B07.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-21T09:41:57Z · batch B07.*
 
 ## Where things stand
-- Newest vault: [ENG-VAULT-B07-20261221-0936-8838r.json](vault/ENG-VAULT-B07-20261221-0936-8838r.json) · 8838 rows in all
+- Newest vault: [ENG-VAULT-B07-20261221-0941-8983r.json](vault/ENG-VAULT-B07-20261221-0941-8983r.json) · 8983 rows in all
 - Checks: 16/16 pass
 
 Status - batch 7 · 4103 question rows saved · years closed: none yet
@@ -11,7 +11,7 @@ Done
 - 2027: 1 file(s) fully mined
 - 2026: 18 file(s) fully mined
 - 2025: 21 file(s) fully mined
-- 2024: 9 file(s) fully mined
+- 2024: 10 file(s) fully mined
 
 Next (my work, in order)
 - Y2026 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; ENG-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
@@ -20,9 +20,9 @@ Next (my work, in order)
 - Y2025 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; ENG-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2024 S5 scheme 1/4/1 (XII_301_1_4_1_MS_unsigned (1).pdf)
 - Y2024 S5 scheme 1/4/2 (XII_301_1_4_2_MS_unsigned (1).pdf)
-- 11 received file(s) waiting to be mined.
+- Y2024 S5 scheme 1/4/3 (XII_301_1_4_3_MS_unsigned (1).pdf)
+- 10 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -39,7 +39,7 @@ Optional (yours)
 | 2024-131 | 1/3/1 | MAIN | 70 | 70 | 0 | 1 | 0 | 142 |
 | 2024-132 | 1/3/2 | MAIN | 70 | 11 | 59 | 1 | 0 | 45 |
 | 2024-133 | 1/3/3 | MAIN | 70 | 12 | 58 | 1 | 0 | 61 |
-| 2024-141 | 1/4/1 | MAIN | 70 | 70 | 0 | 1 | 0 | 0 |
+| 2024-141 | 1/4/1 | MAIN | 70 | 70 | 0 | 1 | 0 | 144 |
 | 2024-142 | 1/4/2 | MAIN | 70 | 10 | 60 | 1 | 0 | 0 |
 | 2024-143 | 1/4/3 | MAIN | 70 | 12 | 58 | 1 | 0 | 0 |
 | 2024-151 | 1/5/1 | MAIN | 70 | 70 | 0 | 1 | 0 | 0 |

@@ -1,0 +1,73 @@
+instance_id,field,part_value,check_value,detail,resolved
+2025-162-Q04A,numbers,50,,only in the checker's reading: -; only in the vault: ['50'],vault right
+2025-162-Q05B,numbers,162 2 2025 3 76,3 5 76,only in the checker's reading: ['5']; only in the vault: -,vault right
+2025-162-Q07B-v,options,"ARSET: A) Both the assertion and the reason are true. | B) The assertion is true, but the reason is false. | C) Both the assertion and the reason are false. | D) Both the assertion and the reason are true, but the reason is not the correct explanation of the assertion.","A) Both the assertion and the reason are true and the reason is the correct explanation of the assertion. | B) Both the assertion and the reason are true, but the reason is not the correct explanation of the assertion. | C) The assertion is true, but the reason is false. | D) The assertion is false, but the reason is true.","options differ at A, B, C, D",vault right
+2025-113-Q06A,numbers,120 150,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2025-113-Q07B-iv,options,"ARSET: A) Both the Assertion and Reason are true, but the Reason is not the correct explanation. | B) Both the Assertion and Reason are true, but the Reason is correct explanation of the Assertion. | C) The Assertion is true, but the Reason is false. | D) The Assertion is false, but the Reason is true.","A) Both the Assertion and Reason are true, and the Reason is the correct explanation of the Assertion. | B) Both the Assertion and Reason are true, and the Reason is not the correct explanation of the Assertion. | C) The Assertion is false, but the Reason is true. | D) The Assertion is true, but the Reason is false.","options differ at A, B, C, D",vault right
+2025-151-Q02-i,numbers,,1.5 2 3 3.5 32 54 68 72,"only in the checker's reading: ['1.5', '2', '3', '3.5', '32', '54', '68', '72']; only in the vault: -",vault right
+2025-151-Q02-i,figure_values,,1 1.5 2 3 3.5 32 4 54 68 72,"only in the checker's reading: ['1', '1.5', '2', '3', '3.5', '32', '4', '54', '68', '72']; only in the vault: -",vault right
+2025-151-Q05B,numbers,151 2 2025 57,5 57,only in the checker's reading: ['5']; only in the vault: -,vault right
+2025-153-Q04B,numbers,50,,only in the checker's reading: -; only in the vault: ['50'],vault right
+2025-153-Q05A,numbers,120 150 21,21,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2025-153-Q05B,numbers,153 2 2025 23 81,23 5 81,only in the checker's reading: ['5']; only in the vault: -,vault right
+2025-123-Q07B-iii,options,"ARSET: A) Both the Assertion and the Reason are true and the Reason is the correct explanation. | B) Both the Assertion and the Reason are true, but the Reason is not the correct explanation of the Assertion. | C) The Assertion is true, but the Reason is false. | D) The Assertion is false, but the Reason is true.","A) Both the Assertion and the Reason are true, and the Reason is the correct explanation of the Assertion. | B) Both the Assertion and the Reason are true, but the Reason is not the correct explanation of the Assertion. | C) The Assertion is true, but the Reason is false. | D) The Assertion is false, but the Reason is true.",options differ at A,vault right
+2025-123-Q13A,numbers,120 150,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2025-161-Q05B,numbers,161 2 2025 23 46 7,23 46 5 7,only in the checker's reading: ['5']; only in the vault: -,vault right
+2025-161-Q07B-v,options,"ARSET: A) Both the assertion and the reason are true. | B) The assertion is true, but the reason is false. | C) Both the assertion and the reason are false. | D) Both the assertion and the reason are true, but the reason is not the correct explanation of the assertion.","A) Both the assertion and the reason are true and the reason is the correct explanation of the assertion. | B) Both the assertion and the reason are true, but the reason is not the correct explanation of the assertion. | C) The assertion is true, but the reason is false. | D) The assertion is false, but the reason is true.","options differ at A, B, C, D",vault right
+2025-161-Q08A-i,numbers,,500,only in the checker's reading: ['500']; only in the vault: -,vault right
+2025-111-Q02-iv-1,numbers,1 3,3,only in the checker's reading: -; only in the vault: ['1'],vault right
+2025-111-Q07B-iv,options,"ARSET: A) Both the Assertion and Reason are true, but the Reason is not the correct explanation. | B) Both the Assertion and Reason are true, but the Reason is correct explanation of the Assertion. | C) The Assertion is true, but the Reason is false. | D) The Assertion is false, but the Reason is true.","A) Both the Assertion and Reason are true, and the Reason is the correct explanation of the Assertion. | B) Both the Assertion and Reason are true, and the Reason is not the correct explanation of the Assertion. | C) The Assertion is false, but the Reason is true. | D) The Assertion is true, but the Reason is false.","options differ at A, B, C, D",vault right
+2025-111-Q13A,numbers,120 150,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2025-152-Q05B,numbers,152 18 2 2025,18 4 5,"only in the checker's reading: ['4', '5']; only in the vault: -",vault right
+2025-173-Q05B,numbers,173 2 2025 37 47,37 47 5,only in the checker's reading: ['5']; only in the vault: -,vault right
+2025-173-Q07B-v,options,"ARSET: A) Both the assertion and the reason are true, but the reason is not the correct explanation of the assertion. | B) Both the assertion and the reason are true, and the reason is the correct explanation of the assertion. | C) The assertion is true, but the reason is false. | D) The assertion is false, but the reason is true.","A) Both the assertion and the reason are true, and the reason is the correct explanation of the assertion. | B) Both the assertion and the reason are true, but the reason is not the correct explanation of the assertion. | C) The assertion is true, but the reason is false. | D) The assertion is false, but the reason is true.","options differ at A, B",vault right
+2025C-1S3-Q03A,numbers,50,,only in the checker's reading: -; only in the vault: ['50'],vault right
+2025C-1S3-Q05B,numbers,-1 1 2 2025 483,2 3 483,only in the checker's reading: ['3']; only in the vault: -,vault right
+2025C-1S3-Q09B-i,numbers,,22 50,"only in the checker's reading: ['22', '50']; only in the vault: -",vault right
+2025-121-Q06A,numbers,120 150,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2025-121-Q07B-iii,options,"ARSET: A) Both the Assertion and the Reason are true and the Reason is the correct explanation. | B) Both the Assertion and the Reason are true, but the Reason is not the correct explanation of the Assertion. | C) The Assertion is true, but the Reason is false. | D) The Assertion is false, but the Reason is true.","A) Both the Assertion and the Reason are true, and the Reason is the correct explanation of the Assertion. | B) Both the Assertion and the Reason are true, but the Reason is not the correct explanation of the Assertion. | C) The Assertion is true, but the Reason is false. | D) The Assertion is false, but the Reason is true.",options differ at A,vault right
+2025-121-Q13A,numbers,120 150,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2025-172-Q05B,numbers,172 2 2025 76,5 76,only in the checker's reading: ['5']; only in the vault: -,vault right
+2025-172-Q06A,numbers,120 150,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2025-172-Q07B-v,options,"ARSET: A) Both the assertion and the reason are true, but the reason is not the correct explanation of the assertion. | B) Both the assertion and the reason are true, and the reason is the correct explanation of the assertion. | C) The assertion is true, but the reason is false. | D) The assertion is false, but the reason is true.","A) Both the assertion and the reason are true, and the reason is the correct explanation of the assertion. | B) Both the assertion and the reason are true, but the reason is not the correct explanation of the assertion. | C) The assertion is true, but the reason is false. | D) The assertion is false, but the reason is true.","options differ at A, B",vault right
+2025-171-Q04A,numbers,50,,only in the checker's reading: -; only in the vault: ['50'],vault right
+2025-171-Q05A,numbers,120 150 5,5,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2025-171-Q05B,numbers,14 171 2 2025 375,10 14 375 6,"only in the checker's reading: ['10', '6']; only in the vault: -",vault right
+2025-171-Q06A,numbers,120 150,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2025-171-Q07B-v,options,"ARSET: A) Both the assertion and the reason are true, but the reason is not the correct explanation of the assertion. | B) Both the assertion and the reason are true, and the reason is the correct explanation of the assertion. | C) The assertion is true, but the reason is false. | D) The assertion is false, but the reason is true.","A) Both the assertion and the reason are true, and the reason is the correct explanation of the assertion. | B) Both the assertion and the reason are true, but the reason is not the correct explanation of the assertion. | C) The assertion is true, but the reason is false. | D) The assertion is false, but the reason is true.","options differ at A, B",vault right
+2025-163-Q07B-v,options,"ARSET: A) Both the assertion and the reason are true. | B) The assertion is true, but the reason is false. | C) Both the assertion and the reason are false. | D) Both the assertion and the reason are true, but the reason is not the correct explanation of the assertion.","A) Both the assertion and the reason are true and the reason is the correct explanation of the assertion. | B) Both the assertion and the reason are true, but the reason is not the correct explanation of the assertion. | C) The assertion is true, but the reason is false. | D) The assertion is false, but the reason is true.","options differ at A, B, C, D",vault right
+2025-141-Q05A,numbers,120 141 150 17 2 2025 49,17 2 49,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2025-141-Q06A,numbers,120 150,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2025-112-Q07B-iv,options,"ARSET: A) Both the Assertion and Reason are true, but the Reason is not the correct explanation. | B) Both the Assertion and Reason are true, but the Reason is correct explanation of the Assertion. | C) The Assertion is true, but the Reason is false. | D) The Assertion is false, but the Reason is true.","A) Both the Assertion and Reason are true, and the Reason is the correct explanation of the Assertion. | B) Both the Assertion and Reason are true, and the Reason is not the correct explanation of the Assertion. | C) The Assertion is false, but the Reason is true. | D) The Assertion is true, but the Reason is false.","options differ at A, B, C, D",vault right
+2025-142-Q05A,numbers,12 120 142 150 2 2025 40,12 2 40,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2025-122-Q05A,numbers,120 122 150 2 2025 42,2 42,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2025-122-Q07B-iii,options,"ARSET: A) Both the Assertion and the Reason are true and the Reason is the correct explanation. | B) Both the Assertion and the Reason are true, but the Reason is not the correct explanation of the Assertion. | C) The Assertion is true, but the Reason is false. | D) The Assertion is false, but the Reason is true.","A) Both the Assertion and the Reason are true, and the Reason is the correct explanation of the Assertion. | B) Both the Assertion and the Reason are true, but the Reason is not the correct explanation of the Assertion. | C) The Assertion is true, but the Reason is false. | D) The Assertion is false, but the Reason is true.",options differ at A,vault right
+2025-143-Q05A,numbers,120 143 150 2 2025 46 7,3 46 7,"only in the checker's reading: ['3']; only in the vault: ['120', '150']",vault right
+2025C-1S1-Q02-v,numbers,40,,only in the checker's reading: -; only in the vault: ['40'],vault right
+2025C-1S1-Q05B,numbers,-1 1 100 2 2025 45,100 2 45 5,only in the checker's reading: ['5']; only in the vault: -,vault right
+2025C-1S1-Q09B-i,numbers,,22 50,"only in the checker's reading: ['22', '50']; only in the vault: -",vault right
+2025C-1S2-Q03A,numbers,50,,only in the checker's reading: -; only in the vault: ['50'],vault right
+2025C-1S2-Q05B,numbers,-1 1 15 2025,1 15 3,only in the checker's reading: ['3']; only in the vault: -,vault right
+2025C-1S2-Q09B-i,numbers,,22 50,"only in the checker's reading: ['22', '50']; only in the vault: -",vault right
+2025-112-Q11-i,step_marks,1 | 1,2,scoring-line marks differ,vault right
+2025-113-Q13B,step_marks,? | ? | ? | 3 | 2,3 | 2,scoring-line marks differ,vault right
+2025-113-Q11-iii,step_marks,1 | 1,2,scoring-line marks differ,vault right
+2025-121-Q10-i,step_marks,1 | 1,2,scoring-line marks differ,vault right
+2025-121-Q11-ii,step_marks,1 | 1,2,scoring-line marks differ,vault right
+2025-121-Q08A-i,key,A,,answer keys differ,vault right
+2025-123-Q08A-iv,key,A,,answer keys differ,vault right
+2025-141-Q08A-i,key,A,,answer keys differ,vault right
+2025-141-Q08A-iv,key,B,,answer keys differ,vault right
+2025-141-Q10-v,step_marks,1 | 1,2,scoring-line marks differ,vault right
+2025-142-Q13B,step_marks,? | ? | ? | 3 | 2,3 | 2,scoring-line marks differ,vault right
+2025-143-Q11-ii,step_marks,1 | 1,2,scoring-line marks differ,vault right
+2025-151-Q13B,step_marks,? | ? | ? | 3 | 2,3 | 2,scoring-line marks differ,vault right
+2025-151-Q10-ii,step_marks,1 | 1,2,scoring-line marks differ,vault right
+2025-153-Q11-ii,step_marks,1 | 1,2,scoring-line marks differ,vault right
+2025-161-Q11-iii,step_marks,1 | 1,2,scoring-line marks differ,vault right
+2025-162-Q11-iii,step_marks,1 | 1,2,scoring-line marks differ,vault right
+2025-171-Q01-i,key,A,,answer keys differ,vault right
+2025-171-Q07B-i,key,A,,answer keys differ,vault right
+2025C-1S1-Q13B,step_marks,? | ? | ? | 3 | 2,3 | 2,scoring-line marks differ,vault right
+2025C-1S1-Q08B-iv,key,B,,answer keys differ,vault right
+2025C-1S1-Q12B,step_marks,? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | 3 | 2,3 | 2,scoring-line marks differ,vault right

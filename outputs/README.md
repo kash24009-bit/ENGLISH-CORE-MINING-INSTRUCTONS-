@@ -1,11 +1,11 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-19T10:59:32Z · batch B05.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-21T04:46:43Z · batch B06.*
 
 ## Where things stand
-- Newest vault: [ENG-VAULT-B05-20261219-1059-6494r.json](vault/ENG-VAULT-B05-20261219-1059-6494r.json) · 6494 rows in all
+- Newest vault: [ENG-VAULT-B06-20261221-0446-6494r.json](vault/ENG-VAULT-B06-20261221-0446-6494r.json) · 6494 rows in all
 - Checks: 16/16 pass
 
-Status - batch 5 · 2843 question rows saved · years closed: none yet
+Status - batch 6 · 2843 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
@@ -16,7 +16,6 @@ Next (my work, in order)
 - Y2026 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; ENG-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2025 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (ENG-08 Y§11)
 - Y2025 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; ENG-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
@@ -70,6 +69,7 @@ Optional (yours)
 | SQP2627-301 |  | SQP | 71 | 71 | 0 | 1 | 0 | 108 |
 
 ## Reports
+- [ENG-YEARCHECK-2025.md](reports/ENG-YEARCHECK-2025.md)
 - [ENG-YEARCHECK-2026.md](reports/ENG-YEARCHECK-2026.md)
 - [ENG-YEARCHECK-2027.md](reports/ENG-YEARCHECK-2027.md)
 
@@ -80,3 +80,4 @@ Optional (yours)
 - [GATE-LOG-B03.md](logs/GATE-LOG-B03.md)
 - [GATE-LOG-B04.md](logs/GATE-LOG-B04.md)
 - [GATE-LOG-B05.md](logs/GATE-LOG-B05.md)
+- [GATE-LOG-B06.md](logs/GATE-LOG-B06.md)

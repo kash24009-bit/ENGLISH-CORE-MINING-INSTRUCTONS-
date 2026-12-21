@@ -1,8 +1,8 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-21T08:45:57Z · batch B07.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-21T08:46:04Z · batch B07.*
 
 ## Where things stand
-- Newest vault: [ENG-VAULT-B07-20261221-0845-8025r.json](vault/ENG-VAULT-B07-20261221-0845-8025r.json) · 8025 rows in all
+- Newest vault: [ENG-VAULT-B07-20261221-0846-8025r.json](vault/ENG-VAULT-B07-20261221-0846-8025r.json) · 8025 rows in all
 - Checks: 16/16 pass
 
 Status - batch 7 · 4103 question rows saved · years closed: none yet
@@ -19,8 +19,8 @@ Next (my work, in order)
 - Y2025 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; ENG-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2024 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
 - Y2024 S5 scheme 1/1/1 (XII_301_1_1_1_MS_unsigned (1).pdf)
+- Y2024 S5 scheme 1/1/2 (XII_301_1_1_2_MS_unsigned (1).pdf)
 - 20 received file(s) waiting to be mined.
 
 Optional (yours)

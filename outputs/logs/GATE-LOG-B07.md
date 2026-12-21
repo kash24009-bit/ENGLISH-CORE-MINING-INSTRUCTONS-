@@ -1,0 +1,16 @@
+# Gate log - batch B07
+Every line below was written by eng_gate.py from the data, never typed.
+
+## 2026-12-21T08:39:28Z | 2024C-1S2 | S4 | GATE PASS
+- part files: BLUEPRINTS 1, CASES 8, INSTANCES 70, FIGURES 1, FORMULAE 0
+- merged 1 row(s) into l1/BLUEPRINTS.csv · now 57
+- merged 8 row(s) into l1/CASES.csv · now 456
+- merged 70 row(s) into l1/INSTANCES.csv · now 4033
+- merged 1 row(s) into l1/FIGURES.csv · now 88
+- merged 0 row(s) into l1/FORMULAE.csv · now 0
+- check-paper: PASS · 2024C-1S2 · answer Q10 any 5, Q11 any 2; 13/13 questions · total 80/80
+- validate after merge: 16/16 checks pass
+- double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
+- status erratum ER-B07-001: NEW -> IN-PROGRESS
+- PROGRESS: line updated (2024C-1S3 still to do)
+- pack: ENG-VAULT-B07-20261221-0839-7944r.json

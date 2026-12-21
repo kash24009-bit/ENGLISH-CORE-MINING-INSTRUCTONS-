@@ -1,11 +1,11 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-21T06:54:58Z · batch B06.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-21T08:39:28Z · batch B07.*
 
 ## Where things stand
-- Newest vault: [ENG-VAULT-B06-20261221-0654-7863r.json](vault/ENG-VAULT-B06-20261221-0654-7863r.json) · 7863 rows in all
+- Newest vault: [ENG-VAULT-B07-20261221-0839-7944r.json](vault/ENG-VAULT-B07-20261221-0839-7944r.json) · 7944 rows in all
 - Checks: 16/16 pass
 
-Status - batch 6 · 3963 question rows saved · years closed: none yet
+Status - batch 7 · 4033 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
@@ -20,8 +20,8 @@ Next (my work, in order)
 - Y2025 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2024 S4 siblings 1/S: 2024C-1S2, 2024C-1S3
-- 22 received file(s) waiting to be mined.
+- Y2024 S4 siblings 1/S: 2024C-1S2 done (B07: 70 rows = 55 shuffle + 15 new; 1 figures, 0 formulae; check-paper PASS 13/13, 80/80; SINGLE READ (her decision 2026-10-03; the year check covers it)), 2024C-1S3
+- 21 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -45,6 +45,7 @@ Optional (yours)
 | 2024-152 | 1/5/2 | MAIN | 70 | 18 | 52 | 1 | 0 | 0 |
 | 2024-153 | 1/5/3 | MAIN | 70 | 15 | 55 | 1 | 0 | 0 |
 | 2024C-1S1 | 1/S/1 | COMPT | 70 | 70 | 0 | 1 | 0 | 0 |
+| 2024C-1S2 | 1/S/2 | COMPT | 70 | 15 | 55 | 1 | 0 | 0 |
 | 2025-111 | 1/1/1 | MAIN | 72 | 72 | 0 | 1 | 0 | 124 |
 | 2025-112 | 1/1/2 | MAIN | 72 | 11 | 61 | 1 | 0 | 53 |
 | 2025-113 | 1/1/3 | MAIN | 72 | 11 | 61 | 1 | 0 | 56 |
@@ -99,3 +100,4 @@ Optional (yours)
 - [GATE-LOG-B04.md](logs/GATE-LOG-B04.md)
 - [GATE-LOG-B05.md](logs/GATE-LOG-B05.md)
 - [GATE-LOG-B06.md](logs/GATE-LOG-B06.md)
+- [GATE-LOG-B07.md](logs/GATE-LOG-B07.md)

@@ -195,3 +195,7 @@ Every line below was written by eng_gate.py from the data, never typed.
 - double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
 - PROGRESS: line ticked
 - pack: ENG-VAULT-B07-20261221-1034-9673r.json
+
+## 2026-12-21T10:43:54Z | checkpoint | Y2024 year check paused: question rows re-read blind (100 rows); scheme parts not yet re-read
+- validate: 16/16 checks pass
+- pack: ENG-VAULT-B07-20261221-1043-9673r.json

@@ -1,11 +1,11 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-21T10:43:55Z · batch B07.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-22T10:03:08Z · batch B08.*
 
 ## Where things stand
-- Newest vault: [ENG-VAULT-B07-20261221-1043-9673r.json](vault/ENG-VAULT-B07-20261221-1043-9673r.json) · 9673 rows in all
+- Newest vault: [ENG-VAULT-B08-20261222-1003-9673r.json](vault/ENG-VAULT-B08-20261222-1003-9673r.json) · 9673 rows in all
 - Checks: 16/16 pass
 
-Status - batch 7 · 4103 question rows saved · years closed: none yet
+Status - batch 8 · 4103 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
@@ -20,8 +20,8 @@ Next (my work, in order)
 - Y2025 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; ENG-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2024 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (ENG-08 Y§11)
 - Y2024 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; ENG-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
+- Y2024 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - 2 received file(s) waiting to be mined.
 
 Optional (yours)
@@ -90,6 +90,7 @@ Optional (yours)
 | SQP2627-301 |  | SQP | 71 | 71 | 0 | 1 | 0 | 108 |
 
 ## Reports
+- [ENG-YEARCHECK-2024.md](reports/ENG-YEARCHECK-2024.md)
 - [ENG-YEARCHECK-2025.md](reports/ENG-YEARCHECK-2025.md)
 - [ENG-YEARCHECK-2026.md](reports/ENG-YEARCHECK-2026.md)
 - [ENG-YEARCHECK-2027.md](reports/ENG-YEARCHECK-2027.md)
@@ -103,3 +104,4 @@ Optional (yours)
 - [GATE-LOG-B05.md](logs/GATE-LOG-B05.md)
 - [GATE-LOG-B06.md](logs/GATE-LOG-B06.md)
 - [GATE-LOG-B07.md](logs/GATE-LOG-B07.md)
+- [GATE-LOG-B08.md](logs/GATE-LOG-B08.md)

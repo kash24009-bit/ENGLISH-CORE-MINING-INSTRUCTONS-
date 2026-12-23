@@ -74,7 +74,8 @@ def run(cmd, env=None):
 
 def scratch_checks(unit):
     """B1: re-run eng_s6.py check and eng_gate.py check on a scratch copy of the vault in which this unit's CLASSIFY
-    rows (and every ERRATA row on them) are taken back out and its part files put back, as before its commit."""
+    rows (and every ERRATA row on them) are taken back out and its part files put back, as before its commit; each row of
+    the CLASSIFY part file carries the code the vault gives it now, so a corrected chapter is checked as corrected."""
     d = done_dir(unit)
     root = f"/tmp/s6check/{unit}"
     if os.path.exists(root):
@@ -102,6 +103,12 @@ def scratch_checks(unit):
             [h] + [r for r in rows2[1:] if not (r[fi] == "j/CLASSIFY.csv" and r[ri] in ids)])
     for fn in os.listdir(d):
         shutil.copy(os.path.join(d, fn), os.path.join(sv, "work", fn))
+    now = {r["instance_id"]: r for r in K.table(VAULT, "j/CLASSIFY.csv")}
+    with open(os.path.join(sv, "work", f"{unit}__CLASSIFY.csv"), "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=list(cls[0]))
+        w.writeheader()
+        w.writerows({**r, **{k: now[r["instance_id"]][k] for k in ("code", "family", "cog_level", "competency",
+                                                                  "difficulty", "confidence")}} for r in cls)
     ej = json.load(open(ENV))
     ej["vault"] = sv
     for k in ("outputs", "packs_dir", "logs_dir", "reports_dir"):

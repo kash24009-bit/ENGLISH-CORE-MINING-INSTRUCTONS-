@@ -1,0 +1,17 @@
+instance_id,blind_code,confidence,reason
+2024-131-Q02-vi,EN-02-012,H,Asks why; key gives one reason (protection) in one line.
+2024-131-Q02-vii,EN-02-007,H,"Picks a stated fact: what scientists are doing; no why, no evidence asked."
+2024-141-Q02-iv,EN-02-005,H,"Blank completed with one fact paragraph 5 states; EN-02-018 came close, but that is for the introduction's emphasis."
+2025-141-Q02-viii,EN-02-013,H,Stem ends in because; options are reasons for the study's relevance.
+2025-161-Q02-ii,EN-02-022,H,Line to be classified under a study label; EN-02-021 excludes lines to classify.
+2025-161-Q02-iii,EN-02-014,H,"Points to support why; any two reasons, one mark each. EN-02-010 close only by the word support."
+2025-171-Q02-v,EN-02-024,H,New people matched to the demographic groups of the passage's table; every one matched.
+2025C-1S1-Q02-i,EN-02-020,H,Question itself names the paradox; key gives both of its sides in one line.
+2026-111-Q02-ii,EN-02-011,H,Question says evidence for a stated claim; option gives the supporting figure.
+2026-111-Q02-iii,EN-02-022,H,Line to be classified under a study label; the doubtful key does not change the demand.
+2026-111-Q02-v,EN-02-017,H,Picks the word from paragraph 4 that carries a given meaning.
+2026-121-Q02-iv,EN-02-033,H,"Two marks: likely outcome if the table's trend continues, plus the reasoning."
+2026-121-Q02-viii,EN-02-031,H,Question says NOT; picks the option the passage does not state. EN-02-007 excluded by the negative.
+2026-141-Q02-viii,EN-02-008,H,"Two stated facts (methods), one mark each; no claim and no why."
+2026-151-Q02-ii,EN-02-022,H,Line to be classified under a study label (research outcome).
+2026C-171-Q02-ii,EN-02-012,H,Asks why the author suggests it; key gives one reason stated in the passage.

@@ -8,3 +8,31 @@ E7 SEEDS. In chapters 01-06 a DRAFT seed that passes the test is promoted. In ch
 E8 FORMAT GROUPS AND FAMILIES. MCQ, assertion-reason and written stay separate codes. OBJ, INF, VOC and DVC rows with the same demand may share one written code, because the papers label them unevenly. A family joins the codes of one idea or one demand across formats, never "everything on this text". Each new code's note starts skill=<one word>, from this list only: detail, inference, word-meaning, tone, purpose, main-idea, device, evidence-line, data, comparison, evaluation, application, character, theme, incident, format, other.
 E9 READ THE WHOLE QUESTION. The sheet cuts stems at 230 characters and options at 120, and `eng_s6.py lines` cuts them too. Never decide a row that shows "~" without eng_full.py. Where a row has no marks of its own, the sheet prints the whole question's marks ("SAQ 10", "MCQ 6"): its real marks are the sum of its lines.
 E10 TRAPS come only from the vault. "No trap printed in the 2024-2026 schemes" when there is none. Some papers print the assertion-reason options in a different order (Q-055, Q-061, Q-073 and others in QQUEUE): that is a trap for those codes, with year and paper. Never copy a passage or an extract into a name, skeleton or trap.
+
+---
+## Sharpened wording (E1 to E10 above are her words, unchanged; these lines say how they are read)
+**S1, on E2 and E3 (pilot chapter 08, 2026-12-23): what "the question demands" is.** Take the first demand on this list that fits. Decide by what the question asks for, then by what the key rewards, never by a verb such as suggest, indicate, reveal, show or imply, which the papers use for every demand. One code per demand and format group in a text (or in chapter 01, or 02): never split it by which line, person or fact is asked about, and never join two demands.
+| | Demand | It is this when the question asks for ... | skill= |
+|---|---|---|---|
+| 1 | assertion-reason | any assertion-reason item: one (A-R) code per text | evaluation |
+| 2 | true or false | a statement to be judged True or False | detail |
+| 3 | evidence line | the words, phrase or line of the extract that show or say a given idea (select, quote, find, which line) | evidence-line |
+| 4a | rhyme or form | the rhyme scheme, rhyming words, punctuation, line or stanza form | device |
+| 4b | name the device | the name of a figure of speech, or the line where one is used | device |
+| 4c | explain the device | what an image, symbol, metaphor, comparison, irony, paradox or humour stands for, shows or adds: only when the question itself uses such a word (image, imagery, symbol, metaphor, simile, irony, ironical, paradox, humour, compared to) | device |
+| 5 | tone | the tone or mood: only when the question uses the word tone or mood, or every option or accepted answer names one | tone |
+| 6 | main idea | the theme, message, central idea, headline or title of the whole extract or passage | main-idea |
+| 7 | word meaning | what quoted words mean, refer to, denote, suggest or imply, with nothing else named to conclude; a synonym or antonym; the word for a given meaning; what a pronoun stands for | word-meaning |
+| 8 | character | a person's or group's quality, attitude, feeling or wish (the narrator, writer and poet are persons too) | character |
+| 9 | application | advice, a message to give, a lesson, or a use of the idea in today's life or another situation | application |
+| 10 | purpose | the purpose, intention, job or effect of a line, detail, word choice or style, when the question names it so ("the intention of the speaker", "is used to", "what does this line do") | purpose |
+| 11 | comparison | what two things have in common, or how they differ | comparison |
+| 12 | data | a value, trend, rank or conclusion read from figures, a table or a chart (chapter 02) | data |
+| 13 | reason | why something happens, or why someone acts or says something, stated or hinted: why, because, reason, cause, triggered by | inference |
+| 14 | detail | a fact the extract or passage states: who, what, when, where, how, which | detail |
+| 15 | inference | an inference in so many words, or what a line, scene or fact shows about a situation, a place, a condition or people's lives | inference |
+
+A quoted phrase: if the question asks only about the words, it is word meaning; if it names something to conclude from them, it is what it names ("what does the phrase tell us about their lifestyle": inference; "about the king": character). A question may still need a code of its own when the key rewards something no line above covers: say so in the return.
+**S2, on E4 and E8 (pilot chapter 08).** Two questions share a code when they ask about the same idea and one prepared answer to that idea gives full content marks in both, compared over the whole printed list of points. A question that asks for only a part of that answer (why they left; where they came from and why) is the same code, and the skeleton says which part carries which mark. A question about a second person, place or event the other never touches has its own code. A short answer (one content mark) and a long answer (three) never share a code; on one idea they share a family.
+**S3, on E8: the skill of a short or long answer.** The first that fits: comparison (two texts, or two things set against each other), device (an image, symbol, irony, title or comparison to be explained), application (advice or a lesson for today), character (a person's quality, feeling, motive or change), incident (one event: what happened, how, or why), theme (the text's issue or message, or a lasting condition), evaluation (the marks reward the candidate's own argued judgement and nothing above fits).
+**S4, on E1.** Where a code is seen in one split only, the skeleton still gives both, from E1. In a short answer the split belongs to the format, not to the code.

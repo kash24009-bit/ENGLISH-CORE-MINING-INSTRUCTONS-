@@ -159,3 +159,7 @@ Every line below was written by eng_gate.py from the data, never typed.
 - validate after merge: 16/16 checks pass
 - PROGRESS: not touched (stage OTHER)
 - pack: ENG-VAULT-B09-20261223-0729-12432r.json
+
+## 2026-12-23T07:31:03Z | checkpoint | S6-CH13 proved: blind 7 of 8, first decision right, 1 close pair ruled
+- validate: 16/16 checks pass
+- pack: ENG-VAULT-B09-20261223-0731-12432r.json

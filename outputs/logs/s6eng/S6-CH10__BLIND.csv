@@ -1,0 +1,9 @@
+instance_id,blind_code,confidence,reason
+2025-111-Q09A-i,EN-10-006,M,"Picks the word judging the peddler's conduct (deceit), a flaw shown; no words quoted. EN-10-005 further off."
+2025-141-Q09A-i,EN-10-011,H,"Asks what a quoted expression means; nothing else named to conclude. Key mentions fear, but EN-10-012 not asked."
+2025-141-Q09A-iv,EN-10-008,H,"Quoted line used to conclude the essence of Christmas spirit, named in this code. EN-10-005 came close."
+2026-111-Q09B-i,EN-10-005,H,"Asks what the speaker means by a quoted sentence; option gives its meaning, nothing else to conclude."
+2026-111-Q09B-ii,EN-10-005,H,"Quoted phrase and what it stands for (temptation); question uses no device word, so word meaning."
+2026-111-Q09B-iv,EN-10-011,H,What the speaker's warning implies; the code names a warning. EN-10-014 (inference about life) further off.
+2026C-171-Q10-i,EN-10-022,H,"Why the peddler declined the invitation: fear of being caught for the stolen money, the skeleton's first point."
+2026C-173-Q10-i,EN-10-023,H,"Why the ironmaster spoke kindly and invited him: mistook him for Captain von Stahle. Not the refusal, EN-10-022."

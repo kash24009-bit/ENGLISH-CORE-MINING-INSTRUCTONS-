@@ -4,3 +4,10 @@ Every line below was written by eng_gate.py from the data, never typed.
 ## 2026-12-23T06:22:16Z | checkpoint | patterns 2026, 2025, 2024 opened together: her prompt, rules E1-E10, three read-only tools (her decision 2026-12-23)
 - validate: 16/16 checks pass
 - pack: ENG-VAULT-B09-20261223-0622-9673r.json
+
+## 2026-12-23T06:27:04Z | S6-CH08 | OTHER | GATE PASS
+- part files: CLASSIFY 141
+- merged 141 row(s) into j/CLASSIFY.csv · now 141
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: ENG-VAULT-B09-20261223-0627-9840r.json

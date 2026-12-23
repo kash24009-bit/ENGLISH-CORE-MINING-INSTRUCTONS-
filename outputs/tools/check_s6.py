@@ -26,6 +26,9 @@ _s = importlib.util.spec_from_file_location("eng_full", os.path.join(HERE, "eng_
 F = importlib.util.module_from_spec(_s)
 _s.loader.exec_module(F)
 K, VAULT = F.K, F.V
+_s = importlib.util.spec_from_file_location("eng_s6_rules", os.path.join(HERE, "eng_s6_rules.py"))
+R = importlib.util.module_from_spec(_s)
+_s.loader.exec_module(R)
 ENV = "/home/claude/eng_env.json"
 S6 = "/mnt/project/eng_s6.py"
 GATE = "/home/claude/eng_gate.py"
@@ -135,8 +138,10 @@ def coverage(unit):
            ("codes these rows carry in the vault now", len(codes)), ("codes not in REGISTRY", len(unknown)),
            ("codes not VERIFIED (DRAFT, ALIAS, SPLIT)", len(badstat)), ("unit CLASSIFY rows", len(cls)),
            ("unit CLASSIFY rows not in the vault's CLASSIFY", len(unmerged))]
-    ok = not (missing or extra or dup or pending or unknown or badstat or unmerged) and len(todo) == len(dec_ids)
-    return ok, out, {"missing": missing, "extra": extra, "pending": pending, "unknown": unknown, "badstat": badstat,
+    broken = R.check(unit)[0]
+    out.append(("English rules broken (eng_s6_rules.py: format group, skill tag, seeds, names, calibration)", len(broken)))
+    ok = not (missing or extra or dup or pending or unknown or badstat or unmerged or broken) and len(todo) == len(dec_ids)
+    return ok, out, {"broken": broken, "missing": missing, "extra": extra, "pending": pending, "unknown": unknown, "badstat": badstat,
                      "unmerged": unmerged[:20]}, todo
 
 

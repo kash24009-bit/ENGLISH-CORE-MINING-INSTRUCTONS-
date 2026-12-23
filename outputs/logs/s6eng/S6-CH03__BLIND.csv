@@ -1,0 +1,11 @@
+instance_id,blind_code,confidence,reason
+2024-151-Q03A,EN-03-006,H,"New Science Park open for regular visits: location, features, visiting time, teacher in charge; no single dated event."
+2024-151-Q03B,EN-03-005,M,"Raised maintenance charge with reason, due date, payment mode; EN-03-006 close because the new gate guards are a service."
+2025-151-Q03A,EN-03-001,H,"Symposium with date, time, venue, participation details, registration deadline and contact: a dated event to register for."
+2025-151-Q03B,EN-03-003,H,"Week-long Rajasthan trip: excursion dates, cost, transport, stay, last date of payment."
+2025-171-Q03A,EN-03-001,H,"Dated awards function; achievement forms are entries for selection, not a contribution, so EN-03-002 fails."
+2025-171-Q03B,EN-03-001,H,"Election is named in the code; eligibility, procedure and last date for forms are its selection points."
+2025-172-Q03A,EN-03-006,H,"New Mid Day Meal facility for regular use: start date, charges, menu, contact; no single dated event."
+2025C-1S2-Q03A,EN-03-001,H,"Summer training camp: event, date, time, venue, call for entries; not travel away from school, so not EN-03-003."
+2025C-1S3-Q03A,EN-03-005,H,"Exams shifted to a later date: the issue, the change of date, the undersigned."
+2026-123-Q03B,EN-03-001,H,"Workshop with date, venue, duration, expert, invitation to participate and last date of registration."

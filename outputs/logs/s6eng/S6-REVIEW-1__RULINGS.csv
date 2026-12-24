@@ -1,0 +1,41 @@
+kind,code_a,code_b,rows,ruling,reason
+once,EN-01-030,EN-01-029,SQP2627-301-Q01-VII,keep,"S1 line 10 and S5: the only two-mark purpose question of chapter 01; the points reward what a detail does for the writer, which facts (025), evidence (026), reasons (027), assessing (028) and what a fact shows (029) never ask for"
+once,EN-01-019,EN-01-010,2026-151-Q01-ii,keep,"Used once after the move below; S1 line 15 in one written line; EN-01-010 is the same demand in MCQ (E8 keeps the formats apart, same family)"
+once,EN-02-002,EN-02-001,SQP2627-301-Q02-II,keep,ENG-10 3.2(4): the choice and its justification with the figures of both sides score half a mark each and a growth has to be worked out; a rank read off scores neither
+once,EN-02-004,EN-02-010,SQP2627-301-Q02-V,keep,"S5 evaluation: a judgement on the extent has a mark of its own, which no evidence, fact or reason code asks for"
+once,EN-02-006,EN-02-026,2024-151-Q02-vi,keep,"S1 line 7 comes before line 11: the key gives the meanings of two terms, so word meaning, not difference; the only written word-meaning code of chapter 02"
+once,EN-02-011,EN-02-009,2026-111-Q02-ii,keep,"The only MCQ evidence code of chapter 02; the written one stays apart (E8), same family"
+once,EN-02-016,EN-02-008,2026-151-Q02-iii,keep,"S1 line 15 with S5: a phrase read for what it shows, two points; no other short-answer inference code in chapter 02"
+once,EN-02-019,EN-02-021,2026-111-Q02-i,keep,The key names the means the writer uses (S9 gives style a code of its own); EN-02-021 asks for the aim of a study
+once,EN-02-020,EN-02-005,2025C-1S1-Q02-i,keep,S1 line 4c: the question itself uses the word paradox; no other device code in chapter 02
+once,EN-02-025,EN-02-014,SQP2627-301-Q02-VIII,keep,"S1 line 9 comes before line 13: the reasons must fit a new person, not the passage's own case; the only short-answer application code"
+once,EN-02-026,EN-02-002,2026-121-Q02-v,keep,"S1 line 11: what sets one approach apart is a stated measure in the table, no growth or value is worked out"
+once,EN-02-027,EN-02-008,2025C-1S1-Q02-v,keep,S1 line 11 with S5: one point from each side is needed; two points on one side earn half
+once,EN-02-028,EN-02-029,2026-151-Q02-vii,keep,"Same demand as EN-02-029 in another format; E8 keeps MCQ and written apart, same family"
+once,EN-02-029,EN-02-028,2026-131-Q02-viii,keep,"Same demand as EN-02-028 in another format; E8 keeps MCQ and written apart, same family"
+once,EN-02-032,EN-02-003,2026-151-Q02-viii,merge,"S1: one code per demand and format group; line 12 names value, rank, trend and conclusion as one demand; both MCQ, one key, nothing extra scored (ENG-10 3.2)"
+once,EN-02-033,EN-02-001,2026-121-Q02-iv,keep,"S5: two marks, the outcome 1 and the reasoning 1; the only two-mark data code"
+once,EN-03-007,EN-03-005,2026-133-Q03A,keep,S8: the points are the problem faced and the rule in force to be obeyed; EN-03-005 needs a change with its start date and the alternate arrangement
+once,EN-03-008,EN-03-001,2025-172-Q03B,keep,"S8: the points are the list of the year's events and the classes for each; one event's venue, registration and last date are never asked"
+lookalike,EN-02-008,EN-02-010,11 and 10 rows,keep,"S5 and S1 lines 14 and 3: facts on a thing asked, against details that prove a view the question states; the border words (support, evidence, validate, analyse the statement) hold in every row read"
+lookalike,EN-02-010,EN-02-014,10 and 14 rows,keep,"S1 lines 3 and 13: points to support how a stated view holds, against points on why; the keys of 014 give causes, those of 010 give facts of the passage"
+lookalike,EN-02-010,EN-02-027,10 and 1 rows,keep,"S1 lines 3 and 11: a view proved, against one point from each of two groups on the same matter"
+list,EN-05-002,,56 rows; THEMES.csv,reword,"(a) Themes run from pollution to exam stress, screen time, parents and teenagers, sleep, yoga, reading, home stays and working from home: name, asks and skeleton now say a matter of general interest; one job by E6 and S8, so no split"
+list,EN-04-001,EN-04-004,2026-112-Q04A 2026-121-Q04A 2025-151-Q04A 2025C-1S2-Q04B 2024-132-Q04A,reword,"(b) Neither card nor letter in the task and many guests: all 5 rows are marked as a card, so EN-04-001"
+list,EN-04-004,EN-04-001,SQP2627-301-Q04A 2026-111-Q04A 2026-153-Q04A 2025-163-Q04A 2025C-1S2-Q04A 2025C-1S3-Q04A 2024-122-Q04A,reword,"(b) Neither card nor letter in the task and one named person: all 7 rows are marked as a letter, so EN-04-004 (the sample paper prints letter type formal / third person)"
+list,EN-04-001,EN-04-002,2026-132-Q04A 2025-111-Q04A 2024-151-Q04B 2024-113-Q04A against 2026-122-Q04A 2026-141-Q04A 2026-151-Q04A 2026-152-Q04A 2024-141-Q04A,reword,"(b) Friends or relatives: card gives EN-04-001 (4 rows); informal, or letter to family, gives EN-04-002 (5 rows); no row invites friends with a bare formal invitation or a bare invitation, the wording sends formal to EN-04-001"
+list,EN-02-018,EN-02-005,2025-141-Q02-i,move,"(c) S1: decided by what is asked, never by the verb highlights: the key is what smartphones are used for, a stated fact, so detail; the writer's point would not earn the mark"
+list,EN-02-018,EN-02-019,7 rows,reword,"(c) The other 7 rows pass one test, the point the writer makes; name, asks and skeleton no longer tie it to the introduction; EN-02-019 asks for the means in MCQ, so both stay"
+list,EN-02-018,EN-01-020,SQP2627-301-Q01-II 2026-131-Q01-ii,keep,(c) Same demand in another chapter: a merge keeps one chapter (ENG-10 3.2(1)); EN-01-020 is about a word choice in chapter 01
+list,EN-01-030,EN-01-029,SQP2627-301-Q01-VII,reword,"(d) Needed (see once); its name was tied to claims, so another purpose question of two marks would have missed it: now purpose of a detail"
+list,EN-02-022,,2025-151-Q02-ii 2025-161-Q02-ii 2025-171-Q02-ii,reword,(e) All three sit on the right code (a line of a study to be labelled); the trap named the papers but not which label each took: now it does; QQUEUE.md holds no item on it
+list,EN-02-010,,EN-02-008 EN-02-014 EN-02-027,keep,"(f) S6-REVIEW.md prints three look-alike lines for chapter 02, not four; all three ruled above"
+sweep,EN-01-019,EN-01-021,2026-121-Q01-vii,move,"S12: the question itself uses the word contrast and asks what it reveals, so device (4c), before inference (line 15)"
+sweep,EN-01-021,,2026-121-Q01-vii,reword,"S12: contrast added to name, asks and skeleton; EN-01-019 now says that no device or contrast is named"
+sweep,EN-02-014,,2026-111-Q02-vi 2026-112-Q02-vi 2025-111-Q02-iii,keep,"S10 read: the keys say why both means matter and why the study took two kinds of data, not what the writer's words are meant to do: reason"
+sweep,EN-01-009,EN-01-004,2026-131-Q01-iv 2025-151-Q01-ii 2026-121-Q01-v 2025-171-Q01-i 2025C-1S1-Q01-x,keep,"S10 read: why the writer calls a thing by a name, answered by why the name is true, not by to show or to highlight: reason"
+sweep,EN-02-001,EN-02-003,2024-111-Q02-viii 2024-121-Q02-viii,reword,"Family only: after the merge the written and the MCQ rank reading share FAM-02-17, renamed to cover values (E8, ENG-10 3.4); FAM-02-16 is empty"
+sweep,EN-02-005,,2025-141-Q02-i,reword,Trap added for the moved row: highlights can still ask for a plain fact
+sweep,EN-01-024,EN-02-023,2025-141-Q01-vii 2026C-171-Q01-iv 2025-111-Q02-iv-1,reword,S13: the example words in asks_you_to copied the stems; taken out in both codes
+sweep,EN-02-015,,2025-141-Q02-iv SQP2627-301-Q02-IV SQP2627-301-Q02-VII,reword,S13: the examples repeated a stem and came close to a key; general words now
+sweep,EN-03-007,,2026-133-Q03A,reword,E6: the topic in brackets (builders) taken out of asks_you_to; the job is unchanged

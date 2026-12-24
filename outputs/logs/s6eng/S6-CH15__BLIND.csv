@@ -1,0 +1,9 @@
+instance_id,blind_code,confidence,reason
+2024-131-Q07A-ii,EN-15-021,H,A statement judged True or False against the extract; no other code asks this.
+2024-151-Q07B-i,EN-15-006,M,"Asks what the poet feels, options are feelings; no device word, so not EN-15-011; not a why, so not EN-15-007."
+2024-151-Q07B-iv,EN-15-019,H,"Completes ""looked again to ..."" with the poet's reason, any one supported reason."
+2025-141-Q07B-iv,EN-15-010,H,"Picks the device name, irony or imagery, for a quoted phrase; EN-15-011 asks what the image shows."
+2026-132-Q10-ii,EN-15-024,H,Point must contrast moon as old age with trees as youth; EN-15-023 close but excludes the contrast.
+2026-133-Q10-ii,EN-15-022,H,"Repeated smile hides pain, reassures, keeps hope, shows helplessness: the skeleton's points exactly."
+2026-142-Q10-iv,EN-15-025,H,Her motive for looking out is distraction from mother's death; EN-15-024 is about what children show.
+2026C-171-Q12A,EN-15-030,H,"Vulnerability, strength and landscape of both poems; EN-15-029 has pain and conflict, no strength or setting."

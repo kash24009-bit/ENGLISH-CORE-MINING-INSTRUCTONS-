@@ -1,0 +1,157 @@
+instance_id,paper_id,file_id,source_page,check,detail
+2025-111-Q01-ii,2025-111,FL-5d3e98c584,3,options,2 options
+2025-111-Q07A-ii,2025-111,FL-5d3e98c584,9,options,2 options
+2025-111-Q07A-iv,2025-111,FL-5d3e98c584,9,options,2 options
+2025-111-Q07B-ii,2025-111,FL-5d3e98c584,10,options,2 options
+2025-111-Q08A-ii,2025-111,FL-5d3e98c584,11,options,2 options
+2025-111-Q08B-iii,2025-111,FL-5d3e98c584,12,options,2 options
+2025-111-Q09A-i,2025-111,FL-5d3e98c584,12,options,2 options
+2025-111-Q09B-i,2025-111,FL-5d3e98c584,14,options,2 options
+2025-111-Q09B-iii,2025-111,FL-5d3e98c584,14,options,2 options
+2025-121-Q01-v,2025-121,FL-9cd2b9d697,4,options,2 options
+2025-121-Q01-x,2025-121,FL-9cd2b9d697,4,options,2 options
+2025-121-Q07A-v,2025-121,FL-9cd2b9d697,10,options,2 options
+2025-121-Q08A-iv,2025-121,FL-9cd2b9d697,12,options,2 options
+2025-121-Q09A-iii,2025-121,FL-9cd2b9d697,13,options,2 options
+2025-121-Q09B-iv,2025-121,FL-9cd2b9d697,14,options,2 options
+2025-141-Q01-iii,2025-141,FL-b487cf50ea,3,options,2 options
+2025-141-Q05A,2025-141,FL-b487cf50ea,8,text-layer,numbers not found in the page text: 141 2025
+2025-141-Q07A-ii,2025-141,FL-b487cf50ea,10,options,2 options
+2025-141-Q07B-iv,2025-141,FL-b487cf50ea,12,options,2 options
+2025-141-Q08A-iv,2025-141,FL-b487cf50ea,13,options,2 options
+2025-141-Q08B-i,2025-141,FL-b487cf50ea,14,options,2 options
+2025-141-Q09A-iii,2025-141,FL-b487cf50ea,15,options,2 options
+2025-141-Q09A-vi,2025-141,FL-b487cf50ea,16,options,2 options
+2025-141-Q09B-ii,2025-141,FL-b487cf50ea,17,options,2 options
+2025-151-Q05B,2025-151,FL-11f63481df,9,text-layer,numbers not found in the page text: 151 2 2025
+2025-151-Q07A-iv,2025-151,FL-11f63481df,11,options,2 options
+2025-151-Q07B-iv,2025-151,FL-11f63481df,13,options,2 options
+2025-151-Q09A-iii,2025-151,FL-11f63481df,16,options,2 options
+2025-151-Q09B-i,2025-151,FL-11f63481df,17,options,2 options
+2025-161-Q01-iii,2025-161,FL-2234c7553e,4,options,2 options
+2025-161-Q05B,2025-161,FL-2234c7553e,9,text-layer,numbers not found in the page text: 161 2 2025
+2025-161-Q07A-iv,2025-161,FL-2234c7553e,11,options,2 options
+2025-161-Q07B-iv,2025-161,FL-2234c7553e,13,options,2 options
+2025-161-Q09A-ii,2025-161,FL-2234c7553e,15,options,2 options
+2025-161-Q09B-ii,2025-161,FL-2234c7553e,17,options,2 options
+2025-171-Q05B,2025-171,FL-adde283131,9,text-layer,numbers not found in the page text: 171 2 2025
+2025-171-Q07A-iv,2025-171,FL-adde283131,11,options,2 options
+2025-171-Q07B-iv,2025-171,FL-adde283131,13,options,2 options
+2025-171-Q08A-ii,2025-171,FL-adde283131,14,options,2 options
+2025-171-Q09A-ii,2025-171,FL-adde283131,16,options,2 options
+2025-171-Q09B-ii,2025-171,FL-adde283131,17,options,2 options
+2025C-1S1-Q05B,2025C-1S1,FL-e283c43a35,7,text-layer,numbers not found in the page text: -1 2025
+2025C-1S1-Q07A-v,2025C-1S1,FL-e283c43a35,10,options,2 options
+2025C-1S1-Q07B-ii,2025C-1S1,FL-e283c43a35,11,options,2 options
+2025C-1S1-Q08B-iv,2025C-1S1,FL-e283c43a35,14,options,2 options
+2025C-1S1-Q09A-i,2025C-1S1,FL-e283c43a35,15,options,2 options
+2025C-1S1-Q09A-v,2025C-1S1,FL-e283c43a35,15,options,2 options
+2025C-1S1-Q09B-i,2025C-1S1,FL-e283c43a35,16,options,2 options
+2025-112-Q01-ii,2025-112,FL-bb2aa23084,3,options,2 options
+2025-112-Q07A-ii,2025-112,FL-bb2aa23084,9,options,2 options
+2025-112-Q07A-iv,2025-112,FL-bb2aa23084,9,options,2 options
+2025-112-Q07B-ii,2025-112,FL-bb2aa23084,10,options,2 options
+2025-112-Q08A-ii,2025-112,FL-bb2aa23084,11,options,2 options
+2025-112-Q08B-iii,2025-112,FL-bb2aa23084,12,options,2 options
+2025-112-Q09A-i,2025-112,FL-bb2aa23084,12,options,2 options
+2025-112-Q09B-i,2025-112,FL-bb2aa23084,14,options,2 options
+2025-112-Q09B-iii,2025-112,FL-bb2aa23084,14,options,2 options
+2025-113-Q01-ii,2025-113,FL-0bd9567c63,3,options,2 options
+2025-113-Q07A-ii,2025-113,FL-0bd9567c63,9,options,2 options
+2025-113-Q07A-iv,2025-113,FL-0bd9567c63,9,options,2 options
+2025-113-Q07B-ii,2025-113,FL-0bd9567c63,10,options,2 options
+2025-113-Q08A-ii,2025-113,FL-0bd9567c63,11,options,2 options
+2025-113-Q08B-iii,2025-113,FL-0bd9567c63,12,options,2 options
+2025-113-Q09A-i,2025-113,FL-0bd9567c63,12,options,2 options
+2025-113-Q09B-i,2025-113,FL-0bd9567c63,14,options,2 options
+2025-113-Q09B-iii,2025-113,FL-0bd9567c63,14,options,2 options
+2025-122-Q01-v,2025-122,FL-cf72e0d794,3,options,2 options
+2025-122-Q01-x,2025-122,FL-cf72e0d794,4,options,2 options
+2025-122-Q07A-v,2025-122,FL-cf72e0d794,10,options,2 options
+2025-122-Q08A-iv,2025-122,FL-cf72e0d794,11,options,2 options
+2025-122-Q09A-iii,2025-122,FL-cf72e0d794,13,options,2 options
+2025-122-Q09B-iv,2025-122,FL-cf72e0d794,14,options,2 options
+2025-123-Q01-v,2025-123,FL-1d099c9553,3,options,2 options
+2025-123-Q01-x,2025-123,FL-1d099c9553,4,options,2 options
+2025-123-Q07A-v,2025-123,FL-1d099c9553,10,options,2 options
+2025-123-Q08A-iv,2025-123,FL-1d099c9553,11,options,2 options
+2025-123-Q09A-iii,2025-123,FL-1d099c9553,13,options,2 options
+2025-123-Q09B-iv,2025-123,FL-1d099c9553,14,options,2 options
+2025-142-Q01-iii,2025-142,FL-ce70d5d7bd,3,options,2 options
+2025-142-Q05A,2025-142,FL-ce70d5d7bd,8,text-layer,numbers not found in the page text: 142 2025
+2025-142-Q07A-ii,2025-142,FL-ce70d5d7bd,10,options,2 options
+2025-142-Q07B-iv,2025-142,FL-ce70d5d7bd,12,options,2 options
+2025-142-Q08A-iv,2025-142,FL-ce70d5d7bd,13,options,2 options
+2025-142-Q08B-i,2025-142,FL-ce70d5d7bd,14,options,2 options
+2025-142-Q09A-iii,2025-142,FL-ce70d5d7bd,15,options,2 options
+2025-142-Q09A-vi,2025-142,FL-ce70d5d7bd,16,options,2 options
+2025-142-Q09B-ii,2025-142,FL-ce70d5d7bd,17,options,2 options
+2025-143-Q01-iii,2025-143,FL-d288e0f9b8,3,options,2 options
+2025-143-Q05A,2025-143,FL-d288e0f9b8,8,text-layer,numbers not found in the page text: 143 2 2025
+2025-143-Q07A-ii,2025-143,FL-d288e0f9b8,10,options,2 options
+2025-143-Q07B-iv,2025-143,FL-d288e0f9b8,12,options,2 options
+2025-143-Q08A-iv,2025-143,FL-d288e0f9b8,13,options,2 options
+2025-143-Q08B-i,2025-143,FL-d288e0f9b8,14,options,2 options
+2025-143-Q09A-iii,2025-143,FL-d288e0f9b8,15,options,2 options
+2025-143-Q09A-vi,2025-143,FL-d288e0f9b8,16,options,2 options
+2025-143-Q09B-ii,2025-143,FL-d288e0f9b8,17,options,2 options
+2025-152-Q05B,2025-152,FL-70086db4b6,9,text-layer,numbers not found in the page text: 152 2025
+2025-152-Q07A-iv,2025-152,FL-70086db4b6,11,options,2 options
+2025-152-Q07B-iv,2025-152,FL-70086db4b6,13,options,2 options
+2025-152-Q09A-iii,2025-152,FL-70086db4b6,16,options,2 options
+2025-152-Q09B-i,2025-152,FL-70086db4b6,17,options,2 options
+2025-153-Q05B,2025-153,FL-1caa3b8349,9,text-layer,numbers not found in the page text: 153 2 2025
+2025-153-Q07A-iv,2025-153,FL-1caa3b8349,11,options,2 options
+2025-153-Q07B-iv,2025-153,FL-1caa3b8349,13,options,2 options
+2025-153-Q09A-iii,2025-153,FL-1caa3b8349,16,options,2 options
+2025-153-Q09B-i,2025-153,FL-1caa3b8349,17,options,2 options
+2025-162-Q01-iii,2025-162,FL-08aa93a5c5,4,options,2 options
+2025-162-Q05B,2025-162,FL-08aa93a5c5,9,text-layer,numbers not found in the page text: 162 2025
+2025-162-Q07A-iv,2025-162,FL-08aa93a5c5,11,options,2 options
+2025-162-Q07B-iv,2025-162,FL-08aa93a5c5,13,options,2 options
+2025-162-Q09A-ii,2025-162,FL-08aa93a5c5,15,options,2 options
+2025-162-Q09B-ii,2025-162,FL-08aa93a5c5,17,options,2 options
+2025-163-Q01-iii,2025-163,FL-b27def8531,4,options,2 options
+2025-163-Q05B,2025-163,FL-b27def8531,9,text-layer,numbers not found in the page text: 163 2 2025
+2025-163-Q07A-iv,2025-163,FL-b27def8531,11,options,2 options
+2025-163-Q07B-iv,2025-163,FL-b27def8531,13,options,2 options
+2025-163-Q09A-ii,2025-163,FL-b27def8531,15,options,2 options
+2025-163-Q09B-ii,2025-163,FL-b27def8531,17,options,2 options
+2025-172-Q05B,2025-172,FL-9cea2dec2b,9,text-layer,numbers not found in the page text: 172 2025
+2025-172-Q07A-iv,2025-172,FL-9cea2dec2b,11,options,2 options
+2025-172-Q07B-iv,2025-172,FL-9cea2dec2b,13,options,2 options
+2025-172-Q08A-ii,2025-172,FL-9cea2dec2b,14,options,2 options
+2025-172-Q09A-ii,2025-172,FL-9cea2dec2b,16,options,2 options
+2025-172-Q09B-ii,2025-172,FL-9cea2dec2b,17,options,2 options
+2025-173-Q05B,2025-173,FL-7bd6447c26,9,text-layer,numbers not found in the page text: 173 2 2025
+2025-173-Q07A-iv,2025-173,FL-7bd6447c26,11,options,2 options
+2025-173-Q07B-iv,2025-173,FL-7bd6447c26,13,options,2 options
+2025-173-Q08A-ii,2025-173,FL-7bd6447c26,14,options,2 options
+2025-173-Q09A-ii,2025-173,FL-7bd6447c26,16,options,2 options
+2025-173-Q09B-ii,2025-173,FL-7bd6447c26,17,options,2 options
+2025C-1S2-Q05B,2025C-1S2,FL-e2e268f4c3,7,text-layer,numbers not found in the page text: -1
+2025C-1S2-Q07A-v,2025C-1S2,FL-e2e268f4c3,10,options,2 options
+2025C-1S2-Q07B-ii,2025C-1S2,FL-e2e268f4c3,11,options,2 options
+2025C-1S2-Q08B-iv,2025C-1S2,FL-e2e268f4c3,14,options,2 options
+2025C-1S2-Q09A-i,2025C-1S2,FL-e2e268f4c3,15,options,2 options
+2025C-1S2-Q09A-v,2025C-1S2,FL-e2e268f4c3,15,options,2 options
+2025C-1S2-Q09B-i,2025C-1S2,FL-e2e268f4c3,16,options,2 options
+2025C-1S3-Q05B,2025C-1S3,FL-92d8d4ac29,7,text-layer,numbers not found in the page text: -1 2025
+2025C-1S3-Q07A-v,2025C-1S3,FL-92d8d4ac29,10,options,2 options
+2025C-1S3-Q07B-ii,2025C-1S3,FL-92d8d4ac29,11,options,2 options
+2025C-1S3-Q08B-iv,2025C-1S3,FL-92d8d4ac29,14,options,2 options
+2025C-1S3-Q09A-i,2025C-1S3,FL-92d8d4ac29,15,options,2 options
+2025C-1S3-Q09A-v,2025C-1S3,FL-92d8d4ac29,15,options,2 options
+2025C-1S3-Q09B-i,2025C-1S3,FL-92d8d4ac29,16,options,2 options
+2025-111-Q07B-iv,2025-111,FL-5d3e98c584,10,lint-arset,a second ARSET in 2025-111 (the first is on 2025-111-Q07A-vi; card D6)
+2025-112-Q07B-iv,2025-112,FL-bb2aa23084,10,lint-arset,a second ARSET in 2025-112 (the first is on 2025-112-Q07A-vi; card D6)
+2025-113-Q07B-iv,2025-113,FL-0bd9567c63,10,lint-arset,a second ARSET in 2025-113 (the first is on 2025-113-Q07A-vi; card D6)
+2025-121-Q07B-iii,2025-121,FL-9cd2b9d697,11,lint-arset,a second ARSET in 2025-121 (the first is on 2025-121-Q07A-ii; card D6)
+2025-122-Q07B-iii,2025-122,FL-cf72e0d794,10,lint-arset,a second ARSET in 2025-122 (the first is on 2025-122-Q07A-ii; card D6)
+2025-123-Q07B-iii,2025-123,FL-1d099c9553,10,lint-arset,a second ARSET in 2025-123 (the first is on 2025-123-Q07A-ii; card D6)
+2025-161-Q07B-v,2025-161,FL-2234c7553e,13,lint-arset,a second ARSET in 2025-161 (the first is on 2025-161-Q07A-v; card D6)
+2025-162-Q07B-v,2025-162,FL-08aa93a5c5,13,lint-arset,a second ARSET in 2025-162 (the first is on 2025-162-Q07A-v; card D6)
+2025-163-Q07B-v,2025-163,FL-b27def8531,13,lint-arset,a second ARSET in 2025-163 (the first is on 2025-163-Q07A-v; card D6)
+2025-171-Q07B-v,2025-171,FL-adde283131,13,lint-arset,a second ARSET in 2025-171 (the first is on 2025-171-Q07A-v; card D6)
+2025-172-Q07B-v,2025-172,FL-9cea2dec2b,13,lint-arset,a second ARSET in 2025-172 (the first is on 2025-172-Q07A-v; card D6)
+2025-173-Q07B-v,2025-173,FL-7bd6447c26,13,lint-arset,a second ARSET in 2025-173 (the first is on 2025-173-Q07A-v; card D6)

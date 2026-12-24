@@ -1,0 +1,37 @@
+instance_id,paper_id,file_id,source_page,check,detail
+2024-111-Q05A,2024-111,FL-3d63e5b72d,8,text-layer,numbers not found in the page text: 111
+2024-111-Q07B-v,2024-111,FL-3d63e5b72d,12,options,3 options
+2024-121-Q05A,2024-121,FL-4648e85fa1,9,text-layer,numbers not found in the page text: 121
+2024-121-Q06B,2024-121,FL-4648e85fa1,11,text-layer,numbers not found in the page text: 121 2024
+2024-131-Q05A,2024-131,FL-e2184d2b17,9,text-layer,numbers not found in the page text: 131
+2024-141-Q07A-vi,2024-141,FL-8eba00db3b,10,options,3 options
+2024-141-Q07B-v,2024-141,FL-8eba00db3b,11,options,3 options
+2024-151-Q05A,2024-151,FL-071fb60f0d,7,text-layer,numbers not found in the page text: 151 2024
+2024-151-Q07A-vi,2024-151,FL-071fb60f0d,10,options,3 options
+2024C-1S1-Q01-ix,2024C-1S1,FL-586ee09d61,4,options,5 options
+2024C-1S1-Q02-v,2024C-1S1,FL-586ee09d61,6,options,3 options
+2024C-1S1-Q05A,2024C-1S1,FL-586ee09d61,7,text-layer,numbers not found in the page text: -1 2024
+2024-112-Q05A,2024-112,FL-d20d4b37c6,8,text-layer,numbers not found in the page text: 112 2024
+2024-112-Q07B-v,2024-112,FL-d20d4b37c6,12,options,3 options
+2024-113-Q05A,2024-113,FL-37e234fdd5,8,text-layer,numbers not found in the page text: 113
+2024-113-Q07B-v,2024-113,FL-37e234fdd5,12,options,3 options
+2024-122-Q05A,2024-122,FL-8fd7bc1b6f,9,text-layer,numbers not found in the page text: 122
+2024-123-Q05A,2024-123,FL-511bc3dfb5,9,text-layer,numbers not found in the page text: 123
+2024-132-Q05A,2024-132,FL-0fd018d2ed,9,text-layer,numbers not found in the page text: 132
+2024-133-Q05A,2024-133,FL-85dd52cc36,9,text-layer,numbers not found in the page text: 133 2024
+2024-142-Q07A-vi,2024-142,FL-f665381864,10,options,3 options
+2024-142-Q07B-v,2024-142,FL-f665381864,11,options,3 options
+2024-143-Q07A-vi,2024-143,FL-5d74805732,10,options,3 options
+2024-143-Q07B-v,2024-143,FL-5d74805732,11,options,3 options
+2024-152-Q07A-vi,2024-152,FL-416cf89028,10,options,3 options
+2024-152-Q05A,2024-152,FL-416cf89028,7,text-layer,numbers not found in the page text: 152 2024
+2024-153-Q05A,2024-153,FL-9279c27c18,7,text-layer,numbers not found in the page text: 153 2024
+2024-153-Q07A-vi,2024-153,FL-9279c27c18,9,options,3 options
+2024C-1S2-Q01-ix,2024C-1S2,FL-86231eb1ac,4,options,5 options
+2024C-1S2-Q02-v,2024C-1S2,FL-86231eb1ac,6,options,3 options
+2024C-1S2-Q05A,2024C-1S2,FL-86231eb1ac,7,shuffle,differs from 2024C-1S1-Q05A in givens
+2024C-1S2-Q05A,2024C-1S2,FL-86231eb1ac,7,text-layer,numbers not found in the page text: -1 2024
+2024C-1S3-Q01-ix,2024C-1S3,FL-b0d2c59ad5,4,options,5 options
+2024C-1S3-Q02-v,2024C-1S3,FL-b0d2c59ad5,6,options,3 options
+2024C-1S3-Q05A,2024C-1S3,FL-b0d2c59ad5,7,shuffle,differs from 2024C-1S1-Q05A in givens
+2024C-1S3-Q05A,2024C-1S3,FL-b0d2c59ad5,7,text-layer,numbers not found in the page text: -1 2024

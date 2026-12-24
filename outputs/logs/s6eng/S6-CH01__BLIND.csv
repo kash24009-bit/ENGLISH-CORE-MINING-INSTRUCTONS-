@@ -1,0 +1,20 @@
+instance_id,blind_code,confidence,reason
+2024-111-Q01-ix,EN-01-014,H,"Pick the headlines that do not correspond with the passage; not the best title, so not 006."
+2024-151-Q01-vii,EN-01-025,H,"Key lists any two benefits the passage states; no claim to prove, no why."
+2024C-1S1-Q01-iv,EN-01-026,H,"Says evidence from the text to support a stated view; two points, about 40 words."
+2025-121-Q01-vi,EN-01-011,H,Asks only what the quoted phrase refers to; nothing else named to conclude.
+2025-141-Q01-iv,EN-01-012,H,Word analogy with a blank; a same-meaning pair to complete.
+2025-151-Q01-ii,EN-01-009,H,Why the writer calls air pollution by a name: 009 says exactly this.
+2025-151-Q01-vi,EN-01-002,H,Complete a sentence with one advantage stated in the paragraph; no why.
+2025-161-Q01-vii,EN-01-002,H,One stated benefit in a line.
+2025-171-Q01-i,EN-01-004,H,Asks why the writer uses the name; key gives a reason. 020 and 007 come second.
+2025C-1S1-Q01-vi,EN-01-026,H,"Two instances for a stated quality; the question says instances, so evidence, not 025."
+2026-111-Q01-iii,EN-01-011,M,"Quoted line suggests what, nothing else named: word meaning. 010 close, as a whole statement is quoted."
+2026-111-Q01-ix,EN-01-012,H,Word analogy; opposite-meaning pair to complete.
+2026-111-Q01-x,EN-01-029,H,"How a journey challenges accepted beliefs, two points; 029 names this."
+2026-141-Q01-ix,EN-01-011,M,Asks only about the expression; key is its meaning. 010 close because the stem says inference.
+2026-151-Q01-iv,EN-01-013,M,"How the writer emphasizes; options say what the writer does. 001 close, as the key restates a benefit."
+2026-151-Q01-x,EN-01-009,H,Best explains why robotics is a catalyst: a reason.
+2026C-171-Q01-vii,EN-01-012,H,Word analogy; same-meaning pair to complete.
+SQP2627-301-Q01-I,EN-01-018,H,Which evidence tells us a claim the question already states.
+SQP2627-301-Q01-X,EN-01-006,H,Asks for the main idea of the whole passage.

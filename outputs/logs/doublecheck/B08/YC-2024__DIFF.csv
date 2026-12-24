@@ -1,0 +1,61 @@
+instance_id,field,part_value,check_value,detail,resolved
+2024-151-Q01-ix,numbers,40,,only in the checker's reading: -; only in the vault: ['40'],vault right
+2024-151-Q05A,numbers,1 120 150 151 2024 55,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2024-132-Q04A,numbers,10 50 6,10 6,only in the checker's reading: -; only in the vault: ['50'],vault right
+2024-132-Q05A,numbers,1 120 132 150 2024 5,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2024-113-Q03A,numbers,50,,only in the checker's reading: -; only in the vault: ['50'],vault right
+2024-113-Q05A,numbers,1 113 120 150 2024,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2024-113-Q12A,numbers,120 150,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2024-111-Q01-iv,numbers,40,,only in the checker's reading: -; only in the vault: ['40'],vault right
+2024-111-Q05A,numbers,1 111 120 150 2024,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2024-152-Q05A,numbers,1 120 150 152 2024 36 45,36,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2024-121-Q02-ii,numbers,40,,only in the checker's reading: -; only in the vault: ['40'],vault right
+2024-121-Q05A,numbers,1 120 121 150 2024 317,317,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2024-123-Q05A,numbers,1 120 123 150 2024,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2024C-1S1-Q05A,numbers,-1 1 120 150 2024,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2024-133-Q05A,numbers,1 120 133 150 2024 5,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2024-133-Q06A,numbers,120 150,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2024-133-Q12A,numbers,120 150,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2024C-1S2-Q04A,numbers,50,,only in the checker's reading: -; only in the vault: ['50'],vault right
+2024C-1S2-Q05A,numbers,-1 1 120 150 2024,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2024-122-Q04A,numbers,50,,only in the checker's reading: -; only in the vault: ['50'],vault right
+2024-122-Q05A,numbers,1 120 122 150 2024 76,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2024-153-Q05A,numbers,1 120 150 153 2024 40,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2024-153-Q12A,numbers,120 150,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2024C-1S3-Q05A,numbers,-1 1 120 150 2024,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2024-112-Q03A,numbers,50,,only in the checker's reading: -; only in the vault: ['50'],vault right
+2024-112-Q05A,numbers,1 112 120 150 2024 33,33,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2024-131-Q05A,numbers,1 120 131 150 2024 24 7,24 7,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2024-131-Q13A,numbers,120 150,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2024-142-Q05A,numbers,1 120 142 150 2024 43,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2024-142-Q12A,numbers,120 150,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2024-111-Q10-iii,step_marks,1 | 0.5 | 0.5,2,scoring-line marks differ,vault right
+2024-111-Q12A,step_marks,? | ? | ? | 3 | 1 | 0.5 | 0.5,3 | 1 | 0.5 | 0.5,scoring-line marks differ,vault right
+2024-121-Q08A-i,key,A,,answer keys differ,vault right
+2024-121-Q09A-i,key,A,,answer keys differ,vault right
+2024-121-Q12A,step_marks,? | ? | ? | ? | ? | ? | ? | ? | ? | 3 | 1 | 0.5 | 0.5,3 | 1 | 0.5 | 0.5,scoring-line marks differ,vault right
+2024-122-Q12A,step_marks,? | ? | ? | 3 | 1 | 0.5 | 0.5,3 | 1 | 0.5 | 0.5,scoring-line marks differ,vault right
+2024-123-Q12B,step_marks,? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | 3 | 1 | 0.5 | 0.5,3 | 1 | 0.5 | 0.5,scoring-line marks differ,vault right
+2024-131-Q11-i,step_marks,1 | 0.5 | 0.5,2,scoring-line marks differ,vault right
+2024-131-Q10-iii,step_marks,1 | 0.5 | 0.5,2,scoring-line marks differ,vault right
+2024-133-Q12A,step_marks,? | ? | ? | ? | ? | ? | ? | ? | 3 | 1 | 0.5 | 0.5,3 | 1 | 0.5 | 0.5,scoring-line marks differ,vault right
+2024-141-Q09A-v,key,A,,answer keys differ,vault right
+2024-141-Q07B-v,key,A,,answer keys differ,vault right
+2024-142-Q13A,step_marks,? | ? | ? | 3 | 1 | 0.5 | 0.5,3 | 1 | 0.5 | 0.5,scoring-line marks differ,vault right
+2024-142-Q12A,step_marks,? | ? | ? | 3 | 1 | 0.5 | 0.5,3 | 1 | 0.5 | 0.5,scoring-line marks differ,vault right
+2024-143-Q13B,step_marks,? | ? | ? | 3 | 1 | 0.5 | 0.5,3 | 1 | 0.5 | 0.5,scoring-line marks differ,vault right
+2024-151-Q12A,step_marks,? | ? | ? | ? | ? | ? | ? | ? | ? | ? | 3 | 1 | 0.5 | 0.5,3 | 1 | 0.5 | 0.5,scoring-line marks differ,vault right
+2024-151-Q10-iii,step_marks,1 | 0.5 | 0.5,2,scoring-line marks differ,vault right
+2024-151-Q07A-vi,key,A,,answer keys differ,vault right
+2024-151-Q10-ii,step_marks,1 | 0.5 | 0.5,2,scoring-line marks differ,vault right
+2024-152-Q10-v,step_marks,1 | 0.5 | 0.5,2,scoring-line marks differ,vault right
+2024-152-Q12A,step_marks,? | ? | ? | 3 | 1 | 0.5 | 0.5,3 | 1 | 0.5 | 0.5,scoring-line marks differ,vault right
+2024-153-Q10-i,step_marks,1 | 0.5 | 0.5,2,scoring-line marks differ,vault right
+2024-153-Q11-i,step_marks,1 | 0.5 | 0.5,2,scoring-line marks differ,vault right
+2024C-1S1-Q10-vi,step_marks,0.5 | 0.5 | 0.5 | 0.5,0.5 | 0.5 | 1,scoring-line marks differ,vault right
+2024C-1S1-Q10-i,step_marks,1 | 0.5 | 0.5,1 | 1,scoring-line marks differ,vault right
+2024C-1S1-Q08A-iii,key,A,,answer keys differ,vault right
+2024C-1S1-Q12B,step_marks,? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | 3 | 1 | 0.5 | 0.5,3 | 1 | 0.5 | 0.5,scoring-line marks differ,vault right
+2024C-1S1-Q10-ii,step_marks,1 | 0.5 | 0.5,1 | 1,scoring-line marks differ,vault right
+2024C-1S2-Q10-i,step_marks,0.5 | 0.5 | 0.5 | 0.5,0.5 | 0.5 | 1,scoring-line marks differ,vault right
+2024C-1S3-Q10-vi,step_marks,1 | 0.5 | 0.5,1 | 1,scoring-line marks differ,vault right

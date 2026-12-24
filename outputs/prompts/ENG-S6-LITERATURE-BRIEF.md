@@ -1,0 +1,8 @@
+# Added brief for a literature chapter (07, 09 to 25) · B09, 2026-12-23
+Read after ENG-S6-READER-BRIEF.md and ENG-S6-RULES.md.
+- **Extract questions (rows with a case_id): E3 with S1 and S7.** Chapter 08 (Lost Spring) is the model. For the same demand and format use the same wording of name and asks_you_to as its code, with your text's title: `grep '^EN-08' /home/claude/vault/j/REGISTRY.csv` (VERIFIED codes only). In a poem "the poet" or "the speaker" stands where 08 says "the narrator". Skeletons as S6: the kind of answer, never a row's key.
+- **Short and long answers (rows without a case_id): E4, E5, S2, S3.** Read every scoring line first (`eng_full.py`). The code is the idea the content points reward; the name states that idea so well that the answer could be written from it. Before you issue a code, look for every other row of the chapter, in any year, that one prepared answer to that idea would also serve: wording differs between years, ideas return. Before you join two rows, read both lists of points: a point one of them insists on that the other never touches keeps them apart.
+- **Two-text long answers (also_chapter= in extra):** the name carries both texts and the shared idea (12 words or fewer; shorten a title if needed); skill=comparison.
+- **Families:** the short answer, the long answer and the extract code on one idea or one demand share a family.
+- **Seeds:** every seed of the chapter stays DRAFT (E7).
+- **Zero-mark or empty lines** (a scheme that prints no answer, or "full marks if attempted"): decide by the question and by the lines of the same question in other papers; say so in the return; the skeleton then takes the points of a row that has them, or says "INFERRED (no printed points): ..." if none has.

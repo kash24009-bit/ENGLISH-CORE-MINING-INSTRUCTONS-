@@ -399,3 +399,11 @@ Every line below was written by eng_gate.py from the data, never typed.
 ## 2026-12-24T06:22:12Z | checkpoint | D verification report names both fix units
 - validate: 16/16 checks pass
 - pack: ENG-VAULT-B09-20261224-0622-14625r.json
+
+## 2026-12-24T06:27:16Z | FIX-3 | OTHER | GATE PASS
+- part files: STEP-AWARDS 2, ERRATA 4
+- merged 2 row(s) into l1/STEP-AWARDS.csv · now 4352
+- merged 4 row(s) into l1/ERRATA.csv · now 584
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: ENG-VAULT-B09-20261224-0627-14631r.json

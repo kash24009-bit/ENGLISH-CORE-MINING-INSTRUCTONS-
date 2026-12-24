@@ -1,0 +1,95 @@
+kind,code_a,code_b,rows,ruling,reason
+once,EN-07-007,EN-07-012,2024-131-Q09A-v,keep,"E3 and E8: the only MCQ character code of this text; the same demand in the other format stays apart, same family"
+once,EN-07-009,,2024-131-Q09A-vi,keep,S1 line 6: the only main-idea code of this text
+once,EN-07-010,,2024-131-Q09A-i,keep,"S9: sensory details to be listed are device, a code of their own; no other device code in this text"
+once,EN-07-014,EN-07-015,2024-131-Q09A-iii,keep,"S1 lines 14 and 2: a fact to be given in words, against a statement to be judged"
+once,EN-07-015,EN-07-014,2024-141-Q09A-iii,keep,S1 line 2 comes before line 14: a statement to be judged True or False
+once,EN-07-016,EN-07-013,2024-141-Q09A-iv,keep,S9: through these words the speaker urges is purpose; the reason code asks what made someone act
+once,EN-07-017,,2024-141-Q09A-v,keep,S1 line 3: the only evidence-line code of this text
+once,EN-07-019,EN-07-018,2026-131-Q10-i,keep,"S2: the points are what Franz himself did not do; whom M. Hamel blames, the points of EN-07-018, would not earn the mark"
+once,EN-07-025,EN-07-023,2024-122-Q10-i,keep,S2: 0.5 for what tempted him and 0.5 for not giving in; no other code of the way to school touches either half
+once,EN-07-026,EN-07-020,2024-121-Q10-i,keep,S2: asks what the news was; EN-07-020 rewards why a loss makes people see the value of their language: two ideas on one order
+once,EN-07-027,EN-07-028,2024-123-Q10-i,keep,"S2: the villagers and why they came; EN-07-028 is about M. Hamel, a second person"
+once,EN-07-028,EN-07-027,2025C-1S1-Q10-i,keep,S2: M. Hamel calm on his last day after 40 years; the villagers are another code
+once,EN-07-029,EN-07-021,2026-121-Q12B,keep,E5 and S2: a long answer on two texts never shares a code with a short one; the only answer on this text and The Interview named in this order
+once,EN-07-030,EN-07-031,2026-141-Q12B,keep,E4: casual neglect against effort; EN-07-031 rewards the origin of two fears and the change they bring
+once,EN-07-031,EN-07-030,2026C-171-Q12B,keep,E4: two fears set side by side; the casual attitude that EN-07-030 rewards is not among the points
+once,EN-07-034,EN-07-033,2024-121-Q12A,keep,E4: how two boys look at school; the points of EN-07-033 are conquest and poverty
+once,EN-07-035,EN-07-036,2024-113-Q12A,keep,E4: why education matters under oppression; EN-07-036 rewards what the youth should do for the nation
+once,EN-07-036,EN-07-035,2024-152-Q12B,keep,"E4: service, identity and concern for others asked of the youth; the schools and teachers of EN-07-035 are not among the points"
+once,EN-08-009,,2026-131-Q09A-vi,keep,S1 line 3: the only evidence-line code of this text
+once,EN-08-010,,2024-121-Q09A-vi,keep,S1 line 6: the only main-idea code of this text
+once,EN-08-012,,2026-131-Q09A-iii,keep,S1 line 4c: the question itself uses the word irony; the only device code of this text
+once,EN-08-017,EN-08-016,2026C-171-Q10-ii,keep,"E4 names this very idea as its example of a code; poverty and the vicious circle stand on both lists, but no leader and fear of the police only here, tradition, caste and schooling only in EN-08-016"
+once,EN-08-019,EN-08-024,2026-123-Q10-iv,keep,S2: loss of freedom at the tea stall; EN-08-024 is the cost of a game
+once,EN-08-020,EN-08-019,2026-151-Q10-ii,keep,"S3: the title to be justified, for all poor children; EN-08-019 is one boy at one job"
+once,EN-08-021,EN-08-028,2026-152-Q10-ii,keep,S2: what garbage means to elders and to children; EN-08-028 explains a line on the boys who come and go
+once,EN-08-023,EN-08-022,2025C-1S1-Q10-ii,keep,"S2: 0.5 is for the colours of the bangles, which EN-08-022 never touches"
+once,EN-08-024,EN-08-019,2025-121-Q10-vi,keep,S2: poverty and an expensive game; no other code has this point
+once,EN-08-026,EN-08-025,2024-133-Q10-i,keep,"S2: asks about both boys, and Saheb has a point of his own; EN-08-025 is Mukesh alone"
+once,EN-08-027,EN-08-025,2024-131-Q10-i,keep,"S2 and S3: why the dream looks out of reach, the opposite of how he dares to dream"
+once,EN-08-028,EN-08-021,2024-121-Q10-ii,keep,S2: who the boys are and why like birds; see EN-08-021
+once,EN-08-030,EN-11-034,2024-143-Q12B,keep,"E4: apathy and exploitation; no answer on the same two texts in chapter 11 rewards it (fear, a leader, advice, two attitudes), so no twin"
+once,EN-08-033,EN-08-013,2025-111-Q09B-v,keep,"E3 and E8: the only MCQ reason code of this text; the same demand in the other format stays apart, same family"
+once,EN-08-034,EN-08-032,2026-131-Q09A-ii,keep,"E3 and E8: the only MCQ inference code of this text; the same demand in the other format stays apart, same family"
+once,EN-09-005,EN-09-006,2024-131-Q09B-iii,keep,"E3 and E8: the only MCQ fact code of this text; the same demand in the other format stays apart, same family"
+once,EN-09-006,EN-09-005,2024-131-Q09B-ii,keep,E3 and E8: the only written fact code of this text; same family as the MCQ one
+once,EN-09-007,,2024-131-Q09B-v,keep,S1 line 13: the only reason code of this text
+once,EN-09-008,,2024-131-Q09B-iv,keep,S1 line 8: the only character code of this text
+once,EN-09-009,,2024-131-Q09B-i,keep,S1 line 3: the only evidence-line code of this text
+once,EN-09-010,,2024-131-Q09B-vi,keep,"S9: what makes the style autobiographical is device, a code of its own"
+once,EN-09-015,EN-09-013,2025C-1S1-Q10-vi,keep,S2: needs Warm Lake and the end of the fear; EN-09-013 stops at what the pool did to him
+once,EN-09-017,EN-09-012,2024C-1S1-Q10-ii,keep,"S3: the title as a metaphor, with the river and the pool as well as the beach"
+once,EN-09-018,,2024C-1S2-Q10-ii,keep,"S2: shame at his body, 0.5, and what he did about it, 0.5; touched by no other code"
+once,EN-09-020,EN-09-021,2025-123-Q12A,keep,E5: other second text; its twin is EN-11-029 (S9)
+once,EN-09-021,EN-09-020,2026-131-Q12B,keep,E5: other second text; three points of contrast are needed
+once,EN-09-022,EN-09-011,2026-151-Q12A,keep,"E5 and S2: a long answer on two texts, looking inward; no twin in chapter 16"
+once,EN-10-007,EN-10-015,2026-141-Q09A-ii,keep,"E3 and E8: the only MCQ evidence-line code of this text; the same demand in the other format stays apart, same family"
+once,EN-10-009,,2025-141-Q09A-vi,keep,S1 line 10: the words are said to make the listener feel something; the only purpose code of this text
+once,EN-10-010,,2025-111-Q09A-iii,keep,S1 line 4c: the question itself uses the word irony; the only device code of this text
+once,EN-10-015,EN-10-007,2025-111-Q09A-vi,keep,"E3 and E8: the only written evidence-line code of this text; the instance is quoted, not picked"
+once,EN-10-017,EN-10-016,2026-112-Q10-vi,keep,S2: why she wants him to stay; what her kindness does to him earns nothing here
+once,EN-10-018,EN-10-017,2026-121-Q10-ii,keep,"S2: what the father says of her arguments, persuasive and moral; her own reasons are EN-10-017"
+once,EN-10-019,EN-10-021,2026-122-Q10-ii,keep,S2: loneliness is why the crofter opens his door; the theft is not among the points
+once,EN-10-020,EN-10-021,2026C-172-Q10-i,keep,S2: to convince a doubting guest that he earned the money; no other code has this point
+once,EN-10-023,EN-10-024,2026C-173-Q10-i,keep,S2: why the ironmaster is kind; EN-10-024 is what the peddler says once the mistake is found
+once,EN-10-024,EN-10-023,2024-111-Q10-iii,keep,S2: the peddler in his own defence; the mistake itself is EN-10-023
+once,EN-10-025,EN-10-026,2026-152-Q10-iii,keep,S2: why she came; how she won his trust is another point
+once,EN-10-026,EN-10-025,2026-153-Q10-iii,keep,S2: the promise that he may leave as freely as he came; why she came would earn nothing
+once,EN-10-028,EN-10-027,2024-121-Q10-iii,keep,S2: 0.5 for the entertaining side and 0.5 for the philosophical one; EN-10-027 has only the second
+once,EN-10-029,,2026-131-Q12A,keep,E5: the only answer on this text and Going Places; none in chapter 14 names The Rattrap
+once,EN-10-030,,2025-111-Q12A,keep,E5: the only answer on this text and Poets and Pancakes; chapter 12 has no long answer
+once,EN-10-031,EN-07-032,2025-142-Q12B,keep,"S9: the same two texts and idea with the other text named first, so both stay"
+once,EN-10-032,,2025C-1S1-Q12B,keep,E5: the only answer on this text and Indigo; none in chapter 11 names The Rattrap
+once,EN-10-033,,2024-151-Q12B,keep,E5: the only answer on this text and Lost Spring; none in chapter 08 names The Rattrap
+lookalike,EN-07-014,EN-07-015,2024-131-Q09A-iii 2024-141-Q09A-iii,keep,"(d) S1 lines 14 and 2: a fact to be given, against a statement to be judged True or False"
+lookalike,EN-07-033,EN-07-034,2 and 1 rows,keep,"(d) E4: conquest and poverty as causes, against how each boy looks at school; no point on both lists but a schooling denied"
+lookalike,EN-08-007,EN-08-033,2 and 1 rows,keep,"(d) S1 lines 14 and 13: a stated fact, against the reason why the writer calls a life so"
+lookalike,EN-10-016,EN-10-026,2 and 1 rows,keep,"(d) S2: what her kindness changes in him over the Christmas stay, against the one promise that made him come"
+lookalike,EN-10-019,EN-10-021,1 and 2 rows,keep,"(d) S2: why the crofter welcomed him, against how he repaid it; no point in common"
+list,EN-07-020,EN-07-037,2024-111-Q10-ii (and its shuffles 2024-112 and 2024-113),split,"(a) E4 and ENG-10 3.1: the 2026 list gives only causes (no more French lessons, taken by force), the 2024 list only scenes that show it; no point on both, so the skeleton of one earns nothing on the other. EN-07-020 keeps the causes, new code EN-07-037 has the examples"
+list,EN-07-024,,2026-112-Q10-iv 2026-152-Q10-i,keep,"(a) S2: the rules of participles stand on both lists; one answer, afraid of a scolding as they were not learnt, is full in both"
+list,EN-09-012,,2024C-1S3-Q10-ii 2026-111-Q10-iv,keep,"(a) S2: frightened, with terror in his heart at the waves, stands on both lists; one answer, knocked down by waves and left in terror of water, is full in both"
+list,EN-09-014,,2024-141-Q10-ii 2024-142-Q10-ii 2024-143-Q10-ii 2026-113-Q10-iii 2026-122-Q10-iii,keep,"(a) S2: strong will, perseverance and a systematic approach stand on both lists; the skeleton says when two are needed"
+list,EN-10-016,EN-10-026,2026-151-Q10-iii SQP2627-301-Q10-IV,keep,(a) S2: her genuine kindness that transforms him stands on both lists; EN-10-026 is another scene with one point of its own
+list,EN-10-021,EN-10-019,2024C-1S2-Q10-iii 2026-123-Q10-ii,keep,"(a) S2: no, he stole the thirty kronor, is full in both, as the 2024 scheme accepts it too; EN-10-019 has no point in common"
+list,EN-10-027,,2024C-1S1-Q10-iii 2026-143-Q10-i,keep,"(a) S2: the temptations of the world stand on both lists; one answer, the world whose baits he has overcome, is full in both"
+list,EN-10-014,EN-21-012,2025-111-Q09A-v,reword,"(b) S1 line 15: not a person but an animal, and the key, a living and survival, is a conclusion from a hint, neither a stated fact nor a quality, so inference. The row of chapter 21 is detail (what the man does), that of chapter 14 character (the key gives a quality), all three as the brief reads role of. asks_you_to and skeleton reworded: S13, they repeated two stems"
+list,EN-09-020,EN-11-029,2025-123-Q12A 2025-122-Q12A,reword,(c) S9 twin: sixteen of the points are printed in both schemes; note names the twin
+list,EN-10-031,EN-07-032,2025-142-Q12B 2025-123-Q12B 2025-161-Q12A 2024-143-Q12A,reword,"(c) S9 twin: both regret and mend their ways, one through Edla; both notes name the twin, as both chapters are in this part"
+list,EN-08-029,EN-18-032,2025-141-Q12B 2026-141-Q12A 2024-141-Q12B,reword,"(c) S9 twin: inequality, apathy, greedy good-doers and the vicious circle stand on both lists; note names the twin"
+list,EN-08-030,EN-11-028,EN-11-032 EN-11-033 EN-11-034,keep,"(c) Same two texts, other ideas: a leader, two attitudes, advice, fear; no twin"
+list,EN-07-029,EN-13-034,2026-121-Q12B 2024-122-Q12B,keep,"(c) Same two texts, other idea: M. Hamel on responsibility and the nation, no point on The Interview; no twin"
+list,EN-07-018,EN-07-024,2026-152-Q10-i against 2026-133-Q10-i and 2025C-1S2-Q10-i,keep,"(e) Holds: 2026-152-Q10-i on EN-07-024, the other two on EN-07-018"
+list,EN-07-005,,2025-121-Q09B-i 2024-141-Q09A-i,keep,(e) Holds: both on EN-07-005
+sweep,EN-08-008,EN-08-005,2026-131-Q09A-v,reword,"S1 line 10 read with S11: the options name jobs a line can do, not meanings and not feelings, so purpose. S6: asks_you_to and skeleton printed the keys of both rows; taken out"
+sweep,EN-10-005,EN-10-006,2026-111-Q09B-ii,keep,"S11 read: the key says what the thing stands for, not a quality of a person: word meaning"
+sweep,EN-08-013,,2024-121-Q09A-iv,reword,"S10 read: the key says why it is so, not what the writer means to show: reason. S13: asks_you_to listed what the rows asked (have, wear); general words now"
+sweep,EN-08-014,,2024-121-Q09A-v 2024-151-Q09A-iii,keep,S1 line 8 and S12: a wish of the children and a feeling stirred in readers: character
+sweep,EN-08-032,EN-08-031,2024-151-Q09A-iv,keep,S7(f) read: the question asks for an inference from a whole line and the key draws one on the promise: inference
+sweep,EN-10-012,EN-10-013,2025-141-Q09A-v 2026-141-Q09A-v,reword,"S14 and S9 read: the blank of the first is what he wants (character), that of the second what moves her (reason): both right. S13: asks_you_to of both codes repeated stems; general words now"
+sweep,EN-10-008,,2025-141-Q09A-iv,reword,S13: asks_you_to repeated a stem (the spirit of Christmas); now a custom or a situation (S14)
+sweep,EN-10-011,,2026-111-Q09B-iv,reword,S13: name and asks_you_to repeated a word of one stem (warning); the demand is unchanged
+sweep,EN-07-008,,2025-121-Q09B-iv 2024C-1S1-Q09A-vi,reword,"S9 read: the key gives the cause of the feeling, so reason. S13: asks_you_to repeated words of a stem and a key; now the cause of a feeling"
+sweep,EN-08-007,EN-09-005,2024-111-Q09A-i 2024-151-Q09A-ii 2024-131-Q09B-iii,reword,"S13: asks_you_to of both codes listed what the rows asked; now who, what, when, where, how"
+sweep,EN-06-001,EN-06-003,93 rows of chapter 06,keep,"S8: stems and schemes read; the 8 rows of EN-06-003 set two sides, none of the 38 rows of EN-06-001 does; no code used once and no look-alike in chapter 06"

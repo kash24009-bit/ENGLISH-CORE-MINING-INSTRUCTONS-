@@ -369,3 +369,10 @@ Every line below was written by eng_gate.py from the data, never typed.
 - validate: 16/16 checks pass
 - PROGRESS: line ticked
 - pack: ENG-VAULT-B09-20261224-0618-14568r.json
+
+## 2026-12-24T06:19:14Z | S8-FILES | OTHER | GATE PASS
+- part files: ERRATA 57
+- merged 57 row(s) into l1/ERRATA.csv · now 580
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: ENG-VAULT-B09-20261224-0619-14625r.json

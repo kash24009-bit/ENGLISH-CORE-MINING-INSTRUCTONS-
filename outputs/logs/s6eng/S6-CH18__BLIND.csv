@@ -1,0 +1,9 @@
+instance_id,blind_code,confidence,reason
+2024-141-Q07A-vi,EN-18-014,H,Asks which given word rhymes with a line by the rhyme scheme; no other code covers rhyme.
+2025C-1S1-Q07B-ii,EN-18-011,H,"Stem itself says tone of the first three lines; 006 close, but it excludes questions saying tone."
+2026-111-Q07B-i,EN-18-006,H,"Asks the emotion the speaker reveals in quoted words; tone not said, so not 011."
+2026-121-Q07A-iv,EN-18-024,H,"Stem says symbolizes: what a named symbol stands for, written; 016 close, but question names the device."
+2026-121-Q07A-vi,EN-18-022,H,"Asks the message the poet conveys in the whole excerpt; 026 is own advice, not asked."
+2026-131-Q07B-i,EN-18-005,H,"Asks what two lines refer to; no feeling, condition or device named; 007 came nearest."
+2026-131-Q07B-vi,EN-18-004,H,Assertion-reason item on the extract; the only A-R code.
+SQP2627-301-Q07B-VI,EN-18-010,H,"Idea most strongly conveyed through the whole extract is main idea; 007 close, but checks separate ideas."

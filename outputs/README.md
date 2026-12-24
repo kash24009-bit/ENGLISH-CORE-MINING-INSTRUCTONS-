@@ -1,8 +1,8 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-24T06:17:27Z · batch B09.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-24T06:18:40Z · batch B09.*
 
 ## Where things stand
-- Newest vault: [ENG-VAULT-B09-20261224-0617-14568r.json](vault/ENG-VAULT-B09-20261224-0617-14568r.json) · 14568 rows in all
+- Newest vault: [ENG-VAULT-B09-20261224-0618-14568r.json](vault/ENG-VAULT-B09-20261224-0618-14568r.json) · 14568 rows in all
 - Checks: 16/16 pass
 
 Status - batch 9 · 4103 question rows saved · years closed: none yet
@@ -14,7 +14,6 @@ Done
 - 2024: 18 file(s) fully mined
 
 Next (my work, in order)
-- Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
@@ -90,6 +89,9 @@ Optional (yours)
 ## Reports
 - [ENG-SKILLS.csv](reports/ENG-SKILLS.csv)
 - [ENG-SKILLS.md](reports/ENG-SKILLS.md)
+- [ENG-YEAR-2024.xlsx](reports/ENG-YEAR-2024.xlsx)
+- [ENG-YEAR-2025.xlsx](reports/ENG-YEAR-2025.xlsx)
+- [ENG-YEAR-2026.xlsx](reports/ENG-YEAR-2026.xlsx)
 - [ENG-YEARCHECK-2024.md](reports/ENG-YEARCHECK-2024.md)
 - [ENG-YEARCHECK-2025.md](reports/ENG-YEARCHECK-2025.md)
 - [ENG-YEARCHECK-2026.md](reports/ENG-YEARCHECK-2026.md)

@@ -1,0 +1,149 @@
+kind,code_a,code_b,rows,ruling,reason
+once,EN-21-004,EN-21-014,2025-171-Q08B-iii,keep,"E8: MCQ and written stay apart, one family; S1 line 7: what the words mean, nothing else named"
+once,EN-21-006,EN-21-007,2025-111-Q08A-i,keep,S1 line 14: how it was done is stated; the reason is another demand; wording sharpened (S13)
+once,EN-21-007,EN-21-006,2024C-1S1-Q08B-ii,keep,"S1 line 13 with S10: the key says why the word fits, so reason; wording sharpened, see the list line"
+once,EN-21-013,EN-21-012,2024-151-Q08B-iv,keep,S1 line 2: True or False is a demand of its own
+once,EN-21-014,EN-21-004,2024C-1S1-Q08B-iv,keep,"E8: written, one family with the MCQ; S1 line 7"
+once,EN-21-015,EN-21-016,2026-111-Q11-iii,keep,S2: the astrologer sets off the obsession that guides every decision; how it ends and what it proves of fate earn nothing here
+once,EN-21-016,EN-21-015,SQP2627-301-Q11-II,keep,S2: his acts fulfil the prophecy and control over fate is an illusion; no point on the astrologer
+once,EN-21-017,EN-21-016,2024-121-Q11-i,keep,"S2: a view on the prediction (0.5) with a reason (0.5): hour of the bull, or a wooden tiger; no other code prints either"
+once,EN-21-018,EN-21-019,2025-171-Q11-i,keep,"S2: slivers, pierced hand, suppurating sore; the gift points earn none of them"
+once,EN-21-020,EN-21-021,2026-151-Q11-i,keep,"S2: a strength and a weakness of power, 0.5 each; qualities of the king earn the second half at most"
+once,EN-21-022,EN-21-021,2026C-171-Q11-ii,keep,"S2: the reason (to please the officer, to save the kingdom); the qualities of EN-21-021 earn nothing"
+once,EN-21-024,EN-21-023,2025-173-Q11-i,keep,S2: another person (the dewan) and another event (fetching the tiger); the hunters come after the shot
+once,EN-21-026,EN-21-025,2024-111-Q11-i,keep,S2: what the dewan wrongly understands; the reason of the king for marrying earns nothing
+once,EN-21-027,EN-21-034,2025C-1S2-Q11-ii,keep,S2: a short and a long answer never share a code; one family
+once,EN-21-028,EN-21-015,2024-131-Q11-i,keep,S2: the ten-day-old child who speaks and asks; no other code prints it
+once,EN-21-030,EN-21-029,2025-111-Q13B,keep,"S2: misuse of power and self-obsession; the irony of the end, which carries 2026-121-Q13A, is not on this list"
+once,EN-21-031,EN-21-030,2024-141-Q13B,keep,"S2: trustee of the Earth, sustainable development, laws against poaching; no other code prints them"
+once,EN-21-032,EN-21-019,2024-142-Q13B,keep,S2: long answer on parents and time; the family links it to the birthday gift
+once,EN-21-033,EN-21-029,2024-143-Q13B,keep,S2: what humour does in life; irony that brings the king down earns none of it
+once,EN-21-034,EN-21-027,2024-153-Q13B,keep,"S2: pros and cons of western influence today; long answer, one family with the short one"
+once,EN-22-006,EN-22-010,2025-151-Q08A-ii,keep,"E8: MCQ and written stay apart, one family"
+once,EN-22-009,EN-22-005,2025-111-Q08B-ii,keep,S1 line 5 comes before line 8: the question says tone
+once,EN-22-011,EN-22-010,2024-151-Q08A-iii,keep,S1 line 2: True or False is a demand of its own
+once,EN-22-017,EN-22-010,2025-161-Q08A-iv,keep,S1 line 11: a point for each side is needed
+once,EN-22-019,EN-22-018,2025-162-Q11-i,keep,"S2: only the celebrities earn this mark, and ten of the eleven rows of EN-22-018 never pay them; the points on students earn nothing here; one family"
+once,EN-22-021,EN-22-020,2024-142-Q11-i,keep,"S2: what awaits humans against what they have done; two of the three points (ice sheets, Gulf Stream) earn nothing on EN-22-020"
+once,EN-22-022,EN-22-021,SQP2627-301-Q11-III,keep,"S2: fragile balance, human interference, responsibility before it is too late; a list of dangers does not earn it"
+once,EN-22-023,EN-22-030,2025-151-Q11-ii,keep,S2: a short and a long answer never share a code; one family
+once,EN-22-024,EN-22-028,2025-153-Q11-iii,keep,S2: phytoplankton as the base of the food chain; in the long answer it is one point among many
+once,EN-22-025,EN-22-026,2025-161-Q11-i,keep,"S2: no human markers, white all round; the walk and the seals earn nothing"
+once,EN-22-026,EN-22-025,2024-111-Q11-ii,keep,"S2: another event, the walk on the frozen ocean"
+once,EN-22-027,EN-22-028,2026-111-Q13A,keep,S2: the students carry all the points; youth is one point only on EN-22-028
+once,EN-22-029,EN-22-028,2025-141-Q13B,keep,S2: see the list line on EN-22-028
+once,EN-22-030,EN-22-028,2025-123-Q13A,keep,"S2: Gondwana, ice layers, folds and shields; one point a row at most stands on the lists of EN-22-028"
+once,EN-23-005,EN-23-012,2024-121-Q08A-ii,keep,"E8: MCQ and written stay apart, one family"
+once,EN-23-006,EN-23-009,2025C-1S1-Q08B-i,keep,"E8: MCQ and written stay apart, one family"
+once,EN-23-007,EN-23-011,2025-141-Q08A-iv,keep,E8; S14: a relationship is inference
+once,EN-23-008,EN-23-010,2025-141-Q08A-i,keep,S1 line 5 comes before line 8: the question says tone and wants it named
+once,EN-23-010,EN-23-004,2024-121-Q08A-iv,keep,"E8: MCQ and written stay apart, one family"
+once,EN-23-011,EN-23-007,2024-131-Q08B-iv,keep,"E8; S14: a relationship is inference, not character"
+once,EN-23-013,EN-23-014,2024-121-Q08A-iii,keep,S1 line 7; the analogy has a code of its own (S7a)
+once,EN-23-014,EN-23-013,2026-131-Q08A-ii,keep,S7(a): a word analogy has a code of its own in the word-meaning family
+once,EN-23-016,EN-23-015,2025-113-Q11-iii,keep,S2: what kind of man the father is; what he made of Sadao earns nothing here
+once,EN-23-018,EN-23-017,2026-151-Q11-ii,merge,S2 and ENG-10 3.1: undecided whether to hand the enemy over to the police is printed first here and stands on both lists of EN-23-017 (hand him over to the authorities; might hand him over to the police); one answer earns the content mark in all three; his fears become the part for this question
+once,EN-23-021,EN-23-020,2025-123-Q11-iii,merge,S2 and ENG-10 3.1: to save his family and to end the fear of Hana are two of the three points here and one or both stand on every list of EN-23-020 (concern for wife and children; sees his wife tremble; ready to act to save his family); one answer earns the content mark in all four
+once,EN-23-022,EN-23-020,2025-172-Q11-ii,keep,"S2: another person, the old General and his need of Sadao"
+once,EN-23-023,EN-23-020,2024C-1S1-Q11-iii,keep,"S2: another person, Hana; two qualities needed"
+once,EN-23-027,EN-23-025,2025-113-Q13B,keep,S2: war as the maker of enemies; the dilemma of Sadao is one point of five
+once,EN-23-028,EN-23-026,2024-151-Q13B,keep,"S2 on the idea asked: humanity and living in harmony, as the rescued soldier; by the count of points alone an answer on EN-23-026 could pass, as could its own on 2024-152-Q13B"
+once,EN-23-029,EN-23-025,2025-151-Q13B,keep,S2: the steps of the escape; the reasons and the conflict earn nothing
+once,EN-24-006,EN-24-004,2024-121-Q08B-iii,keep,S7(b): statements to be checked are detail with a code of their own
+once,EN-24-010,EN-24-009,2024-121-Q08B-ii,keep,"S1 line 3: the claim stands in the question, its words are quoted"
+once,EN-24-011,EN-24-007,2026-111-Q08B-iv,keep,S1 line 9: advice of your own
+once,EN-24-014,EN-24-020,2026C-171-Q11-iii,keep,"S2: another person, the mother and her reasons"
+once,EN-24-015,EN-24-017,2025-111-Q11-iii,keep,S2: nobody had said such things to Derry; optimism and contentment earn nothing here
+once,EN-24-016,EN-24-017,2025-112-Q11-iii,keep,"S2: openness (light and darkness, company of others); no point on the list of EN-24-017"
+once,EN-24-017,EN-24-016,2025-122-Q11-iii,keep,"S2: optimism, contentment, books as companions; no point on the list of EN-24-016"
+once,EN-24-019,EN-24-020,2025-161-Q11-iii,keep,S2: he thought the place was empty; his shame at his face earns nothing
+once,EN-24-021,EN-24-016,2024C-1S3-Q11-ii,keep,"S2: why he asks and what he is told, 0.5 each; only the open gate comes near"
+once,EN-24-024,EN-24-023,2025-122-Q13A,keep,S2: self-pity alone; courage and return earn nothing here
+once,EN-24-027,EN-24-026,2025-142-Q13B,keep,S2: a sketch of Mr Lamb; the speeches pay general points on optimism that a sketch does not hold
+once,EN-24-028,EN-24-022,2025-171-Q13A,keep,S2 and S3: at least one likeness and one contrast needed; wording sharpened
+once,EN-25-006,EN-25-010,SQP2627-301-Q08B-I,keep,"E8: MCQ and written stay apart, one family"
+once,EN-25-007,EN-25-004,2026-111-Q08A-iv,keep,S1 line 5 comes before line 8: the question says tone
+once,EN-25-008,EN-25-012,2024-141-Q08A-i,keep,"S1 line 10: the effect of the line on readers, not its meaning"
+once,EN-25-013,EN-25-014,2026-131-Q08B-iv,keep,S1 line 6: the message of the whole extract
+once,EN-25-014,EN-25-013,2026C-171-Q08A-iv,keep,S1 line 9: a use of the idea in society today
+once,EN-25-015,EN-25-005,2024-141-Q08A-iv,keep,S1 line 2: True or False is a demand of its own
+once,EN-25-017,EN-25-016,2025-113-Q11-ii,keep,"S2: see the list line; a feeling and a trait, not what she does"
+once,EN-25-020,EN-25-019,2026-141-Q11-ii,keep,S2: the dress of the girls and her blanket; another event than the hair cutting
+once,EN-25-021,EN-25-020,2024-111-Q11-iii,keep,S2: the meal and its bells; no other code prints them
+once,EN-25-022,EN-25-024,2025-141-Q11-iii,keep,S2: education and writing of Zitkala-Sa; EN-25-024 is on Bama
+once,EN-25-023,EN-25-017,2024C-1S3-Q11-i,keep,"S2: another person, Judewin, and the opposite quality"
+once,EN-25-024,EN-25-025,2026-111-Q11-i,keep,S2: qualities of Bama against what Annan does for her; only education as a weapon and following his advice touch both lists
+once,EN-25-026,EN-25-025,2024-151-Q11-iii,keep,"S2: how close they are; only that he guides her touches both lists, closeness and sharing earn nothing on EN-25-025"
+once,EN-25-027,EN-25-029,2026-121-Q13B,keep,S2: strength and identity in resisting against the indignity suffered
+once,EN-25-028,EN-25-027,2025-143-Q13A,keep,S2: dress and meals carry two of the three points printed first; one episode cannot earn three
+once,EN-25-029,EN-25-027,2026-151-Q13B,keep,S2: what is done to her; her strength is not on this list
+once,EN-25-030,EN-25-028,2024C-1S1-Q13B,keep,S2: two points from the past and two from the present needed
+lookalike,EN-21-006,EN-21-007,1 and 1,keep,"S1: line 14 stated fact, line 13 cause"
+lookalike,EN-21-010,EN-21-011,7 and 4,keep,"S1: line 13 cause, line 8 quality"
+lookalike,EN-21-010,EN-21-012,7 and 5,keep,"S1: line 13 cause, line 14 stated fact"
+lookalike,EN-21-010,EN-21-013,7 and 1,keep,S1: line 2 stands alone
+lookalike,EN-21-011,EN-21-012,4 and 5,keep,"S1: line 8 quality, line 14 stated fact"
+lookalike,EN-21-011,EN-21-013,4 and 1,keep,S1: line 2 stands alone
+lookalike,EN-21-012,EN-21-013,5 and 1,keep,S1: line 2 stands alone
+lookalike,EN-21-015,EN-21-016,1 and 1,keep,S2: how the prophecy drives his life against how fighting it fulfils it; no printed point in common
+lookalike,EN-21-018,EN-21-019,1 and 2,keep,S2: how the toy kills against why it is given; no printed point in common
+lookalike,EN-21-018,EN-21-024,1 and 1,keep,S2: the wooden tiger against the live hundredth tiger
+lookalike,EN-22-006,EN-22-007,1 and 3,keep,"S1: line 14 stated fact, line 13 cause"
+lookalike,EN-22-006,EN-22-008,1 and 2,keep,"S1: line 14 stated fact, line 10 purpose"
+lookalike,EN-22-006,EN-22-009,1 and 1,keep,S1: line 5 tone
+lookalike,EN-22-007,EN-22-008,3 and 2,keep,S1 and S10: a cause against what a detail is meant to bring out
+lookalike,EN-22-007,EN-22-009,3 and 1,keep,S1: line 5 tone
+lookalike,EN-22-008,EN-22-009,2 and 1,keep,"S1: line 5 tone, line 10 purpose"
+lookalike,EN-22-010,EN-22-011,8 and 1,keep,S1: line 2 stands alone
+lookalike,EN-22-010,EN-22-012,8 and 4,keep,"S1: line 14 stated fact, line 13 reason"
+lookalike,EN-22-011,EN-22-012,1 and 4,keep,S1: line 2 stands alone
+lookalike,EN-22-013,EN-22-016,2 and 2,keep,"S1: line 8 feeling, line 6 message"
+lookalike,EN-22-016,EN-22-017,2 and 1,keep,"S1: line 6 message, line 11 difference"
+lookalike,EN-23-005,EN-23-006,1 and 1,keep,"S1: line 14 stated fact, line 13 reason"
+lookalike,EN-23-021,EN-23-022,1 and 1,keep,S2: Sadao and his family against the General and his health; EN-23-021 now merged into EN-23-020
+lookalike,EN-24-012,EN-24-015,3 and 1,keep,S2: the aim of Mr Lamb against what sounds strange to Derry; no printed point in common
+lookalike,EN-25-005,EN-25-006,6 and 1,keep,"S1: line 14 what is said, line 13 reason"
+lookalike,EN-25-010,EN-25-011,3 and 2,keep,S1 and S14: a cause against what is shown of a society
+lookalike,EN-25-011,EN-25-014,2 and 1,keep,"S1: line 15 what is shown, line 9 a use for today"
+lookalike,EN-25-013,EN-25-015,1 and 1,keep,S1: line 2 stands alone
+lookalike,EN-25-032,EN-25-033,3 and 2,keep,"S2 on the idea asked: struggle and success against the prejudices of society; holds for EN-25-031, into which EN-25-032 is merged"
+list,EN-21-012,EN-21-011,2024C-1S1-Q08B-iii,keep,"(a) Brief, step 4: the lines state what the dewan does (drags the tiger to the car, drives it to the forest) and the key repeats it (arranging the tiger), no quality and nothing only hinted: detail. The wording no longer sends every role to detail"
+list,EN-21-007,EN-21-010,2024C-1S1-Q08B-ii,reword,"(b) S10 second half: the author calls it so because it is so (he refused to comply), no aim in the key: reason, as 2026-131-Q07B-v in part 4; the wording now shuts out what a word is meant to show"
+list,EN-21-015,EN-21-016,EN-21-017; 2026-111-Q11-iii SQP2627-301-Q11-II 2024-121-Q11-i,keep,"(c) S2: three ideas (what sets him off, what his acts prove of fate, was the prediction right); no point is printed on two lists"
+list,EN-21-019,,2026-131-Q11-ii 2025-172-Q11-i,keep,"(c) S2: a special gift, the first notice he takes of his son, stands on both lists"
+list,EN-21-021,,2025-121-Q11-ii 2025-142-Q11-iii 2025C-1S1-Q11-ii,keep,(c) S2: selfish and irresponsible stand on all three lists and give the two qualities of 1S1
+list,EN-21-023,,2025-151-Q11-iii 2025-152-Q11-ii 2024-152-Q11-i,keep,"(c) S2: one short account (alive, only fainted; hidden for fear of their jobs; killed by them) is full in all three; each question takes its part"
+list,EN-21-024,EN-21-023,2025-173-Q11-i,keep,(c) S2: another person and event
+list,EN-22-018,,2026-121-Q11-i 2025-111-Q11-ii 2025-113-Q11-i 2025-141-Q11-i 2025-142-Q11-i 2025-143-Q11-i 2025-152-Q11-iii 2024-121-Q11-iii 2024-131-Q11-ii 2024-141-Q11-i 2024-143-Q11-i,keep,"(c) S2: students as future policy makers who absorb, learn and act earns the mark in all eleven; in 2024-121 the view takes 0.5 and the same point 0.5, as the skeleton says"
+list,EN-22-020,EN-22-021,EN-22-022; 2026-141-Q11-i 2025-121-Q11-iii 2025-163-Q11-i 2024-142-Q11-i SQP2627-301-Q11-III,keep,"(c) S2: what man has done, what awaits him, what Antarctica warns of; global warming alone touches the first two, and it is not paid in two of the three rows of EN-22-020"
+list,EN-22-028,EN-22-029,2026-131-Q13B 2025-121-Q13B 2025-122-Q13B 2025C-1S1-Q13B 2025-141-Q13B,keep,"(c) S2: human blame earns two points at most in 2026-131 and fewer in 2025C-1S1 (clues to the past, pristine land, connected life, youth); by the count of points it could pass in 2025-121 and 2025-122, but the idea asked is the wake-up call"
+list,EN-23-017,EN-23-018,2025-173-Q11-ii 2024-143-Q11-ii 2026-151-Q11-ii,merge,(c) S2: see the once line; EN-23-018 is ALIAS of EN-23-017
+list,EN-23-024,EN-23-017,2024C-1S2-Q11-iii 2024C-1S3-Q11-iii,keep,"(c) S2: he chose and rose above prejudice; being undecided, the point of EN-23-017, earns nothing here"
+list,EN-23-025,EN-23-026,SQP2627-301-Q13B 2026-111-Q13B 2026C-171-Q13A 2025-111-Q13A 2025-121-Q13A 2025-161-Q13A 2024-111-Q13A 2026-141-Q13A 2025-112-Q13A 2024-152-Q13B,keep,"(c) S2 on the idea asked: two poles, country and duty, against what lifts him above prejudice (education, ethics); the three points printed first in 2025-112 are all on education. By the count of points alone (patient not enemy, career at risk, escape) an answer could pass in both, as with EN-16-032 and EN-16-033"
+list,EN-24-022,EN-24-023,SQP2627-301-Q13A 2026-141-Q13B 2025-141-Q13A 2025-143-Q13B 2024-151-Q13A 2024-153-Q13A 2026-151-Q13A 2024-143-Q13A,keep,"(c) S2: what Mr Lamb says and does carries the marks on EN-24-022; the courage of Derry alone does not earn three points there. By count an answer on EN-24-022 could pass in EN-24-023, not the other way"
+list,EN-24-026,,2025-112-Q13B 2024-141-Q13A 2024-142-Q13A 2024-152-Q13A,keep,"(c) S2: optimism that overcomes hardship, no disability a handicap, and Mr Lamb who never grieves or takes offence give three points in each between them"
+list,EN-25-018,EN-25-019,2025C-1S1-Q11-iii 2024C-1S2-Q11-i 2024-121-Q11-ii 2024-152-Q11-iii 2024C-1S1-Q11-i,keep,"(c) S2: what long hair stands for against what breaks her spirit; faith, heritage, what her mother taught, home and force stand on one side only. The mark of a coward and lost dignity stand on both, so by count some answers could pass in both; the ideas asked differ"
+list,EN-25-016,EN-25-017,2026-131-Q11-iii 2025-142-Q11-ii 2025-113-Q11-ii,keep,"(c) S2: what she does against the trait it shows; hiding and kicking earn nothing in 2025-113, courage nothing in 2026-131"
+list,EN-25-031,EN-25-032,2026C-171-Q13B 2024-121-Q13A 2025-113-Q13A 2024-131-Q13B 2025-123-Q13B,merge,"(c) S2 and ENG-10 3.1: both wronged as children, each rebels in her own way, education, writing: all four points of 2026C-171 stand on the lists of EN-25-032, and the skeleton of either code earns three points in all five; EN-25-032 is ALIAS of EN-25-031 (the older)"
+list,EN-25-034,,2025-171-Q13B 2025C-1S1-Q13A,keep,"(c) S2: Annan makes her aware, she sees the injustice, he advises study, she comes first and writes: on both lists"
+list,EN-22-010,EN-22-014,2026C-171-Q08B-i,reword,"(d) S1: decided by the key, stated facts, never by the verb suggest; EN-22-010 now says so and EN-22-014 shuts out stated facts"
+list,EN-22-014,EN-22-010,all rows,reword,(d) see EN-22-010; what an experience was like stays inference
+list,EN-23-012,,2024-121-Q08A-i 2024-131-Q08B-i,reword,(d) S13: the word problem echoed one row; taken out of asks_you_to and skeleton
+list,EN-24-008,,2025-121-Q08B-iv,reword,"(d) S6: the skeleton now also takes a word, not a feeling, that completes a statement"
+list,EN-24-022,EN-24-028,2025-143-Q13B 2025-171-Q13A,reword,(d) Both characters when Mr Lamb changes Derry go to EN-24-022; both set side by side go to EN-24-028; each now says so
+list,EN-21-006 EN-21-009 EN-21-012 EN-22-006 EN-22-012,,all rows,reword,"(d) S13: what single rows asked (how it was done, a style, a role, what happens next, blamed) taken out; demands unchanged"
+list,EN-25-004,EN-25-005,2026-121-Q08A-ii 2025-121-Q08A-iv 2025-122-Q08A-iv 2025-123-Q08A-iv 2026C-171-Q08A-ii,reword,(e) S1 lines 8 and 14: states of mind in the options (laughter to awareness) are character; a view of the matter itself that someone comes to hold is what the extract says; both now go by the options
+list,EN-22-004 to EN-22-030,,all 27 codes,reword,"(f) Every name now holds the full title within 12 words; the ideas are shortened to five words, so EN-22-018 loses the word future (it stays in the family name and the skeleton)"
+list,EN-22-018,,2026-121-Q11-i 2024-141-Q11-i,keep,(h) Calibration holds: both on EN-22-018
+sweep,EN-22-012,EN-22-008,2025-151-Q08A-iv 2026-151-Q08B-i,keep,"S10 read: why the writer calls it an epiphany, answered by why it is one: reason"
+sweep,EN-22-008,EN-22-007,2025-161-Q08A-iii 2025-171-Q08A-ii,keep,S10 read: what a detail is there to bring out: purpose; already so
+sweep,EN-21-005,,2025-161-Q08B-iv,keep,S1 line 8 is reached before line 10: what a phrase shows of the officer: character
+sweep,EN-21-009,EN-21-008,2025-111-Q08A-iii,keep,"S9 read: the humorous style is stated and a line has to be found for it: evidence line, not what makes the style humorous"
+sweep,EN-25-004 EN-25-009 EN-24-005 EN-24-008,,2025-121-Q08A-ii 2026-111-Q08A-i 2025-121-Q08A-iii 2024-141-Q08A-ii 2025-121-Q08B-iii 2025-121-Q08B-i,keep,"S11 read: the lines express or indicate, and options or answers are feelings or qualities: character; already so"
+sweep,EN-22-014,EN-22-004,2024-151-Q08A-iv,keep,"S7(f) read: an inference from a whole line about people in a situation, not from an expression: inference, as EN-12-020"
+sweep,EN-23-007 EN-23-011,,2025-141-Q08A-iv 2024-131-Q08B-iv,keep,S14 read: relationships: inference; already so
+sweep,EN-25-011,,2026-111-Q08A-ii 2026-121-Q08A-i,keep,S14 read: a society: inference; already so
+sweep,EN-23-004,EN-23-006,2026-131-Q08A-iii,keep,"S14 read: due to, and every option is a feeling: character; already so"
+sweep,EN-24-005,EN-24-009,2024-111-Q08A-i,keep,"S14 read: because of; three options are feelings and one a defect, the key is a feeling: character"
+sweep,EN-25-005,EN-25-011,2025-121-Q08A-iv 2025-122-Q08A-iv 2025-123-Q08A-iv,keep,"S14 read: asks what the speaker comes to realise, not what the extract shows of society: detail"
+sweep,EN-21-008,,2026-141-Q08A-iii 2024-151-Q08B-ii,keep,"S9 and S12 read: paradox and ironical stand in the questions: device; no row of these chapters uses repetition, contrast or personification"

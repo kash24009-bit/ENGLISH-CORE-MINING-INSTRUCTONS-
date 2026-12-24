@@ -1,5 +1,5 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-24T06:19:44Z · batch B09.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-24T06:19:48Z · batch B09.*
 
 ## Where things stand
 - Newest vault: [ENG-VAULT-B09-20261224-0619-14625r.json](vault/ENG-VAULT-B09-20261224-0619-14625r.json) · 14625 rows in all
@@ -14,7 +14,6 @@ Done
 - 2024: 36 file(s) fully mined
 
 Next (my work, in order)
-- Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - 2 received file(s) waiting to be mined.
 

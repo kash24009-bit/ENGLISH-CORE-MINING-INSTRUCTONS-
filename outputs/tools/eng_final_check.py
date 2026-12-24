@@ -244,6 +244,10 @@ def main():
         rt, moved, org, ali = review_table()
         fx = Counter(m.group(0) for e in csv.DictReader(open(os.path.join(V, 'l1', 'ERRATA.csv'), encoding='utf-8'))
                      for m in [re.search(r'S6-FIX-\d\d', e['reason'] + ' ' + e['evidence'])] if m and e['field'] == 'code')
+        old = [e for e in csv.DictReader(open(os.path.join(V, 'l1', 'ERRATA.csv'), encoding='utf-8'))
+               if e['field'] == 'code' and e['old'] in ('EN-04-006', 'EN-04-007')]
+        if old:
+            fx['S6-FIX-04'] = len(old)
         fixes = 'Chapters corrected before their last blind sample: ' + ', '.join(f'{k[-2:]} (unit {k}, {n} rows)' for k, n in sorted(fx.items())) + '.'
         s = ['# English Core pattern sorting: verification, 2024 to 2026 and the 2026-27 sample paper', '',
              'Written by `outputs/tools/eng_final_check.py --write`. Every number is counted from the vault or from the proof files in `outputs/logs/s6eng/`.', '',
@@ -254,7 +258,7 @@ def main():
              f'The review came after the blind samples: it changed the code of {len(org)} questions ({moved} rows with their shuffles), and the changes are in ERRATA. '
              'A code can be ruled in more than one line (as a code used once, and again as an item of the list), so the table counts rulings, not codes. Every ruling with its reason: `outputs/logs/s6eng/S6-REVIEW-1__RULINGS.csv` to `-5`.', '', *rt, '',
              '- Questions whose code changed: ' + ' '.join(org),
-             '- Merged codes (ALIAS), the pilot\'s included: ' + ', '.join(f"{c} into {REG[c]['alias_of']}" for c in ali), '',
+             '- Merged codes (ALIAS), the two of unit S6-FIX-04 included: ' + ', '.join(f"{c} into {REG[c]['alias_of']}" for c in ali), '',
              '## Final check', '', '```', *out, '```', '']
         open(os.path.join(REP, 'ENG-S6-VERIFICATION.md'), 'w', encoding='utf-8').write('\n'.join(s))
         print('ENG-S6-VERIFICATION.md written')

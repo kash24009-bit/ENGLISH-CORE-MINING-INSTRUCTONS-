@@ -1,8 +1,8 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-24T06:21:57Z · batch B09.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-24T06:22:13Z · batch B09.*
 
 ## Where things stand
-- Newest vault: [ENG-VAULT-B09-20261224-0621-14625r.json](vault/ENG-VAULT-B09-20261224-0621-14625r.json) · 14625 rows in all
+- Newest vault: [ENG-VAULT-B09-20261224-0622-14625r.json](vault/ENG-VAULT-B09-20261224-0622-14625r.json) · 14625 rows in all
 - Checks: 16/16 pass
 
 Status - batch 9 · 4103 question rows saved · years closed: 2026, 2025, 2024

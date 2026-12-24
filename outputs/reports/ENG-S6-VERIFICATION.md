@@ -4,7 +4,7 @@ Written by `outputs/tools/eng_final_check.py --write`. Every number is counted f
 
 ## Every chapter, checked blind
 
-A second reader coded a fixed-seed sample of each chapter from the codebook alone, before the review below. The column Fixes counts wrong codes that a blind sample found. Chapters corrected before their last blind sample: 08 (unit S6-FIX-08, 33 rows).
+A second reader coded a fixed-seed sample of each chapter from the codebook alone, before the review below. The column Fixes counts wrong codes that a blind sample found. Chapters corrected before their last blind sample: 04 (unit S6-FIX-04, 12 rows), 08 (unit S6-FIX-08, 33 rows).
 
 | Chapter | Unit | Rows decided | Blind sample | Blind agreement | Second sample | Disagreements | Fixes | Close pairs ruled | Checks |
 |---|---|---|---|---|---|---|---|---|---|
@@ -49,7 +49,7 @@ The review came after the blind samples: it changed the code of 14 questions (34
 | All | | 561 | 476 | 9 | 4 | 1 | 71 |
 
 - Questions whose code changed: 2024-111-Q10-ii 2024-131-Q13B 2025-113-Q13A 2025-123-Q11-iii 2025-123-Q13B 2025-141-Q02-i 2025-141-Q10-iii 2025-141-Q10-v 2026-111-Q09A-vi 2026-121-Q01-vii 2026-121-Q09A-v 2026-151-Q02-viii 2026-151-Q11-ii SQP2627-301-Q09B-V
-- Merged codes (ALIAS), the pilot's included: EN-02-032 into EN-02-003, EN-04-006 into EN-04-003, EN-04-007 into EN-04-005, EN-17-026 into EN-17-025, EN-18-030 into EN-18-029, EN-23-018 into EN-23-017, EN-23-021 into EN-23-020, EN-25-032 into EN-25-031
+- Merged codes (ALIAS), the two of unit S6-FIX-04 included: EN-02-032 into EN-02-003, EN-04-006 into EN-04-003, EN-04-007 into EN-04-005, EN-17-026 into EN-17-025, EN-18-030 into EN-18-029, EN-23-018 into EN-23-017, EN-23-021 into EN-23-020, EN-25-032 into EN-25-031
 
 ## Final check
 

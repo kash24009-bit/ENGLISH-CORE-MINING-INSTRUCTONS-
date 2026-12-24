@@ -350,3 +350,7 @@ Every line below was written by eng_gate.py from the data, never typed.
 - validate: 16/16 checks pass
 - PROGRESS: line ticked
 - pack: ENG-VAULT-B09-20261224-0615-14568r.json
+
+## 2026-12-24T06:17:27Z | checkpoint | C3 skills report: ENG-SKILLS.csv and .md by eng_skills.py
+- validate: 16/16 checks pass
+- pack: ENG-VAULT-B09-20261224-0617-14568r.json

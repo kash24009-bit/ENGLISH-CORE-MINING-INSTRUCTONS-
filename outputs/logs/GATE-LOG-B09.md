@@ -359,3 +359,8 @@ Every line below was written by eng_gate.py from the data, never typed.
 - validate: 16/16 checks pass
 - PROGRESS: line ticked
 - pack: ENG-VAULT-B09-20261224-0618-14568r.json
+
+## 2026-12-24T06:18:44Z | checkpoint | S7 derive and workbook 2025, observations in notes/Y2025.md
+- validate: 16/16 checks pass
+- PROGRESS: line ticked
+- pack: ENG-VAULT-B09-20261224-0618-14568r.json

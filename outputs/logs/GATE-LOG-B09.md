@@ -295,3 +295,11 @@ Every line below was written by eng_gate.py from the data, never typed.
 ## 2026-12-24T05:34:04Z | checkpoint | S6-CH25 proved: blind 8 of 8, 1 close pair ruled; every chapter sorted and proved
 - validate: 16/16 checks pass
 - pack: ENG-VAULT-B09-20261224-0534-14496r.json
+
+## 2026-12-24T05:42:33Z | S6-REVIEW-1 | OTHER | GATE PASS
+- part files: CLASSIFY 0, ERRATA 31
+- merged 0 row(s) into j/CLASSIFY.csv · now 4103
+- merged 31 row(s) into l1/ERRATA.csv · now 484
+- validate after merge: 16/16 checks pass (already failing before: V14)
+- PROGRESS: not touched (stage OTHER)
+- pack: ENG-VAULT-B09-20261224-0542-14527r.json

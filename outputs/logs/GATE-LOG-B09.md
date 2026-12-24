@@ -311,3 +311,11 @@ Every line below was written by eng_gate.py from the data, never typed.
 - validate after merge: 16/16 checks pass
 - PROGRESS: not touched (stage OTHER)
 - pack: ENG-VAULT-B09-20261224-0548-14534r.json
+
+## 2026-12-24T05:56:04Z | S6-REVIEW-3 | OTHER | GATE PASS
+- part files: CLASSIFY 0, ERRATA 18
+- merged 0 row(s) into j/CLASSIFY.csv · now 4103
+- merged 18 row(s) into l1/ERRATA.csv · now 508
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: ENG-VAULT-B09-20261224-0556-14553r.json

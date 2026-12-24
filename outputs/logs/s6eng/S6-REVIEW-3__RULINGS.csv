@@ -1,0 +1,127 @@
+kind,code_a,code_b,rows,ruling,reason
+once,EN-11-009,EN-11-005,2026-131-Q09B-i,keep,"S1 line 9: a new case has to be picked for the expression, its meaning is not asked; same demand as EN-01-017 in chapter 01"
+once,EN-11-014,EN-11-013,2026-131-Q09B-vi,keep,S7(a): a word analogy has a code of its own in the word-meaning family
+once,EN-11-017,EN-11-020,2026-113-Q10-ii,keep,S2: the point is the lawyers ready to follow him to jail; no other code prints it
+once,EN-11-018,EN-11-026,2026-131-Q10-vi,keep,S2: the servants and the untouchable's water; the welcomes at Motihari and Muzaffarpur never touch it
+once,EN-11-019,EN-11-015,2026-132-Q10-vi,keep,S2: the 15 per cent of land and the harvest as rent; the refund code never prints the agreement
+once,EN-11-020,EN-11-021,2026-133-Q10-vi,keep,"S2: asks what the peasants did for the movement (came out in large numbers), a point EN-11-021 on what changed in them never prints"
+once,EN-11-022,EN-11-021,2024-131-Q10-ii,keep,"S2: the points give why freedom from fear counts more than the courts, not what the episode changed; same family"
+once,EN-11-023,EN-11-022,2026-141-Q10-iii,keep,S2: law against conscience at the trial; no other short answer prints either side
+once,EN-11-025,EN-11-024,2026C-172-Q10-vi,keep,S2: another person (Kasturbai) and another event
+once,EN-11-027,EN-11-026,2024C-1S2-Q10-i,keep,"S2: why Muzaffarpur and who received him, 0.5 each; the Motihari points earn neither half"
+once,EN-11-028,EN-11-033,2025-112-Q12A,keep,E5 and S2: the need of a leader with points on both peoples; EN-11-033 takes only the advice Gandhi would give
+once,EN-11-029,EN-11-034,2025-122-Q12A,keep,"E5: other second text; twin of EN-09-020, which prints the same points with Deep Water named first (S9: both stay)"
+once,EN-11-031,EN-11-030,2025-142-Q12A,keep,"S2: Gandhi's points, not Shukla's; the Douglas half alone cannot earn three points from both texts"
+once,EN-11-032,EN-11-028,2024-112-Q12B,keep,S2: Shukla's resistance against acceptance; the leader's points are on Gandhi
+once,EN-11-033,EN-11-028,2024-132-Q12A,keep,"S2: pieces of advice carry the marks, no account of either text"
+once,EN-11-034,EN-11-029,2024-153-Q12B,keep,"S2: what fear does to people in Firozabad and Champaran, advised to students; no point on Douglas"
+once,EN-11-035,EN-11-023,SQP2627-301-Q12B,keep,E5: the only answer that sets Indigo beside Poets and Pancakes
+once,EN-12-006,EN-12-005,2025C-1S1-Q09A-vi,keep,"S1 line 7 with S7(a): a sentence that uses the word in the same sense is picked, not a meaning; same choice as EN-15-005"
+once,EN-12-011,EN-12-035,SQP2627-301-Q09B-IV,keep,"S1 line 10; E8 keeps the MCQ and the written purpose codes apart, one family"
+once,EN-12-022,EN-12-021,2024-151-Q09B-vi,keep,S1 line 2: True or False is a demand of its own
+once,EN-12-024,EN-12-025,2026-141-Q10-i,keep,"S2: The Encounter, the contest and the library shelf earn the point; none of the lines of EN-12-025 prints them"
+once,EN-12-027,EN-12-028,2026-121-Q10-vi,keep,S2: what kind of man he is; how he lost his job is another point
+once,EN-12-028,EN-12-027,2026-153-Q10-v,keep,S2: the Story Department shut and the lawyer sent home with the poets; his nature earns nothing here
+once,EN-12-030,EN-12-029,2026-143-Q10-iii,keep,S2: only the Brahmin's exposure to better chances earns the mark; the talents of EN-12-029 do not
+once,EN-12-031,EN-12-026,2026-122-Q10-vi,keep,S2: MRA plays and the sunrise scene; no other code touches them
+once,EN-12-032,EN-12-025,2026-132-Q10-v,keep,S2: what a communist was believed to be; the book's points do not earn it
+once,EN-12-033,EN-12-030,2026-152-Q10-v,keep,S2: the clippings that looked like idleness; no other code touches them
+once,EN-12-034,EN-12-028,2024C-1S1-Q10-vi,keep,"S2: two halves, humour across the text and the title as a metaphor; the lawyer is one example only"
+once,EN-13-010,EN-13-006,2026-151-Q09B-vi,keep,S1 line 5 comes before line 8: the question says tone
+once,EN-13-011,EN-13-005,2026-151-Q09B-v,keep,S1 line 1: one assertion-reason code per text
+once,EN-13-016,EN-13-014,2026C-171-Q09B-iv,keep,S1 line 3 and S7(c): the claim stands in the question and the fact proves it
+once,EN-13-018,EN-13-017,2026C-172-Q10-v,keep,"S2: the universe as big as a fist; how he uses the gaps does not earn it, same family"
+once,EN-13-023,EN-13-017,2026-122-Q10-i,keep,"S2: one set of interests in all his writings, not time"
+once,EN-13-024,EN-13-029,2026-123-Q10-i,keep,"S2: Mukund's own traits, two at 0.5; the power of interviewers in general earns none"
+once,EN-13-026,EN-13-025,2025-111-Q10-i,keep,S2: Kipling's own reason (the wrecked day); a second person whom EN-13-025 does not touch
+once,EN-13-027,EN-13-026,2024-141-Q10-v,keep,S2: he had interviewed Mark Twain himself; his reasons against interviews do not show the double standard
+once,EN-13-029,EN-13-030,2026-143-Q10-iv,keep,"S2: to glorify or defame, truth or distortion; EN-13-030 only names the power as one of its points"
+once,EN-13-031,EN-13-020,2025-151-Q10-v,keep,"S2: modesty about fame, not the wish to be called a professor"
+once,EN-13-032,EN-13-033,2025-113-Q12A,keep,E5: other second text and person; the Eco half alone cannot earn three points from both
+once,EN-13-033,EN-13-032,2025-143-Q12A,keep,E5: other second text and person (Subbu)
+once,EN-13-035,EN-13-017,2024-131-Q12B,keep,"E8: a long answer of advice; it shares the family of the interstices, not a code (S2)"
+once,EN-14-005,EN-14-006,2026-141-Q09B-i,keep,S1 line 7: what a pronoun stands for
+once,EN-14-007,EN-14-014,SQP2627-301-Q09A-I,keep,"S1 line 3; E8 keeps the MCQ and the written code apart, one family"
+once,EN-14-008,EN-14-009,SQP2627-301-Q09A-VI,keep,"S1 line 6: the conflict of the whole scene, not its mood"
+once,EN-14-013,EN-14-012,2026-121-Q09B-i,keep,"S1 line 14: a stated place, no reason"
+once,EN-14-014,EN-14-007,2026-141-Q09B-iv,keep,"S1 line 3; E8 keeps the MCQ and the written code apart, one family"
+once,EN-14-015,EN-14-016,2025-171-Q10-ii,keep,"S2: why she wants the boutique (glamour, her present life); no point shared with how she would pay for it"
+once,EN-14-016,EN-14-015,2025-151-Q10-ii,keep,"S2: manager, actress, designer; none of them answers why"
+once,EN-14-017,EN-14-021,2025-161-Q10-ii,keep,"S2: the family's reaction to the boutique, not the father's to Danny Casey; other points"
+once,EN-14-019,EN-14-018,2026C-172-Q10-iii,keep,"S2 and S3: an image to be explained; the instances of fantasy do not earn it, same family"
+once,EN-14-021,EN-14-020,2024-112-Q10-i,keep,"S2: whether he believes the story and the signs of it, not what kind of man he is"
+once,EN-14-022,EN-14-023,2026C-173-Q10-iii,keep,S2: what she feels for Geoff; his care for her is another list of points
+once,EN-14-023,EN-14-022,2025-111-Q10-vi,keep,S2: Geoff's care as a brother; her trust in him does not earn it
+once,EN-14-025,EN-14-024,2026C-171-Q10-iii,keep,"No value point printed, so no list to compare (S2); the question is not on either girl's nature"
+once,EN-14-026,EN-14-027,2026-111-Q12A,keep,E5: other second text and person (Mukesh)
+once,EN-14-027,EN-14-028,2025-122-Q12B,keep,E5: other second text and person (Franz)
+once,EN-14-028,EN-14-027,2024-153-Q12A,keep,E5: other second text; an article on doing against dreaming
+once,EN-15-004,EN-15-011,2024-131-Q07A-v,keep,"S1 line 7: the question says phrases, no device word; EN-15-011 names an image (line 4c)"
+once,EN-15-005,EN-15-004,2024-131-Q07A-iv,keep,"S1 line 7 with S7(a): a new sentence is picked, not a meaning; same choice as EN-12-006"
+once,EN-15-008,EN-15-009,2024-131-Q07A-iii,keep,S1 line 6: the question says theme
+once,EN-15-009,EN-15-006,2024-151-Q07B-ii,keep,S1 line 5 comes before line 8: the question says tone
+once,EN-15-010,EN-15-014,2025-141-Q07B-iv,keep,"S1 line 4b; E8 keeps the MCQ and the written code apart, one family"
+once,EN-15-011,EN-15-013,2025-141-Q07B-iii,keep,"S1 line 4c; E8 keeps the MCQ and the written code apart, one family"
+once,EN-15-014,EN-15-013,2024C-1S1-Q07B-v,keep,"S1 lines 4b and 4c: the name of the device, not what it shows"
+once,EN-15-015,EN-15-018,2026-151-Q07A-v,keep,"S12: a word set apart on the page is line form (4a), before purpose"
+once,EN-15-017,EN-15-018,2024C-1S1-Q07B-iii,keep,"S1 line 7: what does the line mean, nothing else named; EN-15-018 names an intention"
+once,EN-15-018,EN-15-017,2024-151-Q07B-vi,keep,S1 line 10: the question says intention
+once,EN-15-019,EN-15-018,2024-151-Q07B-iv,keep,"S10: why the person in the poem acts is reason, not purpose"
+once,EN-15-020,EN-15-017,2025-141-Q07B-ii,keep,S1 line 3: the only line-finding code of chapter 15
+once,EN-15-025,EN-15-024,2026-142-Q10-iv,keep,S2: only the wish to distract herself earns the mark; the contrast of youth and age does not
+once,EN-15-026,EN-15-022,SQP2627-301-Q10-V,keep,S2: imagery and restraint over the whole poem in one point of 2; the smile alone is a part of it
+once,EN-15-027,EN-15-022,2026-111-Q10-i,keep,"S2: the whole bond (guilt, no time, closeness); an answer built from these points misses why she smiles"
+once,EN-15-028,EN-15-029,2026-111-Q12B,keep,E5: other second text and idea (passing beauty)
+once,EN-15-030,EN-15-029,2026C-171-Q12A,keep,"S2: setting, vulnerability and strength of each woman; twin of EN-19-029, both stay (S9)"
+once,EN-15-031,EN-15-029,2025-171-Q12B,keep,"S2: images named and read; twin of EN-19-030, both stay (S9)"
+lookalike,EN-11-030,EN-11-031,2 and 1 rows,keep,S2: Shukla and Gandhi share no printed point; the Douglas half alone cannot earn three points with one from each text
+lookalike,EN-12-008,EN-12-010,3 and 5 rows,keep,S1 lines 14 and 13: a stated fact against why something was done or felt
+lookalike,EN-13-014,EN-13-016,6 and 1 rows,keep,S1 lines 14 and 3: a fact asked for on its own against a fact that proves a claim the question states
+lookalike,EN-15-009,EN-15-010,1 and 1 rows,keep,S1 lines 5 and 4b: a tone against the name of a device
+lookalike,EN-15-017,EN-15-018,1 and 1 rows,keep,"S1 lines 7 and 10: the keys are close, but one question asks the meaning and the other names the intention"
+lookalike,EN-15-029,EN-15-030,2 and 1 rows,keep,"S2: pain and inner conflict against setting, vulnerability and strength; the setting points and Aunt Jennifer's strength in art are not in the pain answer as such; same family"
+lookalike,EN-15-029,EN-15-031,2 and 1 rows,keep,"S2: EN-15-031 rewards images named and read, EN-15-029 the conflict itself with one general point on imagery; same family"
+lookalike,EN-15-030,EN-15-031,1 and 1 rows,keep,S2: no point on images in EN-15-030 and none on setting or strength in EN-15-031; same family
+list,EN-12-019,EN-12-035,2026-111-Q09A-vi SQP2627-301-Q09B-V,move,"(a) S10: both keys open with to show, what the author means the reference or the comparison to bring out; new written purpose code, family of EN-12-011"
+list,EN-12-019,EN-12-035,2025-171-Q09A-i,keep,"(a) S10 and ENG-10 3.1: the first printed answer is what makes the two alike (lights, mirrors), the same answer that earns the mark of 2026-111-Q09A-i on this code; the effect is only an alternative, now named in the trap"
+list,EN-12-019,,2025C-1S1-Q09A-iv,keep,"(a) S10: why a name is given, answered by why it is true: reason"
+list,EN-14-012,,SQP2627-301-Q09A-III,keep,"(a) S10, second half: it is a person of the story, not the writer, who refers to something: reason"
+list,EN-12-019,,,reword,(a) mentions or compares taken out; the border now runs to EN-12-035
+list,EN-11-011 EN-13-015 EN-14-012 EN-15-019,,all rows,keep,"(a) S10 read in chapters 11, 13, 14, 15: every question asks why a person acts or feels, or the aim of an event, none why the writer mentions something"
+list,EN-11-005,EN-11-006,2026-121-Q09A-v,move,"(b) S11: the line expresses, nothing named; the key and options are states of mind or feelings (one, suppression, less plainly), so character; its trap goes with it"
+list,EN-12-025,EN-12-024,2024-111-Q10-iv 2024-131-Q10-iii 2024-132-Q10-iii 2024C-1S2-Q10-vi,keep,"(c) S2: one answer, the book by six eminent writers with Spender among them, seen by Asokamitran, holds an accepted point of all four; the skeleton says which part answers which question"
+list,EN-13-021,,2024-111-Q10-v 2026-112-Q10-i 2026-113-Q10-i 2026-153-Q10-iv,keep,"(c) S2: the 2026-112 answer (they think people like trash, yet a serious novel on metaphysics, theology and medieval history succeeded) plus Eco's reply earns full content in all four; what sort of novel is a part of it"
+list,EN-13-025,EN-13-026,2026-132-Q10-iv 2026-141-Q10-ii,keep,(c) S2: intrusion that hurts like an assault is an accepted point of both
+list,EN-13-030,EN-13-029,2024C-1S1-Q10-v 2024C-1S2-Q10-v 2026-151-Q10-iv,keep,(c) S2: source of truth stands on all three lists; with the art and vivid impressions it also earns the any two of 1S2
+list,EN-14-018,,2024-131-Q10-vi 2025C-1S1-Q10-iii,keep,(c) S2: the dream of meeting Danny Casey and the sadness when he does not come earn both halves of one and any one point of the other
+list,EN-14-020,EN-14-021,2024-111-Q10-i 2025-121-Q10-i,keep,(c) S2: practical and aggressive stand on both lists; the relationship is that nature set beside a dreamer
+list,EN-14-024,,2024-121-Q10-iv 2024-141-Q10-vi 2024-151-Q10-vi 2024-152-Q10-vi,keep,"(c) S2: realistic, caring Jansie and dreaming Sophie, friends though opposites, earns both halves of the contrast and any one point of the others"
+list,EN-15-022,EN-15-027,2024-111-Q10-vi 2024-141-Q10-iii 2025C-1S1-Q10-v 2026-122-Q10-v 2026-133-Q10-ii 2026-141-Q10-v,keep,"(c) S2: hides her helplessness and fear of losing her mother, and reassures both, holds a point of every list and the two emotions of 1S1"
+list,EN-15-024,EN-15-025,2026-123-Q10-v 2026-132-Q10-ii 2026-142-Q10-vi,keep,"(c) S2: youth and energy outside against the mother's age is an accepted point of all three, both sides shown for 2026-132"
+list,EN-12-021,,,reword,(d) S13: it listed what the three rows ask; general words now
+list,EN-14-011,,,reword,(d) S13: the impatience of one row and the family taken out
+list,EN-15-006,,,reword,(d) S12: the effect of a sight on the poet's mind added to asks_you_to and skeleton
+list,EN-14-009,,2026-121-Q09B-ii,keep,"(e) S1: the question itself says mood, so line 5 is reached before line 10, and the key is the atmosphere the sound makes; same test as 2026-121-Q09B-iii and 2026-151-Q09A-iii; the wording now covers what a detail does for the mood"
+list,EN-14-025,EN-14-024,2026C-171-Q10-iii,reword,"(f) No row of the vault speaks of a secret or says that Jansie heard of it, so that went out of the skeleton; only points other schemes print stay (day dreamer, hero worship, disbelieving father, true and honest friend), marked INFERRED; the doubt is a trap (Q-051)"
+list,EN-13-018,EN-13-014,2026C-172-Q10-v 2025-151-Q09B-vi,keep,"(g) E8: EN-13-014 joins facts of six kinds by demand; EN-13-018 shares its idea with EN-13-017, so the family stays there; the note names the extract row's code"
+list,EN-15-029 EN-15-030 EN-15-031,,4 rows,keep,"(g) S2: three ideas (conflict, vulnerability with strength, images); see the look-alike lines"
+list,EN-11-029,EN-09-020,2025-122-Q12A 2025-123-Q12A,reword,(h) S9: the same points in both schemes; twin named in the note
+list,EN-15-030,EN-19-029,2026C-171-Q12A 2024-111-Q12B,reword,"(h) S9: strength and vulnerability, struggle and resilience, the same poems; twin named in the note"
+list,EN-15-031,EN-19-030,2025-171-Q12B 2024-123-Q12A 2024-133-Q12A,reword,(h) S9: images and symbols of the same poems; twin named in the note
+list,EN-15-029,EN-19-029,2025-151-Q12A 2025-161-Q12B,keep,"(h) Same poems, but no resilience in its points: near, not a twin"
+list,EN-13-034,EN-07-029,2024-122-Q12B 2024-142-Q12B,keep,"(h) Same two texts, other idea: Hamel's views on duty and nation against the importance of language in both texts"
+list,EN-13-019,,2026-141-Q10-vi 2025-171-Q10-v,keep,(j) Calibration pair of chapter 13 on one code; the pairs on EN-09-014 and EN-10-022 lie outside these chapters and still share their codes
+sweep,EN-12-013,EN-12-005,2025-171-Q09A-vi,keep,"S11 read: the key, exaggeration, names the writer's tone (the scheme of 2026, paper 111, accepts exaggerating as the author's tone in this text), so S1 line 5 comes before lines 7 and 8"
+sweep,EN-12-005,,2025-121-Q09A-vi 2026C-171-Q09A-iii,keep,"S11 read: options are facts or situations, not feelings: word meaning"
+sweep,EN-13-005,EN-13-006,2025-151-Q09B-iv 2026C-171-Q09B-v,keep,"S11 read: interconnectedness is no feeling (word meaning), disgust is one (character); both rows already so"
+sweep,EN-14-011,,SQP2627-301-Q09A-V,keep,"S14 and the role of a person: the key gives what one person, Geoff, is in the scene (a mediator who supports her), so character, as part 2 of the review read it"
+sweep,EN-14-010,,2026-151-Q09A-i,keep,"S12 read: the question says incongruity and conveys, no device word, nothing else named: word meaning"
+sweep,EN-15-013,,2024-131-Q07A-vi,keep,S12 read: the question says repetition: device
+sweep,EN-15-015,,2026-151-Q07A-v,reword,S12 read: a word in a line of its own is line form: right code; S13: asks_you_to repeated the stem
+sweep,EN-15-006,,2024-151-Q07B-i,keep,S12 read: the effect of a sight on the poet's mind with feelings as options: character
+sweep,EN-11-008,,2024-141-Q09B-ii 2026-121-Q09A-i,reword,S14 read: a group's condition and a method's force: inference; S13: asks_you_to and skeleton repeated a stem
+sweep,EN-12-020,,2024-151-Q09B-iii 2025-151-Q09A-ii,reword,S14 read: speaker and audience out of touch: inference; S13: general words now
+sweep,EN-11-007 EN-11-010 EN-11-011,,,reword,"S13: asks_you_to listed what the rows ask; general words now, demand unchanged"
+sweep,EN-12-007 EN-12-008 EN-12-011 EN-12-012 EN-12-015,,,reword,"S13: asks_you_to repeated words of stems (audience, dress, listing, discomfort, studio life); general words now"
+sweep,EN-13-006 EN-13-007 EN-13-009 EN-13-013 EN-13-014 EN-13-015 EN-13-016,,,reword,"S13: asks_you_to named the persons, facts or claims of single rows; general words now"
+sweep,EN-14-013 EN-15-010 EN-15-019,,,reword,S13: asks_you_to repeated a stem or the options of the only row; general words now

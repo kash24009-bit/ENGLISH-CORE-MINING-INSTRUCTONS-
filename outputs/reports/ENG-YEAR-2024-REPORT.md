@@ -1,8 +1,8 @@
 # YEAR REPORT 2024 (computed)
-pyqkit 2026-12-15b · 2026-12-24T06:19:18Z
+pyqkit 2026-12-15b · 2026-12-24T06:27:36Z
 
 - files: 36 · papers with rows: 18 · rows: 1260 · classified: 1260
-- scoring lines: PRINTED 1630
+- scoring lines: PRINTED 1629, TRANSFERRED 3
 - archetypes first seen this year: 244 · repeats of older questions: 0
 
 ## Files
@@ -693,6 +693,8 @@ _none yet_
 - **Long answers:** 31 of 52 set two or more texts side by side (2024-111-Q12A 2024-111-Q12B 2024-112-Q12A 2024-112-Q12B 2024-113-Q12A 2024-113-Q12B 2024-121-Q12A 2024-121-Q12B 2024-122-Q12A 2024-122-Q12B 2024-123-Q12A 2024-123-Q12B 2024-131-Q12A 2024-131-Q12B 2024-132-Q12A 2024-133-Q12A 2024-133-Q12B 2024-141-Q12A 2024-141-Q12B 2024-142-Q12A 2024-142-Q12B 2024-143-Q12A 2024-143-Q12B 2024-151-Q12A 2024-151-Q12B 2024-152-Q12A 2024-152-Q12B 2024-153-Q12A 2024-153-Q12B 2024C-1S1-Q12A 2024C-1S1-Q12B); those that ask for advice, a speech or an article drawn from one text: 8 (2024-141-Q13A 2024-141-Q13B 2024-142-Q13A 2024-142-Q13B 2024-143-Q13B 2024-151-Q13B 2024-152-Q13A 2024-153-Q13B).
 - **Likeness to the 2026-27 sample paper:** 21 of the sample paper's 62 patterns were asked in 2024: EN-01-001 (2024-121-Q01-i 2024-121-Q01-v 2024-131-Q01-i and 2 more); EN-01-002 (2024-111-Q01-ii 2024-111-Q01-viii 2024-151-Q01-ii and 3 more); EN-01-005 (2024-121-Q01-ix 2024-131-Q01-ix); EN-01-006 (2024-151-Q01-iii); EN-01-009 (2024C-1S1-Q01-i); EN-02-031 (2024-111-Q02-iv 2024-121-Q02-iv); EN-03-001 (2024-121-Q03A 2024-112-Q03A 2024-113-Q03A and 8 more); EN-04-003 (2024-121-Q04B 2024-131-Q04B 2024-151-Q04A and 7 more); EN-04-004 (2024-121-Q04A 2024-131-Q04A 2024-112-Q04A and 4 more); EN-05-001 (2024-111-Q05A 2024-121-Q05A 2024-131-Q05A and 13 more); EN-05-002 (2024-111-Q05B 2024-121-Q05B 2024-131-Q05B and 13 more); EN-06-001 (2024-111-Q06A 2024-131-Q06A 2024-141-Q06A and 11 more); EN-06-002 (2024-111-Q06B 2024-121-Q06B 2024-131-Q06B and 15 more); EN-17-012 (2024-111-Q07A-vi); EN-17-018 (2024-111-Q07A-ii 2024-121-Q07B-iii); EN-17-023 (2024-121-Q07B-iv); EN-23-025 (2024-111-Q13A); EN-24-004 (2024-111-Q08A-iii); EN-24-005 (2024-111-Q08A-i 2024-111-Q08A-iv); EN-24-022 (2024-151-Q13A 2024-153-Q13A); EN-25-009 (2024-141-Q08A-ii).
 - **Difficulty as judged at sorting:** easy 206, medium 312, hard 55. 52 of the hard ones are long answers; the others: 2024-141-Q01-ix 2024-141-Q07B-ii 2024C-1S1-Q10-vi.
+- **Borrowed scoring lines (unit FIX-3, 2026-12-24):** 2024-113-Q10-v, whose own scheme prints another set's answer, now carries the reasons of 2024-121-Q10-vi and 2026-111-Q10-ii as TRANSFERRED lines, on her word (Q-118). They are the only TRANSFERRED lines of 2024; every other 2024 line is PRINTED.
+
 
 
 ## YEAR-CLOSE 2024: PASS

@@ -1,0 +1,154 @@
+kind,code_a,code_b,rows,ruling,reason
+once,EN-16-009,EN-16-010,2025-121-Q07B-v,keep,S1 line 10: the question itself says intention
+once,EN-16-010,EN-16-009,2024-131-Q07B-i,keep,S1 line 6: the question itself says theme
+once,EN-16-011,EN-16-021,2024-131-Q07B-iii,keep,"S1 line 13; E8 keeps the MCQ and the written code apart, one family"
+once,EN-16-015,EN-16-013,2024-131-Q07B-v,keep,"S1 line 4a: rhyme, the only form code of this text"
+once,EN-16-019,EN-16-020,2024-131-Q07B-ii,keep,S1 line 2: True or False is a demand of its own
+once,EN-16-022,EN-16-021,2026-131-Q07A-ii,keep,"S1 line 8: a wish of the poet, no cause asked"
+once,EN-16-023,EN-16-020,2025C-1S1-Q07A-ii,keep,S1 line 15: what would follow is not stated in the lines
+once,EN-16-024,EN-16-025,2026-111-Q07A-vi,keep,"S1 line 6: the message of the poet, not a message of the candidate"
+once,EN-16-027,EN-16-026,2025-111-Q10-iv,keep,"S2: what the Earth teaches (strength from within, self-restraint, patience); the two rows on stillness and death print none of these but the renewal"
+once,EN-16-029,EN-16-027,2025-171-Q10-vi,keep,"S2: what silence does for people (brotherhood, language barriers, understanding ourselves); no point on the Earth"
+once,EN-16-031,EN-16-034,SQP2627-301-Q12A,keep,"E5: other second text (Going Places); no code of chapter 14 pairs the two, so no twin"
+once,EN-16-033,EN-16-032,2025-143-Q12B,keep,S2: see the list line on the pair
+once,EN-16-035,EN-16-031,2024-142-Q12A,keep,"E5: other second text (Indigo) and another idea, peace against war; no twin in chapter 11"
+once,EN-16-036,EN-16-037,2024-152-Q12A,keep,S2: see list item (i)
+once,EN-16-037,EN-16-036,2024C-1S1-Q12A,keep,S2: see list item (i)
+once,EN-17-006,EN-17-007,2026-151-Q07B-i,keep,S7(b): statements checked against the text are detail with a code of their own
+once,EN-17-007,EN-17-017,2026C-171-Q07A-iii,keep,"S1 line 14; E8 keeps the MCQ and the written code apart, one family"
+once,EN-17-008,EN-17-018,2024C-1S1-Q07A-vi,keep,"S1 line 13; E8 keeps the MCQ and the written code apart, one family"
+once,EN-17-010,EN-17-009,2026-151-Q07B-iv,keep,S1 line 5: the question itself says tone
+once,EN-17-011,EN-17-024,2025-171-Q07B-iv,keep,"S1 line 4b; E8 keeps the MCQ and the written code apart, one family"
+once,EN-17-019,EN-17-018,2024C-1S1-Q07A-iv,keep,"S10: why the poet uses a phrase, answered by what it brings out: purpose"
+once,EN-17-020,EN-17-023,2026-141-Q07A-v,keep,S1 line 11: what two things have in common; no device word
+once,EN-17-021,EN-17-014,2026C-171-Q07A-i,keep,"S1, the note on quoted phrases: the question names what to conclude about (a quality of nature), so inference"
+once,EN-17-024,EN-17-011,2024C-1S1-Q07A-v,keep,"S1 line 4b; E8 keeps the MCQ and the written code apart, one family"
+once,EN-17-026,EN-17-025,2025-141-Q10-iii,merge,"S2 and ENG-10 3.1: constant joy is printed first here, everlasting joy on all three lists of EN-17-025; comfort in difficulties and strength for struggles are one point; one answer earns the content mark in all four"
+once,EN-17-027,EN-17-025,2026-131-Q10-iv,keep,S2: only the negative emotions of the world earn the mark; no other code prints them
+once,EN-17-028,EN-17-025,2026-133-Q10-iii,keep,S2: only the flowery band and what ties us to the Earth earn the mark
+once,EN-17-030,EN-17-033,2025-112-Q12B,keep,S2: see the list line on the four codes of the two poems
+once,EN-17-031,EN-17-030,2025-113-Q12B,keep,S2: see the list line on the four codes of the two poems
+once,EN-17-032,EN-17-030,2024-131-Q12A,keep,S2: see the list line on the four codes of the two poems
+once,EN-17-033,EN-17-030,2024-151-Q12A,keep,S2: see the list line on the four codes of the two poems
+once,EN-17-034,EN-17-035,2024-111-Q12A,keep,"S2: advice on sadness (ups and downs, solace, hope); no point on the villagers or the city people, which EN-17-035 rewards"
+once,EN-18-009,EN-18-005,2025-121-Q07A-v,keep,"S1 line 10: what the poet uses the words to do, not what they mean"
+once,EN-18-010,EN-18-007,SQP2627-301-Q07B-VI,keep,"S1 line 6: the one idea of the whole extract, not statements to be checked"
+once,EN-18-011,EN-18-023,2025C-1S1-Q07B-ii,keep,"S1 line 5; E8 keeps the MCQ and the written code apart, one family"
+once,EN-18-013,EN-18-024,SQP2627-301-Q07B-I,keep,"S12: the question itself says repeated use; E8 keeps the MCQ and the written code apart, one family"
+once,EN-18-015,EN-18-025,2026-131-Q07B-iv,keep,"S14: a place; E8 keeps the MCQ and the written code apart, one family"
+once,EN-18-018,EN-18-016,2024-141-Q07A-v,keep,S1 line 2: True or False is a demand of its own
+once,EN-18-019,EN-18-016,2025C-1S1-Q07B-i,keep,S1 line 3: the only line-finding code of chapter 18
+once,EN-18-021,EN-18-020,SQP2627-301-Q07B-III,keep,"S10: why the poet clarifies something, answered by to show: purpose"
+once,EN-18-022,EN-18-010,2026-121-Q07A-vi,keep,"S1 line 6; E8 keeps the MCQ and the written code apart, one family"
+once,EN-18-026,EN-18-022,2026-111-Q07B-vi,keep,"S1 line 9: advice of the candidate, not the message of the poet"
+once,EN-18-030,EN-18-029,2025-141-Q10-v,merge,S2 and ENG-10 3.1: indifference of people in power and false promises by greedy good-doers stand on this list and on those of EN-18-029; one answer earns the content mark in all three
+once,EN-18-031,EN-18-027,2026-152-Q10-vi,keep,S2: what money does for the city; the contrast needs both sides
+once,EN-18-032,EN-18-027,2024-141-Q12B,keep,S2: a long answer on two texts; twin of EN-08-029 (S9)
+once,EN-19-005,EN-19-014,2024-141-Q07B-i,keep,"S1 line 7; E8 keeps the MCQ and the written code apart, one family"
+once,EN-19-006,EN-19-005,2025-141-Q07A-ii,keep,S1 line 8: a constant state of mind is asked for
+once,EN-19-007,EN-19-006,2024-111-Q07B-iv,keep,S1 line 13: the question itself says because
+once,EN-19-009,EN-19-008,2024-121-Q07A-i,keep,S1 line 6: the question itself says theme
+once,EN-19-010,EN-19-006,2026-121-Q07B-iv,keep,S1 line 5: the question itself says tone
+once,EN-19-014,EN-19-005,2026-141-Q07B-ii,keep,"S1 line 7; E8 keeps the MCQ and the written code apart, one family"
+once,EN-19-017,EN-19-018,2026-121-Q07B-v,keep,S1 line 10 and S10: see list item (f)
+once,EN-19-019,EN-19-021,2026-141-Q07B-iii,keep,"S1 line 11 and S12: how two things differ, with no device word in the question"
+once,EN-19-020,EN-19-009,2026-121-Q07B-vi,keep,S1 line 9: advice of the candidate
+once,EN-19-025,EN-19-022,2025C-1S1-Q10-iv,keep,"S2: any two symbols are needed for the content mark, so the tigers alone do not earn it"
+once,EN-19-027,EN-19-024,2026-151-Q12B,keep,"E5: other second text (Indigo); no code of chapter 11 pairs the two, so no twin"
+once,EN-19-028,EN-19-026,2025C-1S1-Q12A,keep,"E5: other second text (A Thing of Beauty); no code of chapter 17 pairs the two, so no twin"
+once,EN-19-029,EN-19-030,2024-111-Q12B,keep,"S2: struggle and resilience, no images; twin of EN-15-030 (S9)"
+once,EN-19-031,EN-19-027,2024-122-Q12A,keep,"E5: other second text (Keeping Quiet); no code of chapter 16 pairs the two, so no twin"
+once,EN-19-032,EN-19-033,2024-141-Q12A,keep,"S2: need for and ways to empower women; the speech has points on four women and a conclusion, no ways"
+once,EN-19-033,EN-19-032,2024C-1S1-Q12B,keep,S2: the points stand under four women of four texts; none of the ways of empowerment is printed
+once,EN-20-004,EN-20-005,2026-151-Q08A-iv,keep,S1 line 1: one assertion-reason code per text
+once,EN-20-005,EN-20-010,2026-141-Q08B-ii,keep,"S1 line 14; E8 keeps the MCQ and the written code apart, one family"
+once,EN-20-007,EN-20-012,2024-111-Q08B-iv,keep,"S1 line 15; E8 keeps the MCQ and the written code apart, one family"
+once,EN-20-008,EN-20-013,2024-131-Q08A-iii,keep,"S1 line 8; E8 keeps the MCQ and the written code apart, one family"
+once,EN-20-009,EN-20-008,2026-121-Q08B-iv,keep,S1 line 5: the question itself says tone
+once,EN-20-010,EN-20-005,2024-111-Q08B-i,keep,"S1 line 14; E8 keeps the MCQ and the written code apart, one family"
+once,EN-20-012,EN-20-007,2026-141-Q08B-iii,keep,"S1 line 15; E8 keeps the MCQ and the written code apart, one family"
+once,EN-20-013,EN-20-008,2026-121-Q08B-i,keep,"S1 line 8; E8 keeps the MCQ and the written code apart, one family"
+once,EN-20-014,EN-20-013,2026-151-Q08A-ii,keep,"S1 line 7: what quoted words signify, nothing else named"
+once,EN-20-015,EN-20-016,2026-121-Q08B-ii,keep,S1 line 4c: the question itself says ironical
+once,EN-20-016,EN-20-015,2024-131-Q08A-iv,keep,"S9: what makes the style autobiographical is device, a code of its own"
+once,EN-20-017,EN-20-012,2026-141-Q08B-iv,keep,S1 line 9: a use of the idea in our own life
+once,EN-20-022,EN-20-023,2025-162-Q11-ii,keep,S2: the old currency Sam bought; the note never prints it
+once,EN-20-025,EN-20-024,2025-151-Q11-i,keep,S2: no scope for a psychiatrist in a stress-free town; neither irony row prints it
+once,EN-20-027,EN-20-028,2025-172-Q11-iii,keep,S2: how he loses his way; the tree and its roots earn nothing here
+once,EN-20-028,EN-20-027,2025C-1S3-Q11-i,keep,S2: the thing compared and the reason; his wrong turnings earn nothing here
+once,EN-20-029,EN-20-027,2025-173-Q11-iii,keep,"S2: his own description (age, dress, ordinary guy); no point shared"
+once,EN-20-031,EN-20-018,2024-153-Q11-i,keep,S2: what any hobby does for the mind; no point on the third level
+once,EN-20-032,EN-20-033,2025-142-Q13A,keep,"S2: argues escape, yes or no; EN-20-033 asks for the mixture of real and imagined details, whose fantasy list is not printed here"
+once,EN-20-033,EN-20-032,2024-111-Q13B,keep,"S2: see EN-20-032; the points on two levels, the waking dream and the vain search stand on both lists, but the idea asked is another"
+once,EN-20-034,EN-20-030,2024C-1S1-Q13A,keep,"S2: a wife worried by an obsession, in her own voice; the short answers on her care share the family"
+lookalike,EN-16-006,EN-16-012,2 and 2 rows,keep,S1 lines 8 and 5: attitude or point of view against the word tone in the question
+lookalike,EN-16-007,EN-16-009,2 and 1 rows,keep,S1 lines 14 and 10: a stated fact against an intention the question names
+lookalike,EN-16-007,EN-16-010,2 and 1 rows,keep,S1 lines 14 and 6: a stated fact against a theme the question names
+lookalike,EN-16-007,EN-16-011,2 and 1 rows,keep,S1 lines 14 and 13: a stated fact against a cause (due to)
+lookalike,EN-16-009,EN-16-010,1 and 1 rows,keep,"S1 lines 10 and 6: one question says intention, the other theme"
+lookalike,EN-16-009,EN-16-011,1 and 1 rows,keep,S1 lines 10 and 13: the aim of the poet against the cause of a feeling
+lookalike,EN-16-009,EN-16-012,1 and 2 rows,keep,S1 lines 10 and 5: intention against tone
+lookalike,EN-16-010,EN-16-011,1 and 1 rows,keep,S1 lines 6 and 13: theme against cause
+lookalike,EN-16-020,EN-16-023,3 and 1 rows,keep,S1 lines 14 and 15: what the lines state against what would follow and is not stated
+lookalike,EN-16-021,EN-16-024,2 and 1 rows,keep,S1 lines 13 and 6: a reason against the message of the whole extract
+lookalike,EN-17-007,EN-17-008,1 and 1 rows,keep,S1 lines 14 and 13: a stated fact against a cause the question names (attributes to)
+lookalike,EN-17-017,EN-17-018,3 and 3 rows,keep,S1 lines 14 and 13: a stated fact against because
+lookalike,EN-17-031,EN-17-032,1 and 1 rows,keep,S2: images named and read against beauty that moves one to look inward; no printed point shared but the fountain
+lookalike,EN-18-005,EN-18-009,4 and 1 rows,keep,S1 lines 7 and 10: what the words mean against what the poet uses them to do
+lookalike,EN-19-029,EN-19-030,1 and 2 rows,keep,"S2: struggle and resilience against images and what they show; the scheme of 2024, paper 111, prints no image but the tigers"
+lookalike,EN-20-005,EN-20-006,1 and 2 rows,keep,S1 lines 14 and 13: a stated fact against a reason
+lookalike,EN-20-005,EN-20-009,1 and 1 rows,keep,S1 lines 14 and 5: a stated fact against a tone
+lookalike,EN-20-006,EN-20-009,2 and 1 rows,keep,S1 lines 13 and 5: a reason against a tone
+lookalike,EN-20-010,EN-20-011,1 and 6 rows,keep,S1 lines 14 and 13: a stated fact against a reason
+lookalike,EN-20-010,EN-20-013,1 and 1 rows,keep,S1 lines 14 and 8: a stated fact against a feeling
+lookalike,EN-20-011,EN-20-013,6 and 1 rows,keep,S1 lines 13 and 8: a reason against a feeling
+lookalike,EN-20-023,EN-20-024,3 and 2 rows,keep,"S2: what the note says against the irony, which needs Sam the psychiatrist who had dismissed it"
+lookalike,EN-20-026,EN-20-027,2 and 1 rows,keep,S2: no point shared; the names only share the pattern Explain how Charley
+list,EN-16-005,EN-16-013,2025-161-Q07A-ii 2025-171-Q07A-ii,reword,"(a) S1 line 4c: only the second question has a device word (imagery), so apart; the pair is written as a trap on both codes, without the word or the keys (E10)"
+list,EN-16-014,EN-15-005,2025-151-Q07A-iv 2025-161-Q07A-iv 2025-171-Q07A-iv 2025C-1S1-Q07A-vi,reword,"(b) S1 line 4b names in one line the name of a device and the line where one is used: one test, recognise the device; EN-12-006 and EN-15-005 stand on line 7, which lists no use of a word in a new sentence, so S7(a) gives them codes of their own. S13: the options (irony, satire, humour) taken out"
+list,EN-18-012,EN-19-011,2024-141-Q07A-i 2024-151-Q07A-i,reword,"(b) One test, both rows match a device; the name now says name or match, as asks_you_to did"
+list,EN-19-011,EN-16-014,2024-111-Q07B-vi 2024-141-Q07B-ii,keep,(b) One test (S1 line 4b): the device in quoted words is recognised first in both rows
+list,EN-16-032,EN-16-033,2025-121-Q12B 2026-121-Q12A 2025-143-Q12B,keep,"(c) S2 fails on the idea asked: nature that strengthens man against beauty and introspection; two of three Keeping Quiet points of EN-16-033 reward silence and understanding oneself, which a nature answer never gives. By the count of points alone (the Earth line, sleep, the pall, strength) an answer could pass in both"
+list,EN-17-025,EN-17-026,2025-121-Q10-ii 2025-161-Q10-vi 2026-132-Q10-iii 2025-141-Q10-iii,merge,(c) S2: see the once line; the skeleton says what serves when the importance in our life is asked; family unchanged
+list,EN-17-030 EN-17-031 EN-17-032 EN-17-033,,2025-112-Q12B 2025-113-Q12B 2024-131-Q12A 2024-151-Q12A,keep,"(c) S2: four ideas: companion and teacher; images named and read (the companion answer meets two of its points at most); a way to look inward; preserving nature (stop degradation, plant trees, stop deforestation). The first and the last share comfort, strength and renewal, but the speech asks why nature must be preserved"
+list,EN-17-035,EN-17-034,2024-112-Q12A 2024-133-Q12B,reword,"(c) S2: joy and the lifted pall on one side, villagers who plead for city money and unfeeling city people on the other, earn three points in both; asks_you_to now names both forms of the question"
+list,EN-18-029,EN-18-030,2025-171-Q10-i 2026-153-Q10-vi 2025-141-Q10-v,merge,(c) S2: see the once line; the skeleton gives the city people as further points when the complaint of the poet himself is asked; family unchanged
+list,EN-19-022,EN-19-026,2026-113-Q10-v SQP2627-301-Q10-VI 2024-131-Q10-v 2024-151-Q10-iii 2024-152-Q10-iii,reword,(c) S2: fearlessness is one of four points in one row of EN-19-026 and earns nothing in the two on the tone; art that outlives her earns nothing in EN-19-022; its asks_you_to now names the border
+list,EN-19-026,,2024-131-Q10-v 2024-151-Q10-iii 2024-152-Q10-iii,keep,(c) S2: art that outlives her and a male dominated society that does not change stand on both lists; the skeleton keeps the part for the tone
+list,EN-19-023,EN-19-022,2024C-1S2-Q10-iv 2026-112-Q10-v,keep,"(c) S2: fearless, proud, confident stand on both lists of this code; the desires of Aunt Jennifer, which the 2026-27 sample paper rewards on EN-19-022, stand on neither"
+list,EN-19-024,,2024C-1S1-Q10-iv 2024C-1S3-Q10-iv 2026-111-Q10-v,keep,(c) S2: the constraints or burden of married life is an accepted point of all three
+list,EN-20-018,EN-20-019,5 and 4 rows,reword,"(c) S2: escape from the modern world against the picture of the town; asks_you_to now says not why Galesburg draws him, and the town is out of the skeleton"
+list,EN-20-023,EN-20-022,2025-152-Q11-i 2025-163-Q11-ii 2026C-171-Q11-i,reword,"(c) S2: one answer on the note (Sam found it, lives in 1894, worth coming to) earns all three; the skeleton now says which part answers why he urges them"
+list,EN-20-026,,2025-141-Q11-ii 2026-111-Q11-ii,keep,"(c) S2: the evidence and the conclusion are two parts of one answer, and the skeleton says the mark goes to the part asked"
+list,EN-16-007,,all rows,reword,(d) S13: two demands of rows taken out; demand unchanged
+list,EN-16-008,,all rows,reword,"(d) S13: name, asks_you_to and skeleton freed of the fisherman row; demand unchanged"
+list,EN-16-020,,all rows,reword,(d) S13: demands of the three rows taken out; demand unchanged
+list,EN-16-023,,all rows,reword,(d) S13: the fishermen taken out; demand unchanged
+list,EN-17-005,,all rows,reword,(d) S13: the verbs of the stems taken out; demand unchanged
+list,EN-19-008,,all rows,reword,(d) S13: the skeleton named the answer of one row (a kind of society); demand unchanged
+list,EN-18-007,EN-18-010,2026-111-Q07B-v 2026-121-Q07A-v,reword,(d) S7(b) and S1 line 6: statements to be checked; asks_you_to now sends a question on the idea conveyed to main idea
+list,EN-16-006 EN-16-011 EN-16-021 EN-16-022,,all rows,reword,"(d) S13: options, a stem or examples of single rows taken out"
+list,EN-17-006 EN-17-015 EN-17-017 EN-17-021,,all rows,reword,(d) S13: words of a stem or the demands of single rows taken out; the skeleton of EN-17-021 follows
+list,EN-19-017,,2026-121-Q07B-v,reword,(d) S6: the skeleton repeated a word of the key
+list,EN-20-005 EN-20-009,,all rows,reword,"(d) S13: the work of a person and the letter, each asked in one row, taken out"
+list,EN-19-021,EN-19-014,2024-111-Q07B-iii,keep,"(e) The row stands on EN-19-021 (written), not on EN-19-012 (MCQ). S1: the question says image and names it as what the word is about, so line 4c is reached before line 7, which needs nothing else named; that the key stays close to the meaning of the word is now a trap"
+list,EN-19-017,EN-19-018,2026-121-Q07B-v,keep,"(f) S10 and S1 line 10: how the poet refers to a person, with highlighting, asks what the word choice is meant to bring out; EN-19-018 names a subject to conclude about"
+list,EN-18-032,EN-08-029,2024-141-Q12B 2026-141-Q12A,reword,"(g) S9 twin: inequality, indifference, greedy good-doers and the vicious circle stand on both lists; note names the twin"
+list,EN-19-029,EN-15-030,2024-111-Q12B 2026C-171-Q12A,reword,"(g) S9 twin: oppressive marriage, strength in her art, the smile that hides grief earn three points in both; note names the twin"
+list,EN-19-030,EN-15-031,2024-123-Q12A 2024-133-Q12A 2025-171-Q12B,reword,"(g) S9 twin: tigers, wedding band, fluttering fingers, corpse and moon, young trees stand on both lists; note names the twin"
+list,EN-17-030,EN-16-032,2025-112-Q12B 2025-121-Q12B 2026-121-Q12A,reword,"(g) S9 twin: comfort, strength, the Earth that teaches a break and strength from within earn three points in all; both notes name the twin"
+list,EN-17-032,EN-16-033,2024-131-Q12A 2025-143-Q12B,reword,"(g) S9 twin, looser: both ask for beauty and introspection; an answer that says beauty lifts the pall and moves us to look inward earns three points in both, one that sets the two poems side by side may lose the link that EN-17-032 rewards; both notes name the twin"
+list,EN-16-031 EN-16-034 EN-16-035 EN-16-036 EN-16-037 EN-17-031 EN-17-033 EN-17-034 EN-17-035 EN-19-027 EN-19-028 EN-19-031 EN-19-032 EN-19-033,,all rows,keep,"(g) No other twin: every two-text code of chapters 07 to 19 compared; no other pair names the same texts in reverse on one idea (EN-09-021, EN-09-022 and EN-15-028 have no partner here; EN-15-029 is near EN-19-029 but prints no resilience)"
+list,EN-16-036,EN-16-037,2024-152-Q12A 2024C-1S1-Q12A,keep,"(i) S2: two ideas: pause, think, have patience against awareness, gifts, buying and cooperatives for the have-nots; no printed point is shared"
+sweep,EN-16-021,,2025-121-Q07B-ii,keep,"S10 read: why the poet calls something so, answered by why it is true: reason"
+sweep,EN-18-020,EN-18-021,2026-131-Q07B-v,keep,"S10 read: why the stand is described so, answered by why it is so: reason; EN-18-021 has to show in the key: purpose"
+sweep,EN-17-019,,2024C-1S1-Q07A-iv,keep,S10 read: why has the poet used the phrase: purpose
+sweep,EN-16-005,EN-16-006,2026-131-Q07A-i,keep,"S11 read: the options mix a willingness, a significance, an appeal and a purpose, so not all attitudes: word meaning"
+sweep,EN-18-016,EN-18-017,2026-111-Q07B-ii 2026-112-Q07B-ii,keep,"S11 read: the accepted answers say what the statement means (hardship counts more than scenery), no word for a feeling: word meaning"
+sweep,EN-18-017,EN-18-016,2024-151-Q07A-v,keep,S11 read: nothing named and the accepted answers are a quality of people: character
+sweep,EN-17-005,,SQP2627-301-Q07A-IV 2026-141-Q07A-i,keep,S7(f) and S11 read: which experience or idea the words convey is their meaning; the options are not feelings only
+sweep,EN-18-013 EN-18-024 EN-17-023,,SQP2627-301-Q07B-I SQP2627-301-Q07B-II SQP2627-301-Q07A-VI,keep,S12 read: repeated use and contrast stand in the questions: device; all three already so
+sweep,EN-19-008 EN-19-018 EN-18-015 EN-18-025 EN-20-007 EN-20-012,,all rows,keep,"S14 read: a thing, a society, an art, a place, a period: inference; no row of these chapters asks for a relationship"
+sweep,EN-20-008,EN-20-007,2024-131-Q08A-iii,keep,S14 read: the options are statements about one person: character
+sweep,EN-20-011 EN-16-011,,2024-111-Q08B-iii 2024-131-Q07B-iii,keep,"S14 read: due to, but the options or answers are causes, not feelings or qualities: reason"
+sweep,EN-20-016,,2024-131-Q08A-iv,keep,"S9 read: autobiographical style: device, a code of its own; already so"

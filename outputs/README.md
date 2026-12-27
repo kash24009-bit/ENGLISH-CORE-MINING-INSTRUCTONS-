@@ -1,8 +1,8 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-27T09:15:13Z · batch B10.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-27T09:20:39Z · batch B10.*
 
 ## Where things stand
-- Newest vault: [ENG-VAULT-B10-20261227-0915-17294r.json](vault/ENG-VAULT-B10-20261227-0915-17294r.json) · 17294 rows in all
+- Newest vault: [ENG-VAULT-B10-20261227-0920-17325r.json](vault/ENG-VAULT-B10-20261227-0920-17325r.json) · 17325 rows in all
 - Checks: 16/16 pass
 
 Status - batch 10 · 5432 question rows saved · years closed: 2026, 2025, 2024
@@ -12,10 +12,9 @@ Done
 - 2026: 36 file(s) fully mined
 - 2025: 42 file(s) fully mined
 - 2024: 36 file(s) fully mined
-- 2023: 14 file(s) fully mined
+- 2023: 15 file(s) fully mined
 
 Next (my work, in order)
-- Y2023 S5 scheme 1/5/3 (XII_301_1_5_3_MS_unsigned.pdf)
 - Y2023 S5 scheme 1/C/1 (301_1_C_1.pdf)
 - Y2023 S5 scheme 1/C/2 (301_1_C_2.pdf)
 - Y2023 S5 scheme 1/C/3 (301_1_C_3.pdf)
@@ -23,7 +22,7 @@ Next (my work, in order)
 - Y2023 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; ENG-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2023 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2023 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- 42 received file(s) waiting to be mined.
+- 41 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -45,7 +44,7 @@ Optional (yours)
 | 2023-143 | 1/4/3 | MAIN | 74 | 11 | 63 | 3 | 0 | 30 |
 | 2023-151 | 1/5/1 | MAIN | 74 | 74 | 0 | 2 | 0 | 128 |
 | 2023-152 | 1/5/2 | MAIN | 74 | 13 | 61 | 2 | 0 | 35 |
-| 2023-153 | 1/5/3 | MAIN | 74 | 11 | 63 | 2 | 0 | 0 |
+| 2023-153 | 1/5/3 | MAIN | 74 | 11 | 63 | 2 | 0 | 30 |
 | 2023C-1C1 | 1/C/1 | COMPT | 73 | 73 | 0 | 3 | 0 | 0 |
 | 2023C-1C2 | 1/C/2 | COMPT | 73 | 11 | 62 | 3 | 0 | 0 |
 | 2023C-1C3 | 1/C/3 | COMPT | 73 | 11 | 62 | 3 | 0 | 0 |

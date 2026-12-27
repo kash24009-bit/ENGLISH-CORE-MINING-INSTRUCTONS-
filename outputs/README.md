@@ -1,11 +1,11 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-27T07:04:55Z · batch B10.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-27T07:15:05Z · batch B10.*
 
 ## Where things stand
-- Newest vault: [ENG-VAULT-B10-20261227-0704-15821r.json](vault/ENG-VAULT-B10-20261227-0704-15821r.json) · 15821 rows in all
+- Newest vault: [ENG-VAULT-B10-20261227-0715-15909r.json](vault/ENG-VAULT-B10-20261227-0715-15909r.json) · 15909 rows in all
 - Checks: 16/16 pass
 
-Status - batch 10 · 4990 question rows saved · years closed: 2026, 2025, 2024
+Status - batch 10 · 5064 question rows saved · years closed: 2026, 2025, 2024
 
 Done
 - 2027: 1 file(s) fully mined
@@ -15,14 +15,14 @@ Done
 
 Next (my work, in order)
 - Y2023 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2023 S4 siblings 1/4: 2023-142, 2023-143
+- Y2023 S4 siblings 1/4: 2023-142 done (B10: 74 rows = 63 shuffle + 11 new; 4 figures, 0 formulae; check-paper PASS 13/13, 80/80; SINGLE READ (her decision 2026-10-03; the year check covers it)), 2023-143
 - Y2023 S4 siblings 1/5: 2023-152, 2023-153
 - Y2023 S4 siblings 1/C: 2023C-1C2, 2023C-1C3
 - Y2023 S5 scheme 1/1/1 (XII_301_1_1_1_MS_unsigned.pdf)
 - Y2023 S5 scheme 1/1/2 (XII_301_1_1_2_MS_unsigned.pdf)
 - Y2023 S5 scheme 1/1/3 (XII_301_1_1_3_MS_unsigned.pdf)
 - Y2023 S5 scheme 1/2/1 (XII_301_1_2_1_MS_unsigned.pdf)
-- 62 received file(s) waiting to be mined.
+- 61 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -40,6 +40,7 @@ Optional (yours)
 | 2023-132 | 1/3/2 | MAIN | 74 | 11 | 63 | 5 | 0 | 0 |
 | 2023-133 | 1/3/3 | MAIN | 74 | 11 | 63 | 5 | 0 | 0 |
 | 2023-141 | 1/4/1 | MAIN | 74 | 74 | 0 | 2 | 0 | 0 |
+| 2023-142 | 1/4/2 | MAIN | 74 | 11 | 63 | 4 | 0 | 0 |
 | 2023-151 | 1/5/1 | MAIN | 74 | 74 | 0 | 2 | 0 | 0 |
 | 2023C-1C1 | 1/C/1 | COMPT | 73 | 73 | 0 | 3 | 0 | 0 |
 | 2024-111 | 1/1/1 | MAIN | 70 | 70 | 0 | 1 | 0 | 148 |

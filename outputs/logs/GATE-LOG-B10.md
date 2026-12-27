@@ -504,3 +504,16 @@ Every line below was written by eng_gate.py from the data, never typed.
 - status erratum ER-B10-227: NEW -> IN-PROGRESS
 - PROGRESS: line ticked
 - pack: ENG-VAULT-B10-20261227-1029-17807r.json
+
+## 2026-12-27T10:34:19Z | T2-2022C-161 | S3 | GATE PASS
+- part files: BLUEPRINTS 1, CASES 2, INSTANCES 30, FIGURES 3
+- merged 1 row(s) into l1/BLUEPRINTS.csv · now 82
+- merged 2 row(s) into l1/CASES.csv · now 620
+- merged 30 row(s) into l1/INSTANCES.csv · now 5610
+- merged 3 row(s) into l1/FIGURES.csv · now 161
+- check-paper: PASS · T2-2022C-161 · answer Q1 any 8, Q2 any 6, Q5 any 5, Q6 any 2; 6/6 questions · total 40/40
+- validate after merge: 16/16 checks pass
+- double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
+- status erratum ER-B10-228: NEW -> IN-PROGRESS
+- PROGRESS: line ticked
+- pack: ENG-VAULT-B10-20261227-1034-17844r.json

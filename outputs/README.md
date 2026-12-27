@@ -1,11 +1,11 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-27T11:04:31Z · batch B10.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-27T11:09:01Z · batch B10.*
 
 ## Where things stand
-- Newest vault: [ENG-VAULT-B10-20261227-1104-18095r.json](vault/ENG-VAULT-B10-20261227-1104-18095r.json) · 18095 rows in all
+- Newest vault: [ENG-VAULT-B10-20261227-1109-18132r.json](vault/ENG-VAULT-B10-20261227-1109-18132r.json) · 18132 rows in all
 - Checks: 16/16 pass
 
-Status - batch 10 · 5816 question rows saved · years closed: 2026, 2025, 2024
+Status - batch 10 · 5846 question rows saved · years closed: 2026, 2025, 2024
 
 Done
 - 2027: 1 file(s) fully mined
@@ -19,11 +19,11 @@ Next (my work, in order)
 - Y2023 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2023 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2022 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2022 S4 siblings 1/4: T2-2022-142 done (B10: 30 rows = 24 shuffle + 6 new; 3 figures, 0 formulae; check-paper PASS 6/6, 40/40; SINGLE READ (her decision 2026-10-03; the year check covers it)), T2-2022-143
 - Y2022 S4 siblings 1/5: T2-2022-152, T2-2022-153
 - Y2022 S4 siblings 1/6: T2-2022C-162, T2-2022C-163
 - Y2022 S5 scheme 1/1/1 (XII_301_1_1_1_MS.pdf)
-- 25 received file(s) waiting to be mined.
+- Y2022 S5 scheme 1/1/2 (XII_301_1_1_2_MS.pdf)
+- 24 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -118,6 +118,7 @@ Optional (yours)
 | T2-2022-133 | 1/3/3 | T2 | 29 | 12 | 17 | 2 | 0 | 0 |
 | T2-2022-141 | 1/4/1 | T2 | 30 | 30 | 0 | 3 | 0 | 0 |
 | T2-2022-142 | 1/4/2 | T2 | 30 | 6 | 24 | 3 | 0 | 0 |
+| T2-2022-143 | 1/4/3 | T2 | 30 | 5 | 25 | 3 | 0 | 0 |
 | T2-2022-151 | 1/5/1 | T2 | 30 | 30 | 0 | 3 | 0 | 0 |
 | T2-2022C-161 | 1/6/1 | T2 | 30 | 30 | 0 | 3 | 0 | 0 |
 

@@ -1,11 +1,11 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-27T10:19:17Z · batch B10.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-27T10:24:23Z · batch B10.*
 
 ## Where things stand
-- Newest vault: [ENG-VAULT-B10-20261227-1019-17733r.json](vault/ENG-VAULT-B10-20261227-1019-17733r.json) · 17733 rows in all
+- Newest vault: [ENG-VAULT-B10-20261227-1024-17770r.json](vault/ENG-VAULT-B10-20261227-1024-17770r.json) · 17770 rows in all
 - Checks: 16/16 pass
 
-Status - batch 10 · 5520 question rows saved · years closed: 2026, 2025, 2024
+Status - batch 10 · 5550 question rows saved · years closed: 2026, 2025, 2024
 
 Done
 - 2027: 1 file(s) fully mined
@@ -20,10 +20,10 @@ Next (my work, in order)
 - Y2023 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2022 S2a constants saved for every paper that prints them (instructions pages)
 - Y2022 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2022 S3 T2-2022-141 ledger (origin of series 1/4)
 - Y2022 S3 T2-2022-151 ledger (origin of series 1/5)
 - Y2022 S3 T2-2022C-161 ledger (origin of series 1/6)
-- 35 received file(s) waiting to be mined.
+- Y2022 S4 siblings 1/1: T2-2022-112, T2-2022-113
+- 34 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -110,6 +110,7 @@ Optional (yours)
 | T2-2022-111 | 1/1/1 | T2 | 29 | 29 | 0 | 2 | 0 | 0 |
 | T2-2022-121 | 1/2/1 | T2 | 30 | 30 | 0 | 3 | 0 | 0 |
 | T2-2022-131 | 1/3/1 | T2 | 29 | 29 | 0 | 2 | 0 | 0 |
+| T2-2022-141 | 1/4/1 | T2 | 30 | 30 | 0 | 3 | 0 | 0 |
 
 ## Reports
 - [ENG-S6-VERIFICATION.md](reports/ENG-S6-VERIFICATION.md)

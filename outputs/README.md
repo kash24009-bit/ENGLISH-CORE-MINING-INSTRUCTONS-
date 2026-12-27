@@ -1,8 +1,8 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-27T11:30:33Z · batch B10.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-27T11:34:07Z · batch B10.*
 
 ## Where things stand
-- Newest vault: [ENG-VAULT-B10-20261227-1130-18335r.json](vault/ENG-VAULT-B10-20261227-1130-18335r.json) · 18335 rows in all
+- Newest vault: [ENG-VAULT-B10-20261227-1134-18373r.json](vault/ENG-VAULT-B10-20261227-1134-18373r.json) · 18373 rows in all
 - Checks: 16/16 pass
 
 Status - batch 10 · 5966 question rows saved · years closed: 2026, 2025, 2024
@@ -13,18 +13,18 @@ Done
 - 2025: 42 file(s) fully mined
 - 2024: 36 file(s) fully mined
 - 2023: 18 file(s) fully mined
-- 2022: 1 file(s) fully mined
+- 2022: 2 file(s) fully mined
 
 Next (my work, in order)
 - Y2023 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; ENG-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2023 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2023 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2022 S5 scheme 1/1/2 (XII_301_1_1_2_MS.pdf)
 - Y2022 S5 scheme 1/1/3 (XII_301_1_1_3_MS.pdf)
 - Y2022 S5 scheme 1/2/1 (XII_301_1_2_1_MS.pdf)
 - Y2022 S5 scheme 1/2/2 (XII_301_1_2_2_MS.pdf)
 - Y2022 S5 scheme 1/2/3 (XII_301_1_2_3_MS.pdf)
-- 19 received file(s) waiting to be mined.
+- Y2022 S5 scheme 1/3/1 (XII_301_1_3_1_MS.pdf)
+- 18 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -109,7 +109,7 @@ Optional (yours)
 | 2026C-173 | 1/7/3 | COMPT | 71 | 12 | 59 | 2 | 0 | 30 |
 | SQP2627-301 |  | SQP | 71 | 71 | 0 | 1 | 0 | 108 |
 | T2-2022-111 | 1/1/1 | T2 | 29 | 29 | 0 | 2 | 0 | 54 |
-| T2-2022-112 | 1/1/2 | T2 | 29 | 12 | 17 | 2 | 0 | 0 |
+| T2-2022-112 | 1/1/2 | T2 | 29 | 12 | 17 | 2 | 0 | 37 |
 | T2-2022-113 | 1/1/3 | T2 | 29 | 12 | 17 | 2 | 0 | 0 |
 | T2-2022-121 | 1/2/1 | T2 | 30 | 30 | 0 | 3 | 0 | 0 |
 | T2-2022-122 | 1/2/2 | T2 | 30 | 3 | 27 | 3 | 0 | 0 |

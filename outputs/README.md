@@ -1,5 +1,5 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-27T10:38:32Z · batch B10.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-27T10:38:40Z · batch B10.*
 
 ## Where things stand
 - Newest vault: [ENG-VAULT-B10-20261227-1038-17879r.json](vault/ENG-VAULT-B10-20261227-1038-17879r.json) · 17879 rows in all
@@ -18,11 +18,11 @@ Next (my work, in order)
 - Y2023 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; ENG-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2023 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2023 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2022 S2a constants saved for every paper that prints them (instructions pages)
 - Y2022 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
 - Y2022 S4 siblings 1/1: T2-2022-112 done (B10: 29 rows = 17 shuffle + 12 new; 2 figures, 0 formulae; check-paper PASS 6/6, 40/40; SINGLE READ (her decision 2026-10-03; the year check covers it)), T2-2022-113
 - Y2022 S4 siblings 1/2: T2-2022-122, T2-2022-123
 - Y2022 S4 siblings 1/3: T2-2022-132, T2-2022-133
+- Y2022 S4 siblings 1/4: T2-2022-142, T2-2022-143
 - 31 received file(s) waiting to be mined.
 
 Optional (yours)

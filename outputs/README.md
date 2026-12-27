@@ -1,8 +1,8 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-27T09:32:56Z · batch B10.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-27T09:38:06Z · batch B10.*
 
 ## Where things stand
-- Newest vault: [ENG-VAULT-B10-20261227-0932-17480r.json](vault/ENG-VAULT-B10-20261227-0932-17480r.json) · 17480 rows in all
+- Newest vault: [ENG-VAULT-B10-20261227-0938-17512r.json](vault/ENG-VAULT-B10-20261227-0938-17512r.json) · 17512 rows in all
 - Checks: 16/16 pass
 
 Status - batch 10 · 5432 question rows saved · years closed: 2026, 2025, 2024
@@ -12,15 +12,14 @@ Done
 - 2026: 36 file(s) fully mined
 - 2025: 42 file(s) fully mined
 - 2024: 36 file(s) fully mined
-- 2023: 17 file(s) fully mined
+- 2023: 18 file(s) fully mined
 
 Next (my work, in order)
-- Y2023 S5 scheme 1/C/3 (301_1_C_3.pdf)
 - Y2023 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (ENG-08 Y§11)
 - Y2023 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; ENG-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2023 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2023 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- 39 received file(s) waiting to be mined.
+- 38 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -45,7 +44,7 @@ Optional (yours)
 | 2023-153 | 1/5/3 | MAIN | 74 | 11 | 63 | 2 | 0 | 30 |
 | 2023C-1C1 | 1/C/1 | COMPT | 73 | 73 | 0 | 3 | 0 | 122 |
 | 2023C-1C2 | 1/C/2 | COMPT | 73 | 11 | 62 | 3 | 0 | 31 |
-| 2023C-1C3 | 1/C/3 | COMPT | 73 | 11 | 62 | 3 | 0 | 0 |
+| 2023C-1C3 | 1/C/3 | COMPT | 73 | 11 | 62 | 3 | 0 | 31 |
 | 2024-111 | 1/1/1 | MAIN | 70 | 70 | 0 | 1 | 0 | 148 |
 | 2024-112 | 1/1/2 | MAIN | 70 | 11 | 59 | 1 | 0 | 57 |
 | 2024-113 | 1/1/3 | MAIN | 70 | 11 | 59 | 1 | 0 | 62 |

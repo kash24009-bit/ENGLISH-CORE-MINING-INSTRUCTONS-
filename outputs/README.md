@@ -1,11 +1,11 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-27T07:32:40Z · batch B10.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-27T07:38:11Z · batch B10.*
 
 ## Where things stand
-- Newest vault: [ENG-VAULT-B10-20261227-0732-16082r.json](vault/ENG-VAULT-B10-20261227-0732-16082r.json) · 16082 rows in all
+- Newest vault: [ENG-VAULT-B10-20261227-0738-16168r.json](vault/ENG-VAULT-B10-20261227-0738-16168r.json) · 16168 rows in all
 - Checks: 16/16 pass
 
-Status - batch 10 · 5212 question rows saved · years closed: 2026, 2025, 2024
+Status - batch 10 · 5286 question rows saved · years closed: 2026, 2025, 2024
 
 Done
 - 2027: 1 file(s) fully mined
@@ -15,14 +15,14 @@ Done
 
 Next (my work, in order)
 - Y2023 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2023 S4 siblings 1/5: 2023-152 done (B10: 74 rows = 61 shuffle + 13 new; 2 figures, 0 formulae; check-paper PASS 13/13, 80/80; SINGLE READ (her decision 2026-10-03; the year check covers it)), 2023-153
 - Y2023 S4 siblings 1/C: 2023C-1C2, 2023C-1C3
 - Y2023 S5 scheme 1/1/1 (XII_301_1_1_1_MS_unsigned.pdf)
 - Y2023 S5 scheme 1/1/2 (XII_301_1_1_2_MS_unsigned.pdf)
 - Y2023 S5 scheme 1/1/3 (XII_301_1_1_3_MS_unsigned.pdf)
 - Y2023 S5 scheme 1/2/1 (XII_301_1_2_1_MS_unsigned.pdf)
 - Y2023 S5 scheme 1/2/2 (XII_301_1_2_2_MS_unsigned.pdf)
-- 59 received file(s) waiting to be mined.
+- Y2023 S5 scheme 1/2/3 (XII_301_1_2_3_MS_unsigned.pdf)
+- 58 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -44,6 +44,7 @@ Optional (yours)
 | 2023-143 | 1/4/3 | MAIN | 74 | 11 | 63 | 3 | 0 | 0 |
 | 2023-151 | 1/5/1 | MAIN | 74 | 74 | 0 | 2 | 0 | 0 |
 | 2023-152 | 1/5/2 | MAIN | 74 | 13 | 61 | 2 | 0 | 0 |
+| 2023-153 | 1/5/3 | MAIN | 74 | 11 | 63 | 2 | 0 | 0 |
 | 2023C-1C1 | 1/C/1 | COMPT | 73 | 73 | 0 | 3 | 0 | 0 |
 | 2024-111 | 1/1/1 | MAIN | 70 | 70 | 0 | 1 | 0 | 148 |
 | 2024-112 | 1/1/2 | MAIN | 70 | 11 | 59 | 1 | 0 | 57 |

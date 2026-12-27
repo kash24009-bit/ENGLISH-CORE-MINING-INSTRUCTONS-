@@ -94,3 +94,8 @@ Every line below was written by eng_gate.py from the data, never typed.
 - status erratum ER-B10-078: NEW -> IN-PROGRESS
 - PROGRESS: line ticked
 - pack: ENG-VAULT-B10-20261227-0612-15297r.json
+
+## 2026-12-27T06:12:50Z | checkpoint | Y2023 S2a: no constants printed (B-ENG 10; instructions pages of all six origins read)
+- validate: 16/16 checks pass
+- PROGRESS: line ticked
+- pack: ENG-VAULT-B10-20261227-0612-15297r.json

@@ -1,5 +1,5 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-27T06:12:47Z · batch B10.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-27T06:12:51Z · batch B10.*
 
 ## Where things stand
 - Newest vault: [ENG-VAULT-B10-20261227-0612-15297r.json](vault/ENG-VAULT-B10-20261227-0612-15297r.json) · 15297 rows in all
@@ -14,7 +14,6 @@ Done
 - 2024: 36 file(s) fully mined
 
 Next (my work, in order)
-- Y2023 S2a constants saved for every paper that prints them (instructions pages)
 - Y2023 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
 - Y2023 S4 siblings 1/1: 2023-112, 2023-113
 - Y2023 S4 siblings 1/2: 2023-122, 2023-123
@@ -22,6 +21,7 @@ Next (my work, in order)
 - Y2023 S4 siblings 1/4: 2023-142, 2023-143
 - Y2023 S4 siblings 1/5: 2023-152, 2023-153
 - Y2023 S4 siblings 1/C: 2023C-1C2, 2023C-1C3
+- Y2023 S5 scheme 1/1/1 (XII_301_1_1_1_MS_unsigned.pdf)
 - 68 received file(s) waiting to be mined.
 
 Optional (yours)

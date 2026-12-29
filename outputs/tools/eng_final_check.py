@@ -5,6 +5,10 @@
   python3 eng_final_check.py --write    the same, and outputs/reports/ENG-S6-VERIFICATION.md
                                         (check_s6.py table, the review, these lines)
 
+Edition 2026-12-29: five years (2026 to 2022). The two texts outside the 2026-27 syllabus (chapters 27, 28) are checked
+like the others and counted apart in ENG-SKILLS; the chapters are read from the vault; the proof file asked for is the
+one of the round that sorted the rows (S6-CH<cc> for 2024 to 2026, S6-CH<cc>-Y2322 for 2023 and 2022).
+
 It changes nothing in the vault. Tables are read through the kit's own table(), so ERRATA apply. ENG-SKILLS is
 recounted here with code of its own, never with eng_skills.py's.
 """
@@ -18,8 +22,8 @@ KIT = os.environ.get('ENG_KIT', '/home/claude/pyqkit.py')
 TOOLS = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.dirname(TOOLS)
 REP, LOG = os.path.join(OUT, 'reports'), os.path.join(OUT, 'logs', 's6eng')
-CHAPTERS = ['%02d' % i for i in range(1, 26)]
-CLOSED = ('2026', '2025', '2024')
+CLOSED = ('2026', '2025', '2024', '2023', '2022')
+LATE = ('2023', '2022')                                     # sorted from 2026-12-29 on, units S6-CH<cc>-Y2322
 SKILLS = set('detail inference word-meaning tone purpose main-idea device evidence-line data comparison evaluation '
              'application character theme incident format other'.split())
 SAME = [('2026-121-Q11-i', '2024-141-Q11-i'), ('2026-113-Q10-iii', '2024-141-Q10-ii'),
@@ -45,6 +49,11 @@ INST = {x['instance_id']: x for x in table('l1/INSTANCES.csv')}
 CODE = {x['instance_id']: x['code'] for x in table('j/CLASSIFY.csv')}
 REG = {x['code']: x for x in table('j/REGISTRY.csv')}
 USED = Counter(CODE.values())
+_st = defaultdict(set)
+for x in table('j/SYLLABUS.csv'):
+    _st[x['chapter']].add(x['status'])
+GONE = {c for c, v in _st.items() if v == {'DELETED'}}
+UNITS = sorted({'S6-CH' + x['chapter'] + ('-Y2322' if x['year'] in LATE else '') for x in INST.values()})
 
 
 def c_verified():
@@ -90,17 +99,20 @@ def c_skill():
 
 
 def c_seeds():
-    late = [c for c in REG if '07' <= c[3:5] <= '25']
+    late = [c for c in REG if c[3:5] >= '07']
     seeds = [c for c in late if REG[c]['issued_batch'] == 'seed' or 'seed promoted' in REG[c]['note']]
-    return [c for c in seeds if REG[c]['status'] != 'DRAFT' or c in USED], f'{len(seeds)} seeds in chapters 07 to 25, all idle'
+    return [c for c in seeds if REG[c]['status'] != 'DRAFT' or c in USED], f'{len(seeds)} seeds in chapters 07 to 28, all idle'
 
 
 def c_proof():
-    bad = [c for c in CHAPTERS if not os.path.exists(os.path.join(LOG, f'S6-CH{c}__PROOF.md'))]
-    for c in CHAPTERS:
-        if c not in bad and 'blind' not in open(os.path.join(LOG, f'S6-CH{c}__PROOF.md'), encoding='utf-8').read():
-            bad.append(c + ' without a blind result')
-    return bad, f'{len(CHAPTERS)} chapters'
+    bad = []
+    for u in UNITS:
+        p = os.path.join(LOG, f'{u}__PROOF.md')
+        if not os.path.exists(p):
+            bad.append(u)
+        elif not re.search(r'blind \d+ of \d+', open(p, encoding='utf-8').read()):
+            bad.append(u + ' without a blind result')
+    return bad, f'{len(UNITS)} units over {len({u[5:7] for u in UNITS})} chapters'
 
 
 def recount():
@@ -119,7 +131,7 @@ def recount():
         for part in (x['extra'] or '').split(';'):
             if part.strip().startswith('also_chapter='):
                 texts += [t.strip() for t in part.split('=', 1)[1].split(',') if t.strip()]
-        want[f'T-{s}-{y}'].add(i)
+        want[f"{'X' if x['chapter'] in GONE else 'T'}-{s}-{y}"].add(i)
         for t in texts:
             want[f'A-{t}-{s}-{y}'].add(i)
             if int(t) >= 7 and x['q_type'] in ('SAQ', 'LAQ'):
@@ -143,7 +155,8 @@ def c_skills():
             bad.append(k)
     # the numbers printed in the .md: skill tables, idea and job tables, id lines, themes
     n, chap, head = 0, '', []
-    cols = ['2026', '2025', '2024', '2027']
+    cols = ['2026', '2025', '2024', '2023', '2022', '2027']
+    m0 = len(cols)
     num = lambda s: int(re.match(r'\**(\d+)', s).group(1)) if re.match(r'\**\d', s) else 0
     size = lambda k: len(want[k][0]) if k in want else 0
     sect = ''
@@ -152,6 +165,8 @@ def c_skills():
         m = re.match(r'### (\d\d) ', ln)
         if m:
             chap = m.group(1)
+        if ln == '## Texts outside the 2026-27 syllabus':
+            chap = 'X'
         m = re.match(r'- `([^`]+)` = (\d+): (.*)$', ln)
         if m:
             n += 1
@@ -160,24 +175,24 @@ def c_skills():
             continue
         if ln.startswith('| ') and 'Sample paper 2026-27' in ln:
             head = [c.strip() for c in ln.strip('|').split('|')]
-            sect = {'Skill': 'A' if chap else 'T', 'Job': 'D', 'Idea': 'B', 'Shared idea': 'C'}[head[0]]
+            sect = {'Skill': 'X' if chap == 'X' else 'A' if chap else 'T', 'Job': 'D', 'Idea': 'B', 'Shared idea': 'C'}[head[0]]
             continue
         if not ln.startswith('| ') or not sect:
             if not ln.startswith('|'):
                 sect = ''
             continue
         cell = [c.strip() for c in ln.strip().strip('|').split('|')]
-        if sect in 'AT':
-            nums = [num(c) for c in cell[1:6]]
+        if sect in 'ATX':
+            nums = [num(c) for c in cell[1:m0 + 2]]
             if '**All**' in cell[0]:
-                exp = [sum(len(v[0]) for k, v in want.items() if k.startswith('T-') and k.endswith(y)) for y in cols]
+                exp = [sum(len(v[0]) for k, v in want.items() if k.startswith(sect + '-') and k.endswith(y)) for y in cols]
             else:
                 exp = [size('-'.join(p for p in (sect, chap if sect == 'A' else '', cell[0], y) if p)) for y in cols]
         else:
             code = re.search(r'`(EN-\d\d-\d\d\d)`', cell[0]).group(1)
-            nums = [num(c) for c in cell[3:7]] + [num(cell[2])]
+            nums = [num(c) for c in cell[3:3 + m0]] + [num(cell[2])]
             exp = [size(f'{sect}-{chap}-{code}-{y}') for y in cols]
-            for y, c in zip(cols, cell[3:7]):
+            for y, c in zip(cols, cell[3:3 + m0]):
                 if sect in 'BC' and c and sorted(re.findall(r'[A-Z0-9-]+-Q[0-9A-Z]+(?:-[ivxIVX0-9]+)*', c)) != want[f'{sect}-{chap}-{code}-{y}'][0]:
                     bad.append(f'md ids {sect}-{chap}-{code}-{y}')
         n += 1
@@ -207,9 +222,9 @@ def c_closed():
 CHECKS = [('every row is coded to a VERIFIED code', c_verified), ("every shuffle carries its origin's code", c_shuffle),
           ('no DRAFT, ALIAS or SPLIT code is in use', c_status), ("every row's format group matches its code's", c_format),
           ('every calibration pair holds', c_calibration), ('no close pair is left unruled', c_pairs),
-          ('every new code has a skill= tag', c_skill), ('no code in chapters 07 to 25 is a promoted seed', c_seeds),
-          ('every chapter has a proof file', c_proof), ('every count in ENG-SKILLS agrees with the vault', c_skills),
-          ('three years are closed', c_closed)]
+          ('every new code has a skill= tag', c_skill), ('no code in chapters 07 to 28 is a promoted seed', c_seeds),
+          ('every chapter has a proof file for each round of years', c_proof), ('every count in ENG-SKILLS agrees with the vault', c_skills),
+          ('five years are closed', c_closed)]
 
 
 def review_table():

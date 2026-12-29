@@ -17,6 +17,9 @@ a scratch copy under /tmp/s6check/. Every count it prints or writes is computed 
 Differences from the Chemistry edition: tables through table(); the blind sheet prints whole stems, options, case
 summaries and scoring lines (eng_full.py) and points to outputs/prompts/ENG-S6-RULES.md; a second round with its own
 seed, kept beside the first in the proof; the close pairs of eng_pairs.py are part of the proof.
+Edition 2026-12-29 (2023 and 2022): units S6-CH<cc>-Y2322 with a seed base of their own; the table reads the rows
+decided from CHECKS.txt when a unit's part files are gone (they live only on the machine that made them), and adds
+each round of years up.
 """
 import csv, importlib.util, io, json, math, os, random, re, shutil, subprocess, sys
 from contextlib import redirect_stdout
@@ -34,7 +37,11 @@ S6 = "/mnt/project/eng_s6.py"
 GATE = "/home/claude/eng_gate.py"
 OUT = os.path.join(json.load(open(ENV))["outputs"], "logs", "s6eng")
 RULES = os.path.join(json.load(open(ENV))["outputs"], "prompts", "ENG-S6-RULES.md")
-SEED_BASE = 20261223  # seed of a unit = SEED_BASE * 1000 + chapter * 10 + round; written into every file
+SEED_BASE = {"": 20261223, "-Y2322": 20261229}  # seed of a unit = base * 1000 + chapter * 10 + round; written into every file
+
+
+def seed_base(unit):
+    return SEED_BASE[unit[len("S6-CH00"):]]
 
 
 def rd(path):
@@ -159,7 +166,7 @@ def prepare(unit, rnd):
     removed, a, b = scratch_checks(unit)
     ok_cov, cov, detail, todo = coverage(unit)
     a_pass, b_pass = "CHECK PASS" in a, "CHECK PASS" in b
-    seed = SEED_BASE * 1000 + int(cc) * 10 + rnd
+    seed = seed_base(unit) * 1000 + int(cc) * 10 + rnd
     n = max(8, math.ceil(0.10 * len(todo)))
     pool = sorted(todo)
     if rnd > 1:                                   # a second sample never repeats a row of the first
@@ -279,30 +286,47 @@ def proof(unit):
           f"checks {'PASS' if r[5] else 'FAIL'}" for i, r in enumerate(rounds, 1)) + f" · pairs ruled {len(pairs)}")
 
 
+def decided(unit):
+    """rows decided in a unit, from its CHECKS file (written from the part files at `prepare`)"""
+    t = open(os.path.join(OUT, f"{unit}__CHECKS.txt"), encoding="utf-8").read()
+    return int(re.search(r"^  rows decided: (\d+)$", t, re.M).group(1))
+
+
 def table():
     names = {r["chapter"]: r["name"] for r in chapter_names()}
-    print("| Chapter | Unit | Rows decided | Blind sample | Blind agreement | Second sample | Disagreements | Fixes | Close pairs ruled | Checks |")
-    print("|---|---|---|---|---|---|---|---|---|---|")
-    os.makedirs(OUT, exist_ok=True)
-    tot = [0] * 7
-    for fn in sorted(os.listdir(OUT)):
-        if not fn.endswith("__PROOF.md"):
+    units = [fn[:-len("__PROOF.md")] for fn in os.listdir(OUT) if fn.endswith("__PROOF.md")]
+    grand = [0] * 7
+    for suffix, years in (("", "2024 to 2026 and the 2026-27 sample paper"), ("-Y2322", "2023 and 2022")):
+        mine = sorted(u for u in units if u[len("S6-CH00"):] == suffix)
+        if not mine:
             continue
-        u = fn[:-len("__PROOF.md")]
-        cc = chapter_of(u)
-        r1, r2 = round_text(u, 1), round_text(u, 2)
-        dec = len(rd(os.path.join(done_dir(u), f"{u}__DECISIONS.csv")))
-        np_ = len(rd(os.path.join(OUT, f"PAIRS-CH{cc}.csv")))
-        second = f"{r2[1]} of {r2[2]}" if r2 else "-"
-        dis, fx = r1[3] + (r2[3] if r2 else 0), r1[4] + (r2[4] if r2 else 0)
-        ok = r1[5] and (not r2 or r2[5])
-        for k, v in enumerate((dec, r1[2], r1[1], r2[2] if r2 else 0, r2[1] if r2 else 0, dis, fx)):
-            tot[k] += v
-        print(f"| {cc} {names.get(cc, '')} | {u} | {dec} | {r1[2]} | {r1[1]} of {r1[2]} = {100.0 * r1[1] / r1[2]:.1f}% | {second} | "
-              f"{dis} | {fx} | {np_} | {'all PASS' if ok else 'NOT ALL PASS'} |")
-    if tot[1]:
-        print(f"| All | | {tot[0]} | {tot[1]} | {tot[2]} of {tot[1]} = {100.0 * tot[2] / tot[1]:.1f}% | "
-              + (f"{tot[4]} of {tot[3]}" if tot[3] else "-") + f" | {tot[5]} | {tot[6]} | | |")
+        print(f"### Rows of {years}\n")
+        print("| Chapter | Unit | Rows decided | Blind sample | Blind agreement | Second sample | Disagreements | Fixes | Close pairs ruled | Checks |")
+        print("|---|---|---|---|---|---|---|---|---|---|")
+        tot = [0] * 7
+        for u in mine:
+            cc = chapter_of(u)
+            r1, r2 = round_text(u, 1), round_text(u, 2)
+            dec = decided(u)
+            np_ = int(re.search(r"close pairs ruled (\d+)", open(os.path.join(OUT, f"{u}__PROOF.md"), encoding="utf-8").read()).group(1))
+            second = f"{r2[1]} of {r2[2]}" if r2 else "-"
+            dis, fx = r1[3] + (r2[3] if r2 else 0), r1[4] + (r2[4] if r2 else 0)
+            ok = r1[5] and (not r2 or r2[5])
+            for k, v in enumerate((dec, r1[2], r1[1], r2[2] if r2 else 0, r2[1] if r2 else 0, dis, fx)):
+                tot[k] += v
+                grand[k] += v
+            print(f"| {cc} {names.get(cc, '')} | {u} | {dec} | {r1[2]} | {r1[1]} of {r1[2]} = {100.0 * r1[1] / r1[2]:.1f}% | {second} | "
+                  f"{dis} | {fx} | {np_} | {'all PASS' if ok else 'NOT ALL PASS'} |")
+        total("All", tot)
+        print()
+    total("All years", grand)
+
+
+def total(name, t):
+    if t[1]:
+        print(f"{'| ' + name + ' | |' if name == 'All' else name + ':'} {t[0]}{' |' if name == 'All' else ' rows decided, blind sample'} {t[1]}"
+              + (f" | {t[2]} of {t[1]} = {100.0 * t[2] / t[1]:.1f}% | " + (f"{t[4]} of {t[3]}" if t[3] else "-") + f" | {t[5]} | {t[6]} | | |"
+                 if name == "All" else f", agreement {t[2]} of {t[1]} = {100.0 * t[2] / t[1]:.1f}%, disagreements {t[5]}, fixes {t[6]}."))
 
 
 def chapter_names():

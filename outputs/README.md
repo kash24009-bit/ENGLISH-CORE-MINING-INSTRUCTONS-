@@ -1,8 +1,8 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-29T07:11:45Z · batch B10.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-29T07:15:00Z · batch B10.*
 
 ## Where things stand
-- Newest vault: [ENG-VAULT-B10-20261229-0711-18910r.json](vault/ENG-VAULT-B10-20261229-0711-18910r.json) · 18910 rows in all
+- Newest vault: [ENG-VAULT-B10-20261229-0714-18929r.json](vault/ENG-VAULT-B10-20261229-0714-18929r.json) · 18929 rows in all
 - Checks: 16/16 pass
 
 Status - batch 10 · 5966 question rows saved · years closed: 2026, 2025, 2024
@@ -13,18 +13,17 @@ Done
 - 2025: 42 file(s) fully mined
 - 2024: 36 file(s) fully mined
 - 2023: 18 file(s) fully mined
-- 2022: 17 file(s) fully mined
+- 2022: 18 file(s) fully mined
 
 Next (my work, in order)
 - Y2023 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; ENG-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2023 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2023 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2022 S5 scheme 1/6/3 (XII_301_1_6_3.pdf)
 - Y2022 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (ENG-08 Y§11)
 - Y2022 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; ENG-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2022 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2022 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- 3 received file(s) waiting to be mined.
+- 2 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -125,7 +124,7 @@ Optional (yours)
 | T2-2022-153 | 1/5/3 | T2 | 30 | 6 | 24 | 3 | 0 | 12 |
 | T2-2022C-161 | 1/6/1 | T2 | 30 | 30 | 0 | 3 | 0 | 59 |
 | T2-2022C-162 | 1/6/2 | T2 | 30 | 8 | 22 | 3 | 0 | 33 |
-| T2-2022C-163 | 1/6/3 | T2 | 30 | 7 | 23 | 3 | 0 | 0 |
+| T2-2022C-163 | 1/6/3 | T2 | 30 | 7 | 23 | 3 | 0 | 18 |
 
 ## Reports
 - [ENG-S6-VERIFICATION.md](reports/ENG-S6-VERIFICATION.md)

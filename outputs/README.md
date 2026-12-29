@@ -1,8 +1,8 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-29T07:27:23Z · batch B10.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-29T07:28:30Z · batch B10.*
 
 ## Where things stand
-- Newest vault: [ENG-VAULT-B10-20261229-0727-18932r.json](vault/ENG-VAULT-B10-20261229-0727-18932r.json) · 18932 rows in all
+- Newest vault: [ENG-VAULT-B10-20261229-0728-18932r.json](vault/ENG-VAULT-B10-20261229-0728-18932r.json) · 18932 rows in all
 - Checks: 16/16 pass
 
 Status - batch 10 · 5966 question rows saved · years closed: 2026, 2025, 2024
@@ -19,7 +19,6 @@ Next (my work, in order)
 - Y2023 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; ENG-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2023 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2023 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2022 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (ENG-08 Y§11)
 - Y2022 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; ENG-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2022 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2022 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
@@ -136,6 +135,7 @@ Optional (yours)
 - [ENG-YEAR-2025.xlsx](reports/ENG-YEAR-2025.xlsx)
 - [ENG-YEAR-2026-REPORT.md](reports/ENG-YEAR-2026-REPORT.md)
 - [ENG-YEAR-2026.xlsx](reports/ENG-YEAR-2026.xlsx)
+- [ENG-YEARCHECK-2022.md](reports/ENG-YEARCHECK-2022.md)
 - [ENG-YEARCHECK-2023.md](reports/ENG-YEARCHECK-2023.md)
 - [ENG-YEARCHECK-2024.md](reports/ENG-YEARCHECK-2024.md)
 - [ENG-YEARCHECK-2025.md](reports/ENG-YEARCHECK-2025.md)

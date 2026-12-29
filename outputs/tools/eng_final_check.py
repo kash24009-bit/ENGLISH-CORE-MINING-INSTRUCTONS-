@@ -227,20 +227,28 @@ CHECKS = [('every row is coded to a VERIFIED code', c_verified), ("every shuffle
           ('five years are closed', c_closed)]
 
 
-def review_table():
+REVIEWS = {1: '01 to 05', 2: '06 to 10', 3: '11 to 15', 4: '16 to 20', 5: '21 to 25'}   # last week's parts
+for _n in (6, 7, 8, 9):                                      # the parts of 2023 and 2022, chapters from their first line
+    _p = os.path.join(LOG, f'S6-REVIEW-{_n}__RULINGS.csv')
+    if os.path.exists(_p):
+        _c = sorted({x[3:5] for r in csv.DictReader(open(_p, encoding='utf-8')) for x in (r['code_a'], r['code_b']) if x.startswith('EN-')})
+        REVIEWS[_n] = f'{_c[0]} to {_c[-1]}'
+
+
+def review_table(parts):
     L = ['| Part | Chapters | Items ruled | Kept | Merged | Moved | Split | Reworded |', '|---|---|---|---|---|---|---|---|']
     tot = Counter()
-    for n in range(1, 6):
+    for n in parts:
         r = list(csv.DictReader(open(os.path.join(LOG, f'S6-REVIEW-{n}__RULINGS.csv'), encoding='utf-8')))
         c = Counter(x['ruling'].strip() for x in r)
         tot.update(c)
-        L.append(f'| {n} | {5 * n - 4:02d} to {5 * n:02d} | {len(r)} | ' + ' | '.join(str(c[k]) for k in ('keep', 'merge', 'move', 'split', 'reword')) + ' |')
+        L.append(f'| {n} | {REVIEWS[n]} | {len(r)} | ' + ' | '.join(str(c[k]) for k in ('keep', 'merge', 'move', 'split', 'reword')) + ' |')
     L.append(f'| All | | {sum(tot.values())} | ' + ' | '.join(str(tot[k]) for k in ('keep', 'merge', 'move', 'split', 'reword')) + ' |')
+    pat = re.compile('S6-REVIEW-(' + '|'.join(map(str, parts)) + r')(?!\d)')
     moved = [e for e in csv.DictReader(open(os.path.join(V, 'l1', 'ERRATA.csv'), encoding='utf-8'))
-             if e['field'] == 'code' and re.search(r'S6-REVIEW-\d', e['reason'])]
+             if e['field'] == 'code' and pat.search(e['reason'])]
     org = sorted({e['row_id'] for e in moved if INST[e['row_id']]['rel'] == 'origin'})
-    ali = sorted(c for c, r in REG.items() if r['status'] == 'ALIAS')
-    return L, len(moved), org, ali
+    return L, len(moved), org
 
 
 def main():

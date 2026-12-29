@@ -1,20 +1,27 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-24T06:28:05Z · batch B09.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-29T07:28:30Z · batch B10.*
 
 ## Where things stand
-- Newest vault: [ENG-VAULT-B09-20261224-0628-14631r.json](vault/ENG-VAULT-B09-20261224-0628-14631r.json) · 14631 rows in all
+- Newest vault: [ENG-VAULT-B10-20261229-0728-18932r.json](vault/ENG-VAULT-B10-20261229-0728-18932r.json) · 18932 rows in all
 - Checks: 16/16 pass
 
-Status - batch 9 · 4103 question rows saved · years closed: 2026, 2025, 2024
+Status - batch 10 · 5966 question rows saved · years closed: 2026, 2025, 2024
 
 Done
 - 2027: 1 file(s) fully mined
 - 2026: 36 file(s) fully mined
 - 2025: 42 file(s) fully mined
 - 2024: 36 file(s) fully mined
+- 2023: 18 file(s) fully mined
+- 2022: 18 file(s) fully mined
 
 Next (my work, in order)
-- Waiting for the next year's files.
+- Y2023 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; ENG-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
+- Y2023 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
+- Y2023 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
+- Y2022 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; ENG-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
+- Y2022 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
+- Y2022 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - 2 received file(s) waiting to be mined.
 
 Optional (yours)
@@ -23,6 +30,24 @@ Optional (yours)
 ## Papers in the vault
 | paper | code | exam | rows | new | shuffles | figures | formulae | scoring lines |
 |---|---|---|---|---|---|---|---|---|
+| 2023-111 | 1/1/1 | MAIN | 74 | 74 | 0 | 3 | 0 | 132 |
+| 2023-112 | 1/1/2 | MAIN | 74 | 12 | 62 | 3 | 0 | 32 |
+| 2023-113 | 1/1/3 | MAIN | 74 | 13 | 61 | 3 | 0 | 37 |
+| 2023-121 | 1/2/1 | MAIN | 74 | 74 | 0 | 4 | 0 | 134 |
+| 2023-122 | 1/2/2 | MAIN | 74 | 11 | 63 | 2 | 0 | 32 |
+| 2023-123 | 1/2/3 | MAIN | 74 | 11 | 63 | 2 | 0 | 31 |
+| 2023-131 | 1/3/1 | MAIN | 74 | 74 | 0 | 5 | 0 | 131 |
+| 2023-132 | 1/3/2 | MAIN | 74 | 11 | 63 | 5 | 0 | 31 |
+| 2023-133 | 1/3/3 | MAIN | 74 | 11 | 63 | 5 | 0 | 30 |
+| 2023-141 | 1/4/1 | MAIN | 74 | 74 | 0 | 2 | 0 | 127 |
+| 2023-142 | 1/4/2 | MAIN | 74 | 11 | 63 | 4 | 0 | 30 |
+| 2023-143 | 1/4/3 | MAIN | 74 | 11 | 63 | 3 | 0 | 30 |
+| 2023-151 | 1/5/1 | MAIN | 74 | 74 | 0 | 2 | 0 | 128 |
+| 2023-152 | 1/5/2 | MAIN | 74 | 13 | 61 | 2 | 0 | 35 |
+| 2023-153 | 1/5/3 | MAIN | 74 | 11 | 63 | 2 | 0 | 30 |
+| 2023C-1C1 | 1/C/1 | COMPT | 73 | 73 | 0 | 3 | 0 | 122 |
+| 2023C-1C2 | 1/C/2 | COMPT | 73 | 11 | 62 | 3 | 0 | 31 |
+| 2023C-1C3 | 1/C/3 | COMPT | 73 | 11 | 62 | 3 | 0 | 31 |
 | 2024-111 | 1/1/1 | MAIN | 70 | 70 | 0 | 1 | 0 | 148 |
 | 2024-112 | 1/1/2 | MAIN | 70 | 11 | 59 | 1 | 0 | 57 |
 | 2024-113 | 1/1/3 | MAIN | 70 | 11 | 59 | 1 | 0 | 62 |
@@ -81,6 +106,24 @@ Optional (yours)
 | 2026C-172 | 1/7/2 | COMPT | 71 | 12 | 59 | 2 | 0 | 30 |
 | 2026C-173 | 1/7/3 | COMPT | 71 | 12 | 59 | 2 | 0 | 30 |
 | SQP2627-301 |  | SQP | 71 | 71 | 0 | 1 | 0 | 108 |
+| T2-2022-111 | 1/1/1 | T2 | 29 | 29 | 0 | 2 | 0 | 54 |
+| T2-2022-112 | 1/1/2 | T2 | 29 | 12 | 17 | 2 | 0 | 37 |
+| T2-2022-113 | 1/1/3 | T2 | 29 | 12 | 17 | 2 | 0 | 37 |
+| T2-2022-121 | 1/2/1 | T2 | 30 | 30 | 0 | 3 | 0 | 66 |
+| T2-2022-122 | 1/2/2 | T2 | 30 | 3 | 27 | 3 | 0 | 11 |
+| T2-2022-123 | 1/2/3 | T2 | 30 | 4 | 26 | 3 | 0 | 12 |
+| T2-2022-131 | 1/3/1 | T2 | 29 | 29 | 0 | 2 | 0 | 63 |
+| T2-2022-132 | 1/3/2 | T2 | 29 | 12 | 17 | 2 | 0 | 36 |
+| T2-2022-133 | 1/3/3 | T2 | 29 | 12 | 17 | 2 | 0 | 37 |
+| T2-2022-141 | 1/4/1 | T2 | 30 | 30 | 0 | 3 | 0 | 62 |
+| T2-2022-142 | 1/4/2 | T2 | 30 | 6 | 24 | 3 | 0 | 16 |
+| T2-2022-143 | 1/4/3 | T2 | 30 | 5 | 25 | 3 | 0 | 11 |
+| T2-2022-151 | 1/5/1 | T2 | 30 | 30 | 0 | 3 | 0 | 56 |
+| T2-2022-152 | 1/5/2 | T2 | 30 | 3 | 27 | 3 | 0 | 11 |
+| T2-2022-153 | 1/5/3 | T2 | 30 | 6 | 24 | 3 | 0 | 12 |
+| T2-2022C-161 | 1/6/1 | T2 | 30 | 30 | 0 | 3 | 0 | 59 |
+| T2-2022C-162 | 1/6/2 | T2 | 30 | 8 | 22 | 3 | 0 | 33 |
+| T2-2022C-163 | 1/6/3 | T2 | 30 | 7 | 23 | 3 | 0 | 18 |
 
 ## Reports
 - [ENG-S6-VERIFICATION.md](reports/ENG-S6-VERIFICATION.md)
@@ -92,6 +135,8 @@ Optional (yours)
 - [ENG-YEAR-2025.xlsx](reports/ENG-YEAR-2025.xlsx)
 - [ENG-YEAR-2026-REPORT.md](reports/ENG-YEAR-2026-REPORT.md)
 - [ENG-YEAR-2026.xlsx](reports/ENG-YEAR-2026.xlsx)
+- [ENG-YEARCHECK-2022.md](reports/ENG-YEARCHECK-2022.md)
+- [ENG-YEARCHECK-2023.md](reports/ENG-YEARCHECK-2023.md)
 - [ENG-YEARCHECK-2024.md](reports/ENG-YEARCHECK-2024.md)
 - [ENG-YEARCHECK-2025.md](reports/ENG-YEARCHECK-2025.md)
 - [ENG-YEARCHECK-2026.md](reports/ENG-YEARCHECK-2026.md)
@@ -108,3 +153,4 @@ Optional (yours)
 - [GATE-LOG-B07.md](logs/GATE-LOG-B07.md)
 - [GATE-LOG-B08.md](logs/GATE-LOG-B08.md)
 - [GATE-LOG-B09.md](logs/GATE-LOG-B09.md)
+- [GATE-LOG-B10.md](logs/GATE-LOG-B10.md)

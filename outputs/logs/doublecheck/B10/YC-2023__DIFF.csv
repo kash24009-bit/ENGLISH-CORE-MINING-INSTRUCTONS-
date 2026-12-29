@@ -1,0 +1,51 @@
+instance_id,field,part_value,check_value,detail,resolved
+2023-121-Q04B,numbers,50,,only in the checker's reading: -; only in the vault: ['50'],vault right
+2023-121-Q05A,numbers,120 121 150 2 2023,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2023-121-Q05B,numbers,10 120 121 150 2023 3,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2023-121-Q06B,numbers,120 121 150 2023 4,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2023-143-Q05B,numbers,120 143 150 2 2023 7,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2023-143-Q06B,numbers,120 143 150 2023 3,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2023-111-Q05B,numbers,111 120 150 2023 3,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2023-111-Q06B,numbers,120 150,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2023-111-Q13A,numbers,120 150,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2023-122-Q04A,numbers,50,,only in the checker's reading: -; only in the vault: ['50'],vault right
+2023-122-Q04B,numbers,50,,only in the checker's reading: -; only in the vault: ['50'],vault right
+2023-132-Q03B,numbers,4 50,4,only in the checker's reading: -; only in the vault: ['50'],vault right
+2023-132-Q04A,numbers,50,,only in the checker's reading: -; only in the vault: ['50'],vault right
+2023-132-Q05B,numbers,10 120 132 150 2023 3,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2023-132-Q06A,numbers,120 132 150 2023 4,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2023-132-Q06B,numbers,120 132 150 2023 5,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2023-131-Q02-ix,figure_values,0 1 10 12 2 20 3 30 4 40 400 5 50 6 60 7 70 8 80 9,10 12 20 3 30 40 5 50 6 60 70 8 80 9,"only in the checker's reading: -; only in the vault: ['1', '2', '4', '7']",vault right
+2023-131-Q05A,numbers,120 131 150 2023 3,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2023-131-Q05B,numbers,120 131 150 2023 4,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2023-131-Q06A,numbers,120 150,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2023-131-Q06B,numbers,120 131 150 2023 5,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2023-131-Q12A,numbers,120 150,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2023-123-Q05B,numbers,10 120 123 150 2 2023,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2023-153-Q05A,numbers,10 120 150 153 2 2023,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2023-141-Q05B,numbers,120 141 150 2 2023,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2023C-1C2-Q03B,numbers,50 6 8,6 8,only in the checker's reading: -; only in the vault: ['50'],vault right
+2023C-1C2-Q04A,numbers,50,,only in the checker's reading: -; only in the vault: ['50'],vault right
+2023C-1C2-Q05A,numbers,-3 1 10 120 150 16 2023 3 9,16,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2023C-1C3-Q05A,numbers,-3 1 10 120 150 2023 3,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2023C-1C1-Q03B,numbers,50,,only in the checker's reading: -; only in the vault: ['50'],vault right
+2023C-1C1-Q05A,numbers,-3 1 120 14 150 2023 5,14,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2023-112-Q05A,numbers,120 150,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2023-112-Q05B,numbers,112 120 15 150 2023 3,15,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2023-133-Q03A,numbers,50,,only in the checker's reading: -; only in the vault: ['50'],vault right
+2023-133-Q04A,numbers,50,,only in the checker's reading: -; only in the vault: ['50'],vault right
+2023-133-Q05A,numbers,10 12 120 133 150 2023 3 6,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2023-133-Q05B,numbers,120 133 150 2023 4,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2023-133-Q06A,numbers,120 133 150 2023 5,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2023-152-Q03B,numbers,50,,only in the checker's reading: -; only in the vault: ['50'],vault right
+2023-142-Q03B,numbers,50,,only in the checker's reading: -; only in the vault: ['50'],vault right
+2023-142-Q04B,numbers,50,,only in the checker's reading: -; only in the vault: ['50'],vault right
+2023-142-Q05B,numbers,10 120 142 150 2 2023 59,59,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2023-142-Q06A,numbers,120 142 150 20 2023 23 3,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2023-142-Q06B,numbers,120 142 150 2023 4,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2023-113-Q05A,numbers,120 150,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2023-113-Q05B,numbers,113 120 150 2023 3,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2023-151-Q05A,numbers,120 150 151 2 2023,,"only in the checker's reading: -; only in the vault: ['120', '150']",vault right
+2023-131-Q08A-i,key,A,,answer keys differ,vault right
+2023-141-Q13A,step_marks,? | ? | ? | 3 | 1 | 1,3 | 1 | 1,scoring-line marks differ,vault right
+2023C-1C1-Q13B,step_marks,? | ? | ? | 3 | 1 | 1,3 | 1 | 1,scoring-line marks differ,vault right

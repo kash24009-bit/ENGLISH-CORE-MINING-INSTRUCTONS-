@@ -1,0 +1,18 @@
+instance_id,paper_id,file_id,source_page,check,detail
+T2-2022-121-Q04A,T2-2022-121,FL-a8c7ca41d9,6,text-layer,numbers not found in the page text: -2022 121
+T2-2022-141-Q04A,T2-2022-141,FL-09ffcb4e3d,6,text-layer,numbers not found in the page text: -2022 141
+T2-2022C-161-Q04A,T2-2022C-161,FL-06616abb30,6,text-layer,numbers not found in the page text: -2022 161
+T2-2022-122-Q04A,T2-2022-122,FL-41c8d37de4,6,text-layer,numbers not found in the page text: -2022 122
+T2-2022-123-Q04A,T2-2022-123,FL-ad0b027e4b,6,shuffle,differs from T2-2022-121-Q04A in givens
+T2-2022-123-Q04A,T2-2022-123,FL-ad0b027e4b,6,text-layer,numbers not found in the page text: -2022 123
+T2-2022-142-Q04A,T2-2022-142,FL-5ca94ac3e3,6,shuffle,differs from T2-2022-141-Q04A in givens
+T2-2022-142-Q04A,T2-2022-142,FL-5ca94ac3e3,6,text-layer,numbers not found in the page text: -2022 142
+T2-2022-143-Q04A,T2-2022-143,FL-f9e9c60352,6,shuffle,differs from T2-2022-141-Q04A in givens
+T2-2022-143-Q04A,T2-2022-143,FL-f9e9c60352,6,text-layer,numbers not found in the page text: -2022 143
+T2-2022-153-Q04A,T2-2022-153,FL-9fcc5dd4cf,6,shuffle,differs from T2-2022-151-Q04A in givens
+T2-2022C-162-Q04A,T2-2022C-162,FL-92c098e0cf,6,shuffle,differs from T2-2022C-161-Q04A in givens
+T2-2022C-162-Q04A,T2-2022C-162,FL-92c098e0cf,6,text-layer,numbers not found in the page text: -2022 162
+T2-2022C-163-Q04A,T2-2022C-163,FL-6eb701bd05,6,shuffle,differs from T2-2022C-161-Q04A in givens
+T2-2022C-163-Q04A,T2-2022C-163,FL-6eb701bd05,6,text-layer,numbers not found in the page text: -2022 163
+T2-2022-143-Q02-iii,T2-2022-143,FL-f9e9c60352,5,scheme,"lines add up to 0, printed 1"
+T2-2022-143-Q02-iii,T2-2022-143,FL-f9e9c60352,5,lint-scheme-sum,"lines add up to 0, printed 1"

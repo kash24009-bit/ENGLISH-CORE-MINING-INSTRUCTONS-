@@ -845,3 +845,10 @@ Every line below was written by eng_gate.py from the data, never typed.
 - double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
 - PROGRESS: line ticked
 - pack: ENG-VAULT-B10-20261229-0714-18929r.json
+
+## 2026-12-29T07:27:23Z | FIX-4 | OTHER | GATE PASS
+- part files: ERRATA 3
+- merged 3 row(s) into l1/ERRATA.csv · now 845
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: ENG-VAULT-B10-20261229-0727-18932r.json

@@ -1,0 +1,9 @@
+instance_id,blind_code,confidence,reason
+2023-113-Q03A,EN-03-005,high,"School closure, its dates, duration and weather reason are rewarded; no precautions asked, so not EN-03-007, which came close."
+2023-121-Q03B,EN-03-001,medium,"Invites residents to volunteer for dated visits: purpose, date, time, areas. EN-03-003 close by the word visit, but no trip."
+2023-122-Q03A,EN-03-001,high,"Dated reading week; club members invited to volunteer; what, where, when, purpose rewarded. No other code close."
+2023-123-Q03A,EN-03-006,high,"New club meeting weekly; students invited to join, with timings and venue. EN-03-001 close through its volunteer value point."
+2023-131-Q03B,EN-03-001,high,"Single dated lecture-demonstration with a guest artist; day, date, time, venue rewarded. No other code close."
+2023-142-Q03A,EN-03-001,high,"Dated three-week camp needing volunteer teachers; date, time, venue and purpose rewarded. EN-03-006 only faintly near (classes)."
+2023-142-Q03B,EN-03-001,high,"Dated reading week; members invited to volunteer, plan and organise; date, time, venue, purpose rewarded. No other code close."
+2023C-1C2-Q03B,EN-03-006,high,"Regular martial arts classes: start, timings, venue, who may join. EN-03-001 close through day and date in value points."

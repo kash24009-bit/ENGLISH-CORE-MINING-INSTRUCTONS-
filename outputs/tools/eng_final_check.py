@@ -264,7 +264,22 @@ def main():
     print('\n'.join(out))
     if '--write' in sys.argv:
         t = sh(sys.executable, os.path.join(TOOLS, 'check_s6.py'), 'table').strip()
-        rt, moved, org, ali = review_table()
+        old5 = [n for n in REVIEWS if n <= 5]
+        new5 = [n for n in REVIEWS if n > 5]
+        rt, moved, org = review_table(old5)
+        rt2, moved2, org2 = review_table(new5)
+        ali = sorted(c for c, r in REG.items() if r['status'] == 'ALIAS')
+        late = [i for i, x in INST.items() if x['rel'] == 'origin' and x['year'] in LATE]
+        fresh = {c for c, r in REG.items() if r['issued_batch'] == 'B11' and c in USED}
+        per = []
+        for y in LATE:
+            q = [i for i in late if INST[i]['year'] == y]
+            allr = sum(1 for x in INST.values() if x['year'] == y)
+            per.append(f"| {y} | {allr} | {len(q)} | {sum(CODE[i] not in fresh for i in q)} | {sum(CODE[i] in fresh for i in q)} | "
+                       f"{len({CODE[i] for i in q} - fresh)} | {len({CODE[i] for i in q} & fresh)} |")
+        q = late
+        per.append(f"| Both | {sum(1 for x in INST.values() if x['year'] in LATE)} | {len(q)} | {sum(CODE[i] not in fresh for i in q)} | {sum(CODE[i] in fresh for i in q)} | "
+                   f"{len({CODE[i] for i in q} - fresh)} | {len(fresh)} |")
         fx = Counter(m.group(0) for e in csv.DictReader(open(os.path.join(V, 'l1', 'ERRATA.csv'), encoding='utf-8'))
                      for m in [re.search(r'S6-FIX-\d\d', e['reason'] + ' ' + e['evidence'])] if m and e['field'] == 'code')
         old = [e for e in csv.DictReader(open(os.path.join(V, 'l1', 'ERRATA.csv'), encoding='utf-8'))
@@ -272,16 +287,23 @@ def main():
         if old:
             fx['S6-FIX-04'] = len(old)
         fixes = 'Chapters corrected before their last blind sample: ' + ', '.join(f'{k[-2:]} (unit {k}, {n} rows)' for k, n in sorted(fx.items())) + '.'
-        s = ['# English Core pattern sorting: verification, 2024 to 2026 and the 2026-27 sample paper', '',
+        s = ['# English Core pattern sorting: verification, 2022 to 2026 and the 2026-27 sample paper', '',
              'Written by `outputs/tools/eng_final_check.py --write`. Every number is counted from the vault or from the proof files in `outputs/logs/s6eng/`.', '',
+             '## 2023 and 2022: how many joined the patterns of 2024 to 2026', '',
+             'A question is one origin row; the rows count its repeats in the other sets too.', '',
+             '| Year | Rows sorted | Questions | Joined an earlier pattern | On a new pattern | Earlier patterns met again | New patterns |',
+             '|---|---|---|---|---|---|---|', *per, '',
              '## Every chapter, checked blind', '',
-             'A second reader coded a fixed-seed sample of each chapter from the codebook alone, before the review below. '
+             'A second reader coded a fixed-seed sample of each chapter from the codebook alone, before the reviews below. '
              'The column Fixes counts wrong codes that a blind sample found. ' + fixes, '', t, '',
-             '## The review after the last chapter', '',
+             '## The review of 2024 to 2026 (2026-12-24)', '',
              f'The review came after the blind samples: it changed the code of {len(org)} questions ({moved} rows with their shuffles), and the changes are in ERRATA. '
              'A code can be ruled in more than one line (as a code used once, and again as an item of the list), so the table counts rulings, not codes. Every ruling with its reason: `outputs/logs/s6eng/S6-REVIEW-1__RULINGS.csv` to `-5`.', '', *rt, '',
-             '- Questions whose code changed: ' + ' '.join(org),
-             '- Merged codes (ALIAS), the two of unit S6-FIX-04 included: ' + ', '.join(f"{c} into {REG[c]['alias_of']}" for c in ali), '',
+             '- Questions whose code changed: ' + ' '.join(org), '',
+             '## The review after 2023 and 2022 joined', '',
+             f'It changed the code of {len(org2)} questions ({moved2} rows with their shuffles). Every ruling with its reason: `outputs/logs/s6eng/S6-REVIEW-{new5[0]}__RULINGS.csv` to `-{new5[-1]}`.', '', *rt2, '',
+             '- Questions whose code changed: ' + (' '.join(org2) or 'none'), '',
+             '- Merged codes (ALIAS) of both reviews and of unit S6-FIX-04: ' + ', '.join(f"{c} into {REG[c]['alias_of']}" for c in ali), '',
              '## Final check', '', '```', *out, '```', '']
         open(os.path.join(REP, 'ENG-S6-VERIFICATION.md'), 'w', encoding='utf-8').write('\n'.join(s))
         print('ENG-S6-VERIFICATION.md written')

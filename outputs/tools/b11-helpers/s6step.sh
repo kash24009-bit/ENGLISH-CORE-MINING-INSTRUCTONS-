@@ -3,6 +3,7 @@
 #   s6step.sh sheet <cc>     every row of the chapter still without a code (visually-impaired alternatives too) -> sheet
 #   s6step.sh wait <cc>      waits for the sort reader's mark work/<unit>__READY, then does commit and prints its new codes
 #   s6step.sh commit <cc>    checks, gate commit, coverage, blind sample, close pairs
+#   s6step.sh compare <cc>   blind codes against the decisions, and the close pairs still to rule (nothing saved)
 #   s6step.sh prove <cc>     blind compare, proof file, checkpoint "blind k of m"
 set -o pipefail
 CC=$2; U=S6-CH$CC-Y2322
@@ -50,9 +51,17 @@ commit)
   python3 $T/check_s6.py prepare $U && python3 $T/eng_pairs.py --chapter $CC --write | tail -1 && grep -c . $L/PAIRS-CH$CC.csv
   $K6 coverage | grep -E '^ *202[23]:'
   ;;
+compare)
+  python3 $T/check_s6.py compare $U; python3 - "$L/PAIRS-CH$CC.csv" <<'P'
+import csv, sys, subprocess
+o = [r for r in csv.DictReader(open(sys.argv[1])) if not r['ruling']]
+print(len(o), 'pair(s) to rule')
+for r in o: print(r['row_a'], r['code_a'], '|', r['row_b'], r['code_b'], r['overlap'])
+P
+  ;;
 prove)
   python3 $T/check_s6.py compare $U && python3 $T/check_s6.py proof $U && \
   $G checkpoint --message "$U proved: $(grep -o 'blind [0-9]* of [0-9]*' $L/${U}__PROOF.md | head -1)" | grep -iE 'PASS|FAIL|REFUS|push|error' | head -8
   ;;
-*) sed -n 2,6p "$0";;
+*) sed -n 2,9p "$0";;
 esac

@@ -11,4 +11,8 @@ Read after ENG-S6-READER-BRIEF.md (and ENG-S6-LITERATURE-BRIEF.md in chapters 07
 7. q_type labels are uneven between years (E8): an OBJ row may join an INF code of the same demand. The format group (MCQ, AR, written) must match.
 8. New codes carry batch B11 in `issued_batch`; the decisions' other fields are as in the reader brief.
 
+**Your very last file action,** only when the three checks pass and nothing is left to write: `touch W/<unit>__READY`. The main session saves the unit as soon as that mark appears, so change nothing after it.
+
+**Never:** open an image or a PDF; touch git; run `eng_gate.py commit` or `checkpoint`; call an `mcp__hearthbot__` tool; start another agent; install anything; write anywhere but your unit's part files in W, REGISTRY through `eng_s6.py registry` (not in your first minute: the unit before may still be saving), and in chapters 03 to 06 the themes file.
+
 **Return (at most 14 lines, plain text):** rows decided; how many joined an existing code; every new code with its name and the row or rows it holds; every existing code whose wording changed, and why, in a few words; joins you hesitated on; L-confidence rows; rules that were unclear; rows of other years, chapters or q_types that look wrong (never changed here); the check lines; the exact model ID your own system prompt names, or "not visible".

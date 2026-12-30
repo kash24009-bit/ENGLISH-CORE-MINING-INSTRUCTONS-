@@ -193,7 +193,7 @@ def c_skills():
             nums = [num(c) for c in cell[3:3 + m0]] + [num(cell[2])]
             exp = [size(f'{sect}-{chap}-{code}-{y}') for y in cols]
             for y, c in zip(cols, cell[3:3 + m0]):
-                if sect in 'BC' and c and sorted(re.findall(r'[A-Z0-9-]+-Q[0-9A-Z]+(?:-[ivxIVX0-9]+)*', c)) != want[f'{sect}-{chap}-{code}-{y}'][0]:
+                if sect in 'BC' and c and sorted(re.findall(r'[A-Z0-9-]+-Q[0-9A-Z]+(?:-(?:[ivxIVX0-9]+|[a-z]))*(?![a-z])', c)) != want[f'{sect}-{chap}-{code}-{y}'][0]:
                     bad.append(f'md ids {sect}-{chap}-{code}-{y}')
         n += 1
         if nums != exp + [sum(exp)]:
@@ -245,8 +245,9 @@ def review_table(parts):
         L.append(f'| {n} | {REVIEWS[n]} | {len(r)} | ' + ' | '.join(str(c[k]) for k in ('keep', 'merge', 'move', 'split', 'reword')) + ' |')
     L.append(f'| All | | {sum(tot.values())} | ' + ' | '.join(str(tot[k]) for k in ('keep', 'merge', 'move', 'split', 'reword')) + ' |')
     pat = re.compile('S6-REVIEW-(' + '|'.join(map(str, parts)) + r')(?!\d)')
+    late = min(parts) > 5                                    # `eng_s6.py alias` writes no unit: in B11 every merge is the review's
     moved = [e for e in csv.DictReader(open(os.path.join(V, 'l1', 'ERRATA.csv'), encoding='utf-8'))
-             if e['field'] == 'code' and pat.search(e['reason'])]
+             if e['field'] == 'code' and (pat.search(e['reason']) or late and e['batch'] == '11' and e['reason'].startswith('S6 merge '))]
     org = sorted({e['row_id'] for e in moved if INST[e['row_id']]['rel'] == 'origin'})
     return L, len(moved), org
 

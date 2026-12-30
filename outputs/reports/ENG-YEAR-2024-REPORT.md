@@ -1,9 +1,9 @@
 # YEAR REPORT 2024 (computed)
-pyqkit 2026-12-15b · 2026-12-24T06:27:36Z
+pyqkit 2026-12-15b · 2026-12-30T08:57:24Z
 
 - files: 36 · papers with rows: 18 · rows: 1260 · classified: 1260
 - scoring lines: PRINTED 1629, TRANSFERRED 3
-- archetypes first seen this year: 244 · repeats of older questions: 0
+- archetypes first seen this year: 170 · repeats of older questions: 0
 
 ## Files
 | file_id | kind | exam | paper_code | status | name |
@@ -280,145 +280,77 @@ pyqkit 2026-12-15b · 2026-12-24T06:27:36Z
 ## Archetypes first seen
 | code | name | q_type | chapter |
 |---|---|---|---|
-| EN-05-002 | Write a letter to the editor on a matter of general interest | EDT | 05 |
-| EN-05-001 | Write a job application with bio-data | JOB | 05 |
-| EN-06-002 | Write a report on an event or activity that took place | RPT | 06 |
-| EN-03-001 | Write a notice announcing an event to attend or register for | NTC | 03 |
-| EN-06-001 | Write an article on a problem or something to encourage | ART | 06 |
-| EN-04-003 | Write a reply accepting an invitation | RPL | 04 |
-| EN-01-002 | Fact stated in a passage, in one line | OBJ | 01 |
-| EN-04-004 | Write a formal invitation letter to a named guest, speaker or group | INV | 04 |
 | EN-25-009 | A person's feeling or quality in a Memories of Childhood extract | INF | 25 |
-| EN-23-025 | Show Sadao torn between patriotism and a doctor's humanity (The Enemy) | LAQ | 23 |
 | EN-24-022 | Show how Lamb's outlook transforms Derry's self-image (On the Face of It) | LAQ | 24 |
-| EN-24-005 | Person's feeling or quality in On the Face of It (MCQ) | MCQ | 24 |
-| EN-01-001 | Fact stated in a passage (MCQ) | MCQ | 01 |
-| EN-01-006 | Main idea or writer's point of view in a passage (MCQ) | MCQ | 01 |
 | EN-17-012 | What an image shows in A Thing of Beauty (MCQ) | MCQ | 17 |
-| EN-04-001 | Write a formal invitation card in the third person | INV | 04 |
-| EN-04-005 | Write a reply declining an invitation with a reason | RPL | 04 |
-| EN-02-012 | Reason why something happens, from a factual passage, in one line | INF | 02 |
-| EN-01-011 | What words mean in a passage (MCQ) | MCQ | 01 |
-| EN-22-018 | Students on Ice shapes policy-makers (Journey to the End of the Earth) | SAQ | 22 |
-| EN-02-014 | Two reasons why something happens, from a factual passage, short answer | SAQ | 02 |
-| EN-01-027 | Two reasons why something happens, from a passage, short answer | SAQ | 01 |
-| EN-01-007 | What words mean in a passage, in one line | VOC | 01 |
-| EN-02-008 | Two facts stated in a factual passage, short answer | SAQ | 02 |
-| EN-01-026 | Two pieces of evidence for a view, from a passage, short answer | SAQ | 01 |
-| EN-02-005 | Fact stated in a factual passage, in one line | OBJ | 02 |
-| EN-01-025 | Two facts stated in a passage, short answer | SAQ | 01 |
-| EN-01-010 | What a line, fact or paragraph shows, from a passage (MCQ) | MCQ | 01 |
-| EN-16-016 | What quoted words mean in a Keeping Quiet extract | OBJ | 16 |
-| EN-17-014 | What quoted words mean in an A Thing of Beauty extract | OBJ | 17 |
 | EN-03-003 | Write a notice announcing a school trip, trek or exchange visit | NTC | 03 |
-| EN-01-028 | Assess or justify a view from a passage, short answer | SAQ | 01 |
 | EN-21-005 | Quality or attitude of a person in The Tiger King (MCQ) | MCQ | 21 |
-| EN-01-013 | Purpose of a term, line or whole passage (MCQ) | MCQ | 01 |
-| EN-19-021 | What a symbol, image or irony shows in Aunt Jennifer's Tigers | DVC | 19 |
-| EN-19-012 | What a symbol or image stands for in Aunt Jennifer's Tigers (MCQ) | MCQ | 19 |
-| EN-02-007 | Fact stated in a factual passage (MCQ) | MCQ | 02 |
-| EN-12-005 | What quoted words mean or imply in Poets and Pancakes (MCQ) | MCQ | 12 |
-| EN-01-003 | What a phrase or statement means, from a passage, short answer | VOC | 01 |
-| EN-03-004 | Write a notice calling readers to a meeting or briefing | NTC | 03 |
-| EN-02-009 | Evidence for a given claim, from a factual passage, in one line | OBJ | 02 |
-| EN-12-019 | Reason for what people do in a Poets and Pancakes extract | INF | 12 |
 | EN-22-014 | Inference from an extract (Journey to the End of the Earth) | OBJ | 22 |
-| EN-25-004 | Person's feeling or quality in Memories of Childhood (MCQ) | MCQ | 25 |
-| EN-23-004 | Feeling or quality of a person in The Enemy (MCQ) | MCQ | 23 |
 | EN-12-026 | Explain how the make-up department showed national integration (Poets and Pancakes) | SAQ | 12 |
 | EN-23-026 | Show education and ethics lifting Sadao above prejudice (The Enemy) | LAQ | 23 |
-| EN-15-016 | A person's feeling, attitude or quality in My Mother at Sixty-six | INF | 15 |
 | EN-22-012 | Reason given in an extract (Journey to the End of the Earth) | OBJ | 22 |
-| EN-23-017 | Explain Sadao's dilemma over the wounded enemy soldier (The Enemy) | SAQ | 23 |
 | EN-02-031 | Option that does not match a factual passage (MCQ) | MCQ | 02 |
 | EN-24-004 | What words mean in On the Face of It (MCQ) | MCQ | 24 |
-| EN-03-005 | Write a notice announcing a change or a stoppage of service | NTC | 03 |
-| EN-03-006 | Write a notice announcing a facility, service or club for regular use | NTC | 03 |
-| EN-06-003 | Write an article weighing the advantages and disadvantages of something | ART | 06 |
-| EN-17-029 | Explain the mighty dead as heroes who inspire (A Thing of Beauty) | SAQ | 17 |
-| EN-02-024 | New case matched to a factual passage's groups or ideas (MCQ) | MCQ | 02 |
+| EN-02-014 | Two reasons why something happens, from a factual passage, short answer | SAQ | 02 |
+| EN-01-027 | Two reasons why something happens, from a passage, short answer | SAQ | 01 |
+| EN-02-008 | Two facts stated in a factual passage, short answer | SAQ | 02 |
+| EN-01-026 | Two pieces of evidence for a view, from a passage, short answer | SAQ | 01 |
+| EN-01-025 | Two facts stated in a passage, short answer | SAQ | 01 |
+| EN-17-014 | What quoted words mean in an A Thing of Beauty extract | OBJ | 17 |
+| EN-01-028 | Assess or justify a view from a passage, short answer | SAQ | 01 |
+| EN-01-013 | Purpose of a term, line or whole passage (MCQ) | MCQ | 01 |
+| EN-19-021 | What a symbol, image or irony shows in Aunt Jennifer's Tigers | DVC | 19 |
+| EN-01-003 | What a phrase or statement means, from a passage, short answer | VOC | 01 |
 | EN-23-019 | Explain why the servants oppose sheltering the American (The Enemy) | SAQ | 23 |
-| EN-24-026 | Show optimism as the answer to hardship (On the Face of It) | LAQ | 24 |
-| EN-25-031 | Show Zitkala-Sa and Bama resisting oppression through education (Memories of Childhood) | LAQ | 25 |
 | EN-23-020 | Show Sadao acting to protect his wife and family (The Enemy) | SAQ | 23 |
 | EN-22-010 | Fact stated in an extract (Journey to the End of the Earth) | OBJ | 22 |
 | EN-07-005 | Tone of the speaker in The Last Lesson (MCQ) | MCQ | 07 |
 | EN-21-011 | Quality of a person in an extract from The Tiger King | OBJ | 21 |
-| EN-08-005 | What quoted words mean or imply in Lost Spring (MCQ) | MCQ | 08 |
-| EN-08-013 | Reason for what people do in a Lost Spring extract | OBJ | 08 |
 | EN-08-014 | A person's feeling, attitude or quality in a Lost Spring extract | OBJ | 08 |
-| EN-12-016 | Line that supports a given idea in a Poets and Pancakes extract | OBJ | 12 |
 | EN-08-025 | Explain how Mukesh dares to dream unlike those around him (Lost Spring) | SAQ | 08 |
-| EN-21-023 | Explain how the hunters hide the king's missed shot (The Tiger King) | SAQ | 21 |
+| EN-12-016 | Line that supports a given idea in a Poets and Pancakes extract | OBJ | 12 |
 | EN-07-032 | How Franz and the peddler learn and change (Last Lesson, Rattrap) | LAQ | 07 |
-| EN-20-019 | Explain Galesburg of 1894 as a peaceful, leisurely world (The Third Level) | SAQ | 20 |
-| EN-01-023 | What kind of person someone is, from a passage, in one line | INF | 01 |
 | EN-22-016 | Message of an extract (Journey to the End of the Earth) | INF | 22 |
-| EN-08-006 | Word that describes a person or group in Lost Spring (MCQ) | MCQ | 08 |
 | EN-07-006 | What quoted words mean or imply in The Last Lesson (MCQ) | MCQ | 07 |
 | EN-07-008 | Reason given in an extract from The Last Lesson (MCQ) | MCQ | 07 |
 | EN-07-011 | What quoted words mean in an extract from The Last Lesson | VOC | 07 |
 | EN-14-020 | Explain Sophie's distance from her strict, practical father (Going Places) | SAQ | 14 |
-| EN-01-022 | Difference between two views or approaches, from a passage, in one line | OBJ | 01 |
-| EN-02-013 | Reason why something happens, from a factual passage (MCQ) | MCQ | 02 |
-| EN-11-030 | Courage and determination of Rajkumar Shukla and Douglas (Indigo, Deep Water) | LAQ | 11 |
 | EN-12-020 | Inference from a line or scene in Poets and Pancakes | INF | 12 |
 | EN-25-025 | Explain how Annan opens Bama's eyes and inspires her (Memories of Childhood) | SAQ | 25 |
-| EN-24-020 | Explain why scarred Derry avoids other people (On the Face of It) | SAQ | 24 |
+| EN-06-003 | Write an article weighing the advantages and disadvantages of something | ART | 06 |
+| EN-02-024 | New case matched to a factual passage's groups or ideas (MCQ) | MCQ | 02 |
+| EN-24-026 | Show optimism as the answer to hardship (On the Face of It) | LAQ | 24 |
+| EN-01-022 | Difference between two views or approaches, from a passage, in one line | OBJ | 01 |
+| EN-11-030 | Courage and determination of Rajkumar Shukla and Douglas (Indigo, Deep Water) | LAQ | 11 |
 | EN-17-018 | Reason given in an extract from A Thing of Beauty | OBJ | 17 |
 | EN-01-005 | Tone of a passage (MCQ) | MCQ | 01 |
 | EN-17-023 | What an image or other device shows in A Thing of Beauty | DVC | 17 |
-| EN-20-011 | Reason given in an extract from The Third Level | OBJ | 20 |
-| EN-04-002 | Write an informal invitation letter to a friend or relative | INV | 04 |
-| EN-15-022 | Explain the smiles that hide the poet's fear (My Mother at Sixty-six) | SAQ | 15 |
 | EN-03-002 | Write a notice asking readers to give or contribute something | NTC | 03 |
-| EN-18-017 | People's feeling, quality or wish in an A Roadside Stand extract | OBJ | 18 |
 | EN-07-022 | Explain the remark on pigeons singing in German (The Last Lesson) | SAQ | 07 |
-| EN-11-013 | What quoted words mean in an Indigo extract | VOC | 11 |
 | EN-13-021 | Explain why The Name of the Rose puzzled publishers (The Interview) | SAQ | 13 |
 | EN-09-014 | Explain the will, calm and perseverance Douglas shows against fear (Deep Water) | SAQ | 09 |
-| EN-02-017 | What words mean in a factual passage (MCQ) | MCQ | 02 |
-| EN-24-009 | Reason given in an On the Face of It extract | OBJ | 24 |
-| EN-12-010 | Reason given in an extract from Poets and Pancakes (MCQ) | MCQ | 12 |
 | EN-13-020 | Explain why Eco sees himself as professor, not novelist (The Interview) | SAQ | 13 |
+| EN-21-029 | Show how irony brings down the proud king (The Tiger King) | LAQ | 21 |
+| EN-08-032 | Inference from a line or scene in Lost Spring | INF | 08 |
+| EN-13-017 | Explain how Eco works in interstices, empty spaces (The Interview) | SAQ | 13 |
+| EN-18-008 | Reason for what villagers do in A Roadside Stand (MCQ) | MCQ | 18 |
+| EN-21-008 | What irony or another named device shows in The Tiger King | DVC | 21 |
+| EN-15-013 | What an image or other device shows in My Mother at Sixty-six | DVC | 15 |
+| EN-22-004 | What words mean in Journey to the End of the Earth (MCQ) | MCQ | 22 |
+| EN-11-013 | What quoted words mean in an Indigo extract | VOC | 11 |
 | EN-11-008 | What a line or event shows in Indigo (MCQ) | MCQ | 11 |
 | EN-11-006 | Word that describes a person or group in Indigo (MCQ) | MCQ | 11 |
 | EN-11-012 | A person's feeling, attitude or quality in an Indigo extract | INF | 11 |
 | EN-11-011 | Reason for what people do in an Indigo extract | INF | 11 |
-| EN-21-029 | Show how irony brings down the proud king (The Tiger King) | LAQ | 21 |
-| EN-08-031 | What quoted words mean in a Lost Spring extract | VOC | 08 |
-| EN-08-032 | Inference from a line or scene in Lost Spring | INF | 08 |
-| EN-13-017 | Explain how Eco works in interstices, empty spaces (The Interview) | SAQ | 13 |
-| EN-15-006 | Word that describes a person in My Mother at Sixty-six (MCQ) | MCQ | 15 |
-| EN-16-006 | The poet's attitude or point of view in Keeping Quiet (MCQ) | MCQ | 16 |
-| EN-18-006 | Feeling or attitude of people in A Roadside Stand (MCQ) | MCQ | 18 |
-| EN-18-008 | Reason for what villagers do in A Roadside Stand (MCQ) | MCQ | 18 |
 | EN-11-005 | What quoted words mean or imply in Indigo (MCQ) | MCQ | 11 |
-| EN-20-020 | Explain why Charley buys old-style currency at a loss (The Third Level) | SAQ | 20 |
 | EN-24-025 | Argue the impaired need acceptance, not pity (On the Face of It) | LAQ | 24 |
 | EN-01-017 | Lesson or new example of a passage's idea (MCQ) | MCQ | 01 |
 | EN-19-008 | What an extract shows about life in Aunt Jennifer's Tigers (MCQ) | MCQ | 19 |
-| EN-21-008 | What irony or another named device shows in The Tiger King | DVC | 21 |
-| EN-15-013 | What an image or other device shows in My Mother at Sixty-six | DVC | 15 |
-| EN-20-006 | Reason given in an extract from The Third Level (MCQ) | MCQ | 20 |
-| EN-22-004 | What words mean in Journey to the End of the Earth (MCQ) | MCQ | 22 |
 | EN-24-023 | Show Derry's courage in leaving his shell (On the Face of It) | LAQ | 24 |
-| EN-02-030 | Statement judged true or false, from a factual passage | OBJ | 02 |
 | EN-14-024 | Contrast practical Jansie with her dreamy friend Sophie (Going Places) | SAQ | 14 |
-| EN-01-014 | Headlines that do not match a passage (MCQ) | MCQ | 01 |
-| EN-19-015 | True or False on an extract from Aunt Jennifer's Tigers | OBJ | 19 |
-| EN-19-013 | Rhyme with a line of Aunt Jennifer's Tigers (MCQ) | MCQ | 19 |
-| EN-11-010 | Fact stated in an extract from Indigo | INF | 11 |
 | EN-12-025 | The God That Failed and the mystery it solved (Poets and Pancakes) | SAQ | 12 |
-| EN-19-026 | Explain how art outlives Aunt Jennifer but oppression stays (Aunt Jennifer's Tigers) | SAQ | 19 |
 | EN-18-014 | Rhyme with a line of A Roadside Stand (MCQ) | MCQ | 18 |
-| EN-02-001 | Rank or value read from figures, in one line | GRF | 02 |
-| EN-17-009 | Theme or message of an A Thing of Beauty extract (MCQ) | MCQ | 17 |
-| EN-17-016 | True or False on an A Thing of Beauty extract | OBJ | 17 |
-| EN-17-013 | Rhyme or line form in A Thing of Beauty (MCQ) | MCQ | 17 |
-| EN-19-011 | Name or match the poetic device in Aunt Jennifer's Tigers (MCQ) | MCQ | 19 |
-| EN-08-007 | Fact stated in an extract from Lost Spring (MCQ) | MCQ | 08 |
-| EN-11-007 | Fact stated in an extract from Indigo (MCQ) | MCQ | 11 |
+| EN-02-030 | Statement judged true or false, from a factual passage | OBJ | 02 |
 | EN-23-012 | Fact stated in an extract from The Enemy | OBJ | 23 |
 | EN-08-015 | True or False on a Lost Spring extract | OBJ | 08 |
 | EN-25-019 | Explain what breaks Zitkala-Sa's spirit at school (Memories of Childhood) | SAQ | 25 |
@@ -430,40 +362,29 @@ pyqkit 2026-12-15b · 2026-12-24T06:27:36Z
 | EN-20-030 | Explain Louisa's care for Charley as a wife (The Third Level) | SAQ | 20 |
 | EN-09-016 | Explain how the father's laugh shows him sporty yet insensitive (Deep Water) | SAQ | 09 |
 | EN-16-030 | Explain Neruda's complaint that fishermen harm nature (Keeping Quiet) | SAQ | 16 |
-| EN-17-035 | Nature's joy against villagers' neglect (Thing of Beauty, Roadside Stand) | LAQ | 17 |
 | EN-13-034 | Hamel's views on responsibility and nationalism (The Interview, Last Lesson) | LAQ | 13 |
-| EN-19-030 | Themes and relationships through imagery (Aunt Jennifer's Tigers, My Mother at Sixty-six) | LAQ | 19 |
-| EN-19-007 | Reason given in Aunt Jennifer's Tigers (MCQ) | MCQ | 19 |
-| EN-20-010 | Fact stated in an extract from The Third Level | OBJ | 20 |
+| EN-19-015 | True or False on an extract from Aunt Jennifer's Tigers | OBJ | 19 |
+| EN-19-013 | Rhyme with a line of Aunt Jennifer's Tigers (MCQ) | MCQ | 19 |
+| EN-11-010 | Fact stated in an extract from Indigo | INF | 11 |
 | EN-20-007 | What a detail shows about the situation in The Third Level (MCQ) | MCQ | 20 |
 | EN-07-037 | Give examples of people suddenly finding French precious (The Last Lesson) | SAQ | 07 |
-| EN-10-024 | Explain the peddler's defence that he never pretended (The Rattrap) | SAQ | 10 |
 | EN-21-026 | Explain the dewan's confusion over the king's marriage (The Tiger King) | SAQ | 21 |
 | EN-22-026 | Walking on the frozen ocean (Journey to the End of the Earth) | SAQ | 22 |
-| EN-25-021 | Explain the routine Zitkala-Sa calls eating by formula (Memories of Childhood) | SAQ | 25 |
-| EN-17-034 | Keats tells Frost beauty heals sadness (Thing of Beauty, Roadside Stand) | LAQ | 17 |
-| EN-19-029 | Struggle and resilience of women (Aunt Jennifer's Tigers, My Mother at Sixty-six) | LAQ | 19 |
 | EN-20-033 | Justify how reality and fantasy interweave in The Third Level | LAQ | 20 |
-| EN-19-009 | Theme of an extract from Aunt Jennifer's Tigers (MCQ) | MCQ | 19 |
 | EN-23-005 | Fact stated in an extract from The Enemy (MCQ) | MCQ | 23 |
 | EN-23-013 | What quoted words mean in an extract from The Enemy | VOC | 23 |
 | EN-23-010 | Feeling or quality of a person in an extract from The Enemy | INF | 23 |
-| EN-24-010 | Line that supports a given idea in On the Face of It | OBJ | 24 |
-| EN-24-006 | Statements to check in On the Face of It (MCQ) | MCQ | 24 |
 | EN-08-010 | Headline for the central idea in Lost Spring (MCQ) | MCQ | 08 |
 | EN-07-026 | Explain what the thunderclap was for Franz (The Last Lesson) | SAQ | 07 |
 | EN-08-028 | Explain the line on the army of barefoot boys (Lost Spring) | SAQ | 08 |
-| EN-10-028 | Judge The Rattrap as both entertaining and philosophical | SAQ | 10 |
 | EN-21-017 | Judge whether the astrologer's prediction came true (The Tiger King) | SAQ | 21 |
 | EN-07-034 | Franz and Saheb's views of school (Last Lesson, Lost Spring) | LAQ | 07 |
-| EN-15-008 | Theme of an extract from My Mother at Sixty-six (MCQ) | MCQ | 15 |
+| EN-15-008 | Theme or title of an extract from My Mother at Sixty-six (MCQ) | MCQ | 15 |
 | EN-15-005 | Sentence using a word as My Mother at Sixty-six does (MCQ) | MCQ | 15 |
-| EN-15-004 | What quoted words mean or represent in My Mother at Sixty-six (MCQ) | MCQ | 15 |
 | EN-16-010 | Theme of an extract from Keeping Quiet (MCQ) | MCQ | 16 |
 | EN-16-019 | True or False on a Keeping Quiet extract | OBJ | 16 |
 | EN-16-011 | Reason given in an extract from Keeping Quiet (MCQ) | MCQ | 16 |
 | EN-16-015 | Rhyme with a line of Keeping Quiet (MCQ) | MCQ | 16 |
-| EN-20-008 | Wish, feeling or nature of a person in The Third Level (MCQ) | MCQ | 20 |
 | EN-20-016 | What makes the writing style autobiographical in The Third Level | DVC | 20 |
 | EN-23-011 | Inference on a situation or relationship in an extract from The Enemy | INF | 23 |
 | EN-07-010 | Sensory details in an extract from The Last Lesson | DVC | 07 |
@@ -471,59 +392,64 @@ pyqkit 2026-12-15b · 2026-12-24T06:27:36Z
 | EN-07-014 | Fact stated in an extract from The Last Lesson | OBJ | 07 |
 | EN-07-007 | Word that describes a person in The Last Lesson (MCQ) | MCQ | 07 |
 | EN-07-009 | Headline for the central idea in The Last Lesson (MCQ) | MCQ | 07 |
-| EN-09-009 | Line that supports a given idea in a Deep Water extract | OBJ | 09 |
 | EN-09-006 | Fact stated in an extract from Deep Water | OBJ | 09 |
 | EN-09-005 | Fact stated in an extract from Deep Water (MCQ) | MCQ | 09 |
 | EN-09-008 | A person's feeling, attitude or quality in a Deep Water extract | OBJ | 09 |
-| EN-09-007 | Reason for what people do in a Deep Water extract | INF | 09 |
 | EN-09-010 | What makes the writing style autobiographical in a Deep Water extract | DVC | 09 |
 | EN-08-027 | Explain why Mukesh's dream is compared to a mirage (Lost Spring) | SAQ | 08 |
-| EN-11-022 | Explain why freedom from fear matters more than legal justice (Indigo) | SAQ | 11 |
 | EN-14-018 | Explain Sophie's fantasy of Danny Casey and its disappointment (Going Places) | SAQ | 14 |
-| EN-21-028 | Describe what is amazing about the infant prince (The Tiger King) | SAQ | 21 |
-| EN-17-032 | Nature's beauty leads to quiet introspection (Thing of Beauty, Keeping Quiet) | LAQ | 17 |
 | EN-13-035 | Eco's time management advice to Danny (The Interview, Going Places) | LAQ | 13 |
 | EN-18-018 | True or False on an A Roadside Stand extract | OBJ | 18 |
-| EN-19-005 | What quoted words mean in Aunt Jennifer's Tigers (MCQ) | MCQ | 19 |
 | EN-25-008 | Effect of a line in Memories of Childhood (MCQ) | MCQ | 25 |
 | EN-25-015 | True or False on an extract from Memories of Childhood | OBJ | 25 |
 | EN-07-015 | True or False on an extract from The Last Lesson | OBJ | 07 |
 | EN-07-016 | Purpose of a speaker's words in a Last Lesson extract | OBJ | 07 |
 | EN-07-017 | Line that supports a given idea in a Last Lesson extract | OBJ | 07 |
 | EN-13-027 | Explain Kipling's hypocrisy, the interviewer who condemned interviews (The Interview) | SAQ | 13 |
-| EN-19-032 | Need to empower subdued women (Aunt Jennifer's Tigers, Going Places) | LAQ | 19 |
 | EN-18-032 | Two contrasting worlds, rich and poor (Roadside Stand, Lost Spring) | LAQ | 18 |
 | EN-21-031 | Write on living in harmony with nature (The Tiger King) | LAQ | 21 |
-| EN-02-006 | What words mean in a factual passage, in one line | VOC | 02 |
 | EN-15-009 | Tone of the poet in My Mother at Sixty-six (MCQ) | MCQ | 15 |
-| EN-15-019 | Reason for what the poet does in My Mother at Sixty-six | OBJ | 15 |
 | EN-15-018 | Purpose of quoted words in My Mother at Sixty-six | INF | 15 |
 | EN-22-011 | True or False on Journey to the End of the Earth | OBJ | 22 |
 | EN-21-013 | True or False on an extract from The Tiger King | OBJ | 21 |
 | EN-12-022 | True or False on a Poets and Pancakes extract | OBJ | 12 |
 | EN-25-026 | Describe the close bond of Annan and Bama (Memories of Childhood) | SAQ | 25 |
-| EN-17-033 | Speech on preserving nature that heals us (Thing of Beauty, Keeping Quiet) | LAQ | 17 |
-| EN-10-033 | Joy of Edla and Saheb at their gifts (Rattrap, Lost Spring) | LAQ | 10 |
 | EN-23-028 | Write on humanity and harmony from Sadao's example (The Enemy) | LAQ | 23 |
 | EN-14-021 | Explain how Sophie's father disbelieves her Danny Casey story (Going Places) | SAQ | 14 |
-| EN-11-032 | Shukla resists oppression, the bangle makers accept it (Indigo, Lost Spring) | LAQ | 11 |
 | EN-07-035 | Importance of education for Hamel and Gandhi (Last Lesson, Indigo) | LAQ | 07 |
 | EN-07-025 | Explain what tempted Franz more than participles (The Last Lesson) | SAQ | 07 |
-| EN-19-031 | Whether silence answers oppression (Aunt Jennifer's Tigers, Keeping Quiet) | LAQ | 19 |
 | EN-07-027 | Explain why villagers sat on the back benches (The Last Lesson) | SAQ | 07 |
-| EN-11-033 | Gandhi's advice to the bangle makers of Firozabad (Indigo, Lost Spring) | LAQ | 11 |
 | EN-08-026 | Explain how Saheb and Mukesh both keep their hope (Lost Spring) | SAQ | 08 |
 | EN-22-021 | Climate dangers ahead for humans (Journey to the End of the Earth) | SAQ | 22 |
 | EN-16-035 | Peace, not war, as the way to resolve issues (Keeping Quiet, Indigo) | LAQ | 16 |
 | EN-21-032 | Advise parents to give their children time (The Tiger King) | LAQ | 21 |
-| EN-08-030 | Apathy and exploitation by the powerful in Lost Spring and Indigo | LAQ | 08 |
 | EN-21-033 | Write on the importance of humour in life (The Tiger King) | LAQ | 21 |
 | EN-16-036 | Neruda advises pained Frost to pause (Keeping Quiet, Roadside Stand) | LAQ | 16 |
 | EN-07-036 | Youth's duty to serve the nation (Last Lesson, Indigo) | LAQ | 07 |
 | EN-20-031 | Explain how a hobby is a refuge from reality (The Third Level) | SAQ | 20 |
 | EN-14-028 | Doing against mere dreaming, Douglas and Sophie (Going Places, Deep Water) | LAQ | 14 |
-| EN-11-034 | Speech on how overcoming fear ends exploitation (Indigo, Lost Spring) | LAQ | 11 |
 | EN-21-034 | Write on the pros and cons of western influence (The Tiger King) | LAQ | 21 |
+| EN-17-009 | Theme or message of an A Thing of Beauty extract (MCQ) | MCQ | 17 |
+| EN-17-016 | True or False on an A Thing of Beauty extract | OBJ | 17 |
+| EN-17-013 | Rhyme or line form in A Thing of Beauty (MCQ) | MCQ | 17 |
+| EN-11-007 | Fact stated in an extract from Indigo (MCQ) | MCQ | 11 |
+| EN-17-035 | Nature's joy against villagers' neglect (Thing of Beauty, Roadside Stand) | LAQ | 17 |
+| EN-19-030 | Themes and relationships through imagery (Aunt Jennifer's Tigers, My Mother at Sixty-six) | LAQ | 19 |
+| EN-19-007 | Reason given in Aunt Jennifer's Tigers (MCQ) | MCQ | 19 |
+| EN-17-034 | Keats tells Frost beauty heals sadness (Thing of Beauty, Roadside Stand) | LAQ | 17 |
+| EN-19-029 | Struggle and resilience of women (Aunt Jennifer's Tigers, My Mother at Sixty-six) | LAQ | 19 |
+| EN-19-009 | Theme of an extract from Aunt Jennifer's Tigers (MCQ) | MCQ | 19 |
+| EN-24-010 | Line that supports a given idea in On the Face of It | OBJ | 24 |
+| EN-10-028 | Judge The Rattrap as both entertaining and philosophical | SAQ | 10 |
+| EN-11-022 | Explain why freedom from fear matters more than legal justice (Indigo) | SAQ | 11 |
+| EN-17-032 | Nature's beauty leads to quiet introspection (Thing of Beauty, Keeping Quiet) | LAQ | 17 |
+| EN-19-032 | Need to empower subdued women (Aunt Jennifer's Tigers, Going Places) | LAQ | 19 |
+| EN-17-033 | Speech on preserving nature that heals us (Thing of Beauty, Keeping Quiet) | LAQ | 17 |
+| EN-10-033 | Joy of Edla and Saheb at their gifts (Rattrap, Lost Spring) | LAQ | 10 |
+| EN-11-032 | Shukla resists oppression, the bangle makers accept it (Indigo, Lost Spring) | LAQ | 11 |
+| EN-19-031 | Whether silence answers oppression (Aunt Jennifer's Tigers, Keeping Quiet) | LAQ | 19 |
+| EN-11-033 | Gandhi's advice to the bangle makers of Firozabad (Indigo, Lost Spring) | LAQ | 11 |
+| EN-11-034 | Speech on how overcoming fear ends exploitation (Indigo, Lost Spring) | LAQ | 11 |
 
 ## Repeats
 _none yet_
@@ -681,34 +607,21 @@ _none yet_
 - predicted but absent (63): EN-01-004, EN-01-009, EN-01-012, EN-01-018, EN-02-010, EN-02-018, EN-02-022, EN-02-023, EN-07-018, EN-07-021, EN-07-023, EN-08-008, EN-08-029, EN-09-013, EN-10-005, EN-10-006, EN-10-011, EN-10-014, EN-11-015, EN-11-016, EN-12-018, EN-12-023, EN-12-029, EN-13-005, EN-13-006, EN-13-007, EN-13-012, EN-13-019, EN-13-022, EN-14-006, EN-14-010, EN-14-011, EN-15-012, EN-16-004, EN-16-005, EN-16-012, EN-16-021, EN-16-025, EN-16-026, EN-16-032, EN-17-004, EN-17-005, EN-17-015, EN-17-022, EN-17-025, EN-18-004, EN-18-005, EN-18-016, EN-18-024, EN-18-027, EN-18-029, EN-19-004, EN-20-026, EN-21-010, EN-21-012, EN-21-019, EN-22-020, EN-22-028, EN-23-009, EN-23-015, EN-25-005, EN-25-010, EN-25-016
 - asked and never seen in another year (124): EN-01-005, EN-01-014, EN-02-001, EN-02-006, EN-02-030, EN-07-007, EN-07-009, EN-07-010, EN-07-013, EN-07-014, EN-07-015, EN-07-016, EN-07-017, EN-07-025, EN-07-026, EN-07-027, EN-07-034, EN-07-035, EN-07-036, EN-07-037, EN-08-007, EN-08-010, EN-08-015, EN-08-026, EN-08-027, EN-08-028, EN-08-030, EN-09-005, EN-09-006, EN-09-007, EN-09-008, EN-09-009, EN-09-010, EN-09-016, EN-10-024, EN-10-028, EN-10-033, EN-11-007, EN-11-010, EN-11-022, EN-11-032, EN-11-033, EN-11-034, EN-12-022, EN-12-025, EN-13-027, EN-13-034, EN-13-035, EN-14-018, EN-14-021, EN-14-024, EN-14-028, EN-15-004, EN-15-005, EN-15-008, EN-15-009, EN-15-018, EN-15-019, EN-15-021, EN-16-010, EN-16-011, EN-16-015, EN-16-019, EN-16-030, EN-16-034, EN-16-035, EN-16-036, EN-17-009, EN-17-013, EN-17-016, EN-17-018, EN-17-023, EN-17-032, EN-17-033, EN-17-034, EN-17-035, EN-18-012, EN-18-014, EN-18-018, EN-18-025, EN-18-032, EN-19-005, EN-19-007, EN-19-009, EN-19-011, EN-19-013, EN-19-015, EN-19-026, EN-19-029, EN-19-030, EN-19-031, EN-19-032, EN-20-007, EN-20-008, EN-20-010, EN-20-016, EN-20-030, EN-20-031, EN-20-033, EN-21-013, EN-21-017, EN-21-026, EN-21-028, EN-21-031, EN-21-032, EN-21-033, EN-21-034, EN-22-007, EN-22-011, EN-22-021, EN-22-026, EN-23-005, EN-23-010, EN-23-011, EN-23-012, EN-23-013, EN-23-028, EN-24-006, EN-24-010, EN-25-008, EN-25-015, EN-25-019, EN-25-021, EN-25-026
 
+### S6 prediction and misses (eng_s6.py 2026-12-15, 2026-12-30)
+- predicted 203; asked 244; predicted and asked 75
+- predicted but absent (128): EN-01-004, EN-01-009, EN-01-012, EN-01-015, EN-01-016, EN-01-018, EN-01-020, EN-02-003, EN-02-010, EN-02-011, EN-02-018, EN-02-021, EN-02-022, EN-02-023, EN-03-007, EN-07-018, EN-07-020, EN-07-021, EN-07-023, EN-07-024, EN-08-008, EN-08-016, EN-08-029, EN-08-033, EN-09-013, EN-10-005, EN-10-006, EN-10-011, EN-10-014, EN-10-016, EN-10-017, EN-10-018, EN-10-023, EN-10-025, EN-10-026, EN-10-027, EN-11-015, EN-11-016, EN-11-021, EN-11-023, EN-11-024, EN-11-037, EN-11-038, EN-12-008, EN-12-017, EN-12-018, EN-12-023, EN-12-029, EN-13-005, EN-13-006, EN-13-007, EN-13-012, EN-13-019, EN-13-022, EN-14-006, EN-14-010, EN-14-011, EN-15-007, EN-15-010, EN-15-011, EN-15-012, EN-15-020, EN-15-027, EN-16-004, EN-16-005, EN-16-007, EN-16-008, EN-16-012, EN-16-014, EN-16-020, EN-16-021, EN-16-025, EN-16-026, EN-16-027, EN-16-032, EN-17-004, EN-17-005, EN-17-006, EN-17-015, EN-17-022, EN-17-025, EN-17-028, EN-18-004, EN-18-005, EN-18-007, EN-18-016, EN-18-024, EN-18-027, EN-18-028, EN-18-029, EN-19-004, EN-19-006, EN-19-014, EN-19-022, EN-19-023, EN-19-024, EN-20-005, EN-20-014, EN-20-018, EN-20-021, EN-20-023, EN-20-026, EN-21-010, EN-21-012, EN-21-019, EN-21-025, EN-21-030, EN-22-020, EN-22-028, EN-22-029, EN-23-009, EN-23-014, EN-23-015, EN-23-016, EN-23-022, EN-24-007, EN-24-008, EN-24-013, EN-24-015, EN-24-016, EN-24-017, EN-24-019, EN-24-027, EN-24-028, EN-25-005, EN-25-010, EN-25-011, EN-25-016
+- asked and never seen in another year (106): EN-01-005, EN-02-030, EN-07-007, EN-07-009, EN-07-010, EN-07-013, EN-07-014, EN-07-015, EN-07-016, EN-07-017, EN-07-025, EN-07-026, EN-07-027, EN-07-034, EN-07-035, EN-07-036, EN-07-037, EN-08-010, EN-08-015, EN-08-026, EN-08-027, EN-08-028, EN-09-005, EN-09-006, EN-09-008, EN-09-010, EN-09-016, EN-10-028, EN-10-033, EN-11-007, EN-11-010, EN-11-022, EN-11-032, EN-11-033, EN-11-034, EN-12-022, EN-12-025, EN-13-027, EN-13-034, EN-13-035, EN-14-018, EN-14-021, EN-14-024, EN-14-028, EN-15-005, EN-15-008, EN-15-009, EN-15-018, EN-15-021, EN-16-010, EN-16-011, EN-16-015, EN-16-019, EN-16-030, EN-16-034, EN-16-035, EN-16-036, EN-17-009, EN-17-013, EN-17-016, EN-17-018, EN-17-023, EN-17-032, EN-17-033, EN-17-034, EN-17-035, EN-18-012, EN-18-014, EN-18-018, EN-18-025, EN-18-032, EN-19-007, EN-19-009, EN-19-013, EN-19-015, EN-19-029, EN-19-030, EN-19-031, EN-19-032, EN-20-007, EN-20-016, EN-20-030, EN-20-031, EN-20-033, EN-21-013, EN-21-017, EN-21-026, EN-21-031, EN-21-032, EN-21-033, EN-21-034, EN-22-007, EN-22-011, EN-22-021, EN-22-026, EN-23-005, EN-23-010, EN-23-011, EN-23-012, EN-23-013, EN-23-028, EN-24-010, EN-25-008, EN-25-015, EN-25-019, EN-25-026
+
 ### S7 observations (eng_year_notes.py)
 
-- **Size:** 573 questions on 286 patterns; 145 of these patterns were also asked in 2026 or 2025, 141 only in 2024. Ids of every count: outputs/reports/ENG-SKILLS.csv, year 2024.
+- **Size:** 573 questions on 286 patterns; 170 of these patterns were also asked in another year from 2022 to 2026, 116 only in 2024. Ids of every count: outputs/reports/ENG-SKILLS.csv, year 2024.
 - **Questions repeated from another year, word for word or nearly:** 3: 2024C-1S3-Q10-iii = 2026C-171-Q10-i; 2024C-1S3-Q10-v = 2026-142-Q10-v; 2024C-1S3-Q10-vi = 2025-151-Q10-iii.
 - **Questions repeated inside 2024 across series:** 32: 2024-111-Q02-i = 2024-121-Q02-i; 2024-111-Q02-ii = 2024-121-Q02-ii; 2024-111-Q02-iii = 2024-121-Q02-iii; 2024-111-Q02-iv = 2024-121-Q02-iv; 2024-111-Q02-v = 2024-121-Q02-v; 2024-111-Q02-vi = 2024-121-Q02-vi; 2024-111-Q02-vii = 2024-121-Q02-vii; 2024-111-Q02-viii = 2024-121-Q02-viii; 2024-111-Q07A-i = 2024-121-Q07B-i; 2024-111-Q10-iv = 2024C-1S2-Q10-vi; 2024-121-Q01-i = 2024-131-Q01-i; 2024-121-Q01-ii = 2024-131-Q01-ii; 2024-121-Q01-iii = 2024-131-Q01-iii; 2024-121-Q01-iv = 2024-131-Q01-iv; 2024-121-Q01-ix = 2024-131-Q01-ix; 2024-121-Q01-v = 2024-131-Q01-v; 2024-121-Q01-vi = 2024-131-Q01-vi; 2024-121-Q01-vii = 2024-131-Q01-vii; 2024-121-Q01-viii = 2024-131-Q01-viii; 2024-121-Q13B = 2024-122-Q13B; 2024-131-Q07A-ii = 2024-133-Q07A-ii; 2024-131-Q10-iii = 2024-132-Q10-iii; 2024-141-Q10-ii = 2024-143-Q10-ii; 2024-151-Q03A = 2024-152-Q03A; 2024-151-Q07A-vi = 2024-153-Q07A-vi; 2024-151-Q09B-i = 2024-153-Q09B-i; 2024-151-Q10-i = 2024-152-Q10-i = 2024-153-Q10-i; 2024-151-Q10-ii = 2024-152-Q10-ii; 2024-151-Q10-iii = 2024-152-Q10-iii; 2024-151-Q10-iv = 2024-152-Q10-iv; 2024-151-Q10-v = 2024-152-Q10-v; 2024-151-Q10-vi = 2024-152-Q10-vi.
-- **Literature ideas asked in short answers that another year also asked:** 34 ideas, 49 of the year's 98 short answers: Explain the remark on pigeons singing in German (The Last Lesson) EN-07-022 (2024-151-Q10-i 2024-152-Q10-i 2024-153-Q10-i with 2026-111-Q10-vi); Explain how Mukesh dares to dream unlike those around him (Lost Spring) EN-08-025 (2024-141-Q10-i 2024-132-Q10-i with 2025-141-Q10-ii); Explain how the California beach began Douglas's terror of water (Deep Water) EN-09-012 (2024C-1S3-Q10-ii with 2026-111-Q10-iv); Explain the will, calm and perseverance Douglas shows against fear (Deep Water) EN-09-014 (2024-141-Q10-ii 2024-143-Q10-ii with 2026-113-Q10-iii 2026-122-Q10-iii); Explain how the peddler betrayed the crofter's trust (The Rattrap) EN-10-021 (2024C-1S2-Q10-iii with 2026-123-Q10-ii); Explain how fear made the peddler refuse the ironmaster's invitation (Rattrap) EN-10-022 (2024C-1S3-Q10-iii with 2026C-171-Q10-i); Explain the rattrap as a symbol of worldly temptation (The Rattrap) EN-10-027 (2024C-1S1-Q10-iii with 2026-143-Q10-i); Explain how Champaran changed the peasants' attitude and plight (Indigo) EN-11-021 (2024C-1S1-Q10-i with 2026-143-Q10-ii); Describe the welcome Gandhi got at Motihari (Indigo) EN-11-026 (2024C-1S3-Q10-i with 2025-161-Q10-iv); Explain how the make-up department showed national integration (Poets and Pancakes) EN-12-026 (2024-121-Q10-v with 2026-131-Q10-v 2025-141-Q10-vi); Explain Subbu's many talents and place as number two (Poets and Pancakes) EN-12-029 (2024C-1S3-Q10-vi with 2026-123-Q10-vi 2026-142-Q10-iii 2025-151-Q10-iii); Explain how Eco works in interstices, empty spaces (The Interview) EN-13-017 (2024-131-Q10-iv with 2026-131-Q10-ii 2026C-171-Q10-v 2026-133-Q10-iv 2026C-173-Q10-v); Explain why Eco sees himself as professor, not novelist (The Interview) EN-13-020 (2024-121-Q10-vi 2024-113-Q10-v with 2026-111-Q10-ii); Explain why The Name of the Rose puzzled publishers (The Interview) EN-13-021 (2024-111-Q10-v with 2026-112-Q10-i 2026-113-Q10-i 2026-153-Q10-iv); Explain the belief that a photograph steals the soul (The Interview) EN-13-028 (2024C-1S3-Q10-v with 2026-142-Q10-v); Explain the interview as source of truth and art (The Interview) EN-13-030 (2024C-1S1-Q10-v 2024C-1S2-Q10-v with 2026-151-Q10-iv); Explain Sophie's fantasy of Danny Casey and its disappointment (Going Places) EN-14-018 (2024-131-Q10-vi with 2025C-1S1-Q10-iii); Explain Sophie's distance from her strict, practical father (Going Places) EN-14-020 (2024-111-Q10-i with 2025-121-Q10-i); Explain the smiles that hide the poet's fear (My Mother at Sixty-six) EN-15-022 (2024-111-Q10-vi 2024-141-Q10-iii with 2026-141-Q10-v 2026-122-Q10-v 2026-133-Q10-ii 2025C-1S1-Q10-v); Explain the mighty dead as heroes who inspire (A Thing of Beauty) EN-17-029 (2024-141-Q10-iv 2024-151-Q10-v 2024-152-Q10-v with 2025-111-Q10-v 2025-151-Q10-vi); Describe the tigers as proud, fearless and chivalric (Aunt Jennifer's Tigers) EN-19-023 (2024C-1S2-Q10-iv with 2026-112-Q10-v); Explain the oppressive marriage that terrifies Aunt Jennifer (Aunt Jennifer's Tigers) EN-19-024 (2024C-1S1-Q10-iv 2024C-1S3-Q10-iv with 2026-111-Q10-v); Explain Galesburg of 1894 as a peaceful, leisurely world (The Third Level) EN-20-019 (2024-151-Q11-i with 2025C-1S1-Q11-i 2025-123-Q11-ii 2025-143-Q11-iii); Explain why Charley buys old-style currency at a loss (The Third Level) EN-20-020 (2024-142-Q11-ii with 2026-131-Q11-i); Explain how the hunters hide the king's missed shot (The Tiger King) EN-21-023 (2024-152-Q11-i with 2025-151-Q11-iii 2025-152-Q11-ii); Students on Ice shapes policy-makers (Journey to the End of the Earth) EN-22-018 (2024-121-Q11-iii 2024-131-Q11-ii 2024-141-Q11-i 2024-143-Q11-i with 2026-121-Q11-i 2025-111-Q11-ii 2025-141-Q11-i 2025-113-Q11-i 2025-142-Q11-i 2025-143-Q11-i 2025-152-Q11-iii); Explain Sadao's dilemma over the wounded enemy soldier (The Enemy) EN-23-017 (2024-143-Q11-ii with 2026-151-Q11-ii 2025-173-Q11-ii); Explain why the servants oppose sheltering the American (The Enemy) EN-23-019 (2024-141-Q11-iii 2024-153-Q11-ii with 2025-171-Q11-ii 2025-112-Q11-ii); Show Sadao acting to protect his wife and family (The Enemy) EN-23-020 (2024-151-Q11-ii 2024-152-Q11-ii with 2025-122-Q11-ii 2025-123-Q11-iii); Explain why Lamb turns Derry's gaze outward (On the Face of It) EN-24-012 (2024C-1S2-Q11-ii with 2026-121-Q11-iii 2026-122-Q11-iii); Explain why Lamb values weeds like flowers (On the Face of It) EN-24-018 (2024C-1S1-Q11-ii with 2025-162-Q11-iii); Explain why scarred Derry avoids other people (On the Face of It) EN-24-020 (2024-131-Q11-iii with 2025-163-Q11-iii); Explain why long hair means identity to Zitkala-Sa (Memories of Childhood) EN-25-018 (2024C-1S2-Q11-i with 2025C-1S1-Q11-iii); Explain how Annan opens Bama's eyes and inspires her (Memories of Childhood) EN-25-025 (2024-153-Q11-iii with 2025-123-Q11-i).
-- **Literature ideas asked in long answers that another year also asked:** 10 ideas, 15 of the year's 52 long answers: How Franz and the peddler learn and change (Last Lesson, Rattrap) EN-07-032 (2024-143-Q12A with 2025-161-Q12A 2025-123-Q12B); Courage and determination of Rajkumar Shukla and Douglas (Indigo, Deep Water) EN-11-030 (2024-123-Q12B with 2025-141-Q12A); Show how irony brings down the proud king (The Tiger King) EN-21-029 (2024-121-Q13B 2024-122-Q13B with 2026-121-Q13A); Show Sadao torn between patriotism and a doctor's humanity (The Enemy) EN-23-025 (2024-111-Q13A with 2026-111-Q13B 2026C-171-Q13A 2025-111-Q13A 2025-121-Q13A 2025-161-Q13A); Show education and ethics lifting Sadao above prejudice (The Enemy) EN-23-026 (2024-152-Q13B with 2026-141-Q13A 2025-112-Q13A); Show how Lamb's outlook transforms Derry's self-image (On the Face of It) EN-24-022 (2024-151-Q13A 2024-153-Q13A with 2026-141-Q13B 2025-141-Q13A 2025-143-Q13B); Show Derry's courage in leaving his shell (On the Face of It) EN-24-023 (2024-143-Q13A with 2026-151-Q13A); Argue the impaired need acceptance, not pity (On the Face of It) EN-24-025 (2024-131-Q13A with 2026-131-Q13A); Show optimism as the answer to hardship (On the Face of It) EN-24-026 (2024-141-Q13A 2024-142-Q13A 2024-152-Q13A with 2025-112-Q13B); Show Zitkala-Sa and Bama resisting oppression through education (Memories of Childhood) EN-25-031 (2024-121-Q13A 2024-131-Q13B with 2026C-171-Q13B 2025-113-Q13A 2025-123-Q13B).
+- **Literature ideas asked in short answers that another year also asked:** 39 ideas, 59 of the year's 98 short answers: Explain the remark on pigeons singing in German (The Last Lesson) EN-07-022 (2024-151-Q10-i 2024-152-Q10-i 2024-153-Q10-i with 2026-111-Q10-vi); Explain how Mukesh dares to dream unlike those around him (Lost Spring) EN-08-025 (2024-141-Q10-i 2024-132-Q10-i with 2025-141-Q10-ii); Explain how the California beach began Douglas's terror of water (Deep Water) EN-09-012 (2024C-1S3-Q10-ii with 2026-111-Q10-iv); Explain the will, calm and perseverance Douglas shows against fear (Deep Water) EN-09-014 (2024-141-Q10-ii 2024-143-Q10-ii with 2026-113-Q10-iii 2026-122-Q10-iii); Explain how the peddler betrayed the crofter's trust (The Rattrap) EN-10-021 (2024C-1S2-Q10-iii with 2026-123-Q10-ii); Explain how fear made the peddler refuse the ironmaster's invitation (Rattrap) EN-10-022 (2024C-1S3-Q10-iii with 2026C-171-Q10-i 2023-141-Q10-b); Explain the peddler's defence that he never pretended (The Rattrap) EN-10-024 (2024-111-Q10-iii with T2-2022-151-Q05-i); Explain the rattrap as a symbol of worldly temptation (The Rattrap) EN-10-027 (2024C-1S1-Q10-iii with 2026-143-Q10-i 2023-121-Q10-e T2-2022-141-Q05-i); Explain how Champaran changed the peasants' attitude and plight (Indigo) EN-11-021 (2024C-1S1-Q10-i with 2026-143-Q10-ii T2-2022-113-Q05-ii T2-2022-132-Q05-ii); Describe the welcome Gandhi got at Motihari (Indigo) EN-11-026 (2024C-1S3-Q10-i with 2025-161-Q10-iv); Explain how the make-up department showed national integration (Poets and Pancakes) EN-12-026 (2024-121-Q10-v with 2026-131-Q10-v 2025-141-Q10-vi); Explain Subbu's many talents and place as number two (Poets and Pancakes) EN-12-029 (2024C-1S3-Q10-vi with 2026-123-Q10-vi 2026-142-Q10-iii 2025-151-Q10-iii); Explain how Eco works in interstices, empty spaces (The Interview) EN-13-017 (2024-131-Q10-iv with 2026-131-Q10-ii 2026C-171-Q10-v 2026-133-Q10-iv 2026C-173-Q10-v); Explain why Eco sees himself as professor, not novelist (The Interview) EN-13-020 (2024-121-Q10-vi 2024-113-Q10-v with 2026-111-Q10-ii); Explain why The Name of the Rose puzzled publishers (The Interview) EN-13-021 (2024-111-Q10-v with 2026-112-Q10-i 2026-113-Q10-i 2026-153-Q10-iv); Explain the belief that a photograph steals the soul (The Interview) EN-13-028 (2024C-1S3-Q10-v with 2026-142-Q10-v); Explain the interview as source of truth and art (The Interview) EN-13-030 (2024C-1S1-Q10-v 2024C-1S2-Q10-v with 2026-151-Q10-iv); Explain Sophie's fantasy of Danny Casey and its disappointment (Going Places) EN-14-018 (2024-131-Q10-vi with 2025C-1S1-Q10-iii); Explain Sophie's distance from her strict, practical father (Going Places) EN-14-020 (2024-111-Q10-i with 2025-121-Q10-i); Contrast practical Jansie with her dreamy friend Sophie (Going Places) EN-14-024 (2024-121-Q10-iv 2024-141-Q10-vi 2024-151-Q10-vi 2024-152-Q10-vi with 2023C-1C1-Q10-e); Explain the smiles that hide the poet's fear (My Mother at Sixty-six) EN-15-022 (2024-111-Q10-vi 2024-141-Q10-iii with 2026-141-Q10-v 2026-122-Q10-v 2026-133-Q10-ii 2025C-1S1-Q10-v 2023-151-Q10-d 2023-152-Q10-d); Explain the mighty dead as heroes who inspire (A Thing of Beauty) EN-17-029 (2024-141-Q10-iv 2024-151-Q10-v 2024-152-Q10-v with 2025-111-Q10-v 2025-151-Q10-vi 2023-141-Q10-c T2-2022-113-Q05-iv T2-2022-142-Q05-iii T2-2022C-163-Q05-iv); Describe the tigers as proud, fearless and chivalric (Aunt Jennifer's Tigers) EN-19-023 (2024C-1S2-Q10-iv with 2026-112-Q10-v 2023-111-Q10-f T2-2022-121-Q05-iii T2-2022-131-Q05-iii T2-2022C-161-Q05-iv T2-2022C-162-Q05-iii); Explain the oppressive marriage that terrifies Aunt Jennifer (Aunt Jennifer's Tigers) EN-19-024 (2024C-1S1-Q10-iv 2024C-1S3-Q10-iv with 2026-111-Q10-v 2023C-1C1-Q10-b T2-2022-111-Q05-iii T2-2022-112-Q05-iii T2-2022-113-Q05-iii T2-2022-132-Q05-iii T2-2022C-163-Q05-iii); Explain how art outlives Aunt Jennifer but oppression stays (Aunt Jennifer's Tigers) EN-19-026 (2024-131-Q10-v 2024-151-Q10-iii 2024-152-Q10-iii with T2-2022-151-Q05-iii); Explain Galesburg of 1894 as a peaceful, leisurely world (The Third Level) EN-20-019 (2024-151-Q11-i with 2025C-1S1-Q11-i 2025-123-Q11-ii 2025-143-Q11-iii 2023-142-Q11-a); Explain why Charley buys old-style currency at a loss (The Third Level) EN-20-020 (2024-142-Q11-ii with 2026-131-Q11-i 2023-112-Q11-b); Explain the king's missed shot and the hunters' secret (The Tiger King) EN-21-023 (2024-152-Q11-i with 2025-151-Q11-iii 2025-152-Q11-ii 2023-112-Q11-a); Describe what is amazing about the infant prince (The Tiger King) EN-21-028 (2024-131-Q11-i with 2023-111-Q11-a); Students on Ice shapes policy-makers (Journey to the End of the Earth) EN-22-018 (2024-121-Q11-iii 2024-131-Q11-ii 2024-141-Q11-i 2024-143-Q11-i with 2026-121-Q11-i 2025-111-Q11-ii 2025-141-Q11-i 2025-113-Q11-i 2025-142-Q11-i 2025-143-Q11-i 2025-152-Q11-iii 2023-151-Q11-c 2023-123-Q11-c 2023-152-Q11-c); Explain Sadao's dilemma over the wounded enemy soldier (The Enemy) EN-23-017 (2024-143-Q11-ii with 2026-151-Q11-ii 2025-173-Q11-ii 2023-133-Q11-c 2023C-1C2-Q11-c); Explain why the servants oppose sheltering the American (The Enemy) EN-23-019 (2024-141-Q11-iii 2024-153-Q11-ii with 2025-171-Q11-ii 2025-112-Q11-ii 2023C-1C1-Q11-c); Show Sadao acting to protect his wife and family (The Enemy) EN-23-020 (2024-151-Q11-ii 2024-152-Q11-ii with 2025-122-Q11-ii 2025-123-Q11-iii); Explain why Lamb turns Derry's gaze outward (On the Face of It) EN-24-012 (2024C-1S2-Q11-ii with 2026-121-Q11-iii 2026-122-Q11-iii); Explain why Lamb values weeds like flowers (On the Face of It) EN-24-018 (2024C-1S1-Q11-ii with 2025-162-Q11-iii); Explain scarred Derry's shame and withdrawal (On the Face of It) EN-24-020 (2024-131-Q11-iii with 2025-163-Q11-iii 2023-141-Q11-b T2-2022-121-Q05-v T2-2022-131-Q05-v T2-2022-132-Q05-v); Explain why long hair means identity to Zitkala-Sa (Memories of Childhood) EN-25-018 (2024C-1S2-Q11-i with 2025C-1S1-Q11-iii 2023C-1C2-Q11-b 2023C-1C3-Q11-b); Explain the routine Zitkala-Sa calls eating by formula (Memories of Childhood) EN-25-021 (2024-111-Q11-iii with 2023-131-Q11-c); Explain how Annan opens Bama's eyes and inspires her (Memories of Childhood) EN-25-025 (2024-153-Q11-iii with 2025-123-Q11-i).
+- **Literature ideas asked in long answers that another year also asked:** 11 ideas, 16 of the year's 52 long answers: How Franz and the peddler learn and change (Last Lesson, Rattrap) EN-07-032 (2024-143-Q12A with 2025-161-Q12A 2025-123-Q12B); Apathy and exploitation by the powerful in Lost Spring and Indigo EN-08-030 (2024-143-Q12B with 2023-121-Q12A); Courage and determination of Rajkumar Shukla and Douglas (Indigo, Deep Water) EN-11-030 (2024-123-Q12B with 2025-141-Q12A); Show how irony brings down the proud king (The Tiger King) EN-21-029 (2024-121-Q13B 2024-122-Q13B with 2026-121-Q13A); Show Sadao torn between patriotism and a doctor's humanity (The Enemy) EN-23-025 (2024-111-Q13A with 2026-111-Q13B 2026C-171-Q13A 2025-111-Q13A 2025-121-Q13A 2025-161-Q13A 2023-111-Q12A 2023-121-Q13A 2023-151-Q13B); Show education and ethics lifting Sadao above prejudice (The Enemy) EN-23-026 (2024-152-Q13B with 2026-141-Q13A 2025-112-Q13A); Show how Lamb's outlook transforms Derry's self-image (On the Face of It) EN-24-022 (2024-151-Q13A 2024-153-Q13A with 2026-141-Q13B 2025-141-Q13A 2025-143-Q13B); Show Derry's courage in leaving his shell (On the Face of It) EN-24-023 (2024-143-Q13A with 2026-151-Q13A); Argue the impaired need acceptance, not pity (On the Face of It) EN-24-025 (2024-131-Q13A with 2026-131-Q13A); Show optimism as the answer to hardship (On the Face of It) EN-24-026 (2024-141-Q13A 2024-142-Q13A 2024-152-Q13A with 2025-112-Q13B); Show Zitkala-Sa and Bama resisting oppression through education (Memories of Childhood) EN-25-031 (2024-121-Q13A 2024-131-Q13B with 2026C-171-Q13B 2025-113-Q13A 2025-123-Q13B 2023-121-Q13B 2023-141-Q13B).
 - **What the extracts test most:** inference 49 of 195 (2024-111-Q07A-ii 2024-111-Q07B-iv 2024-111-Q08A-ii 2024-111-Q08B-ii 2024-111-Q08B-iii 2024-111-Q08B-iv 2024-111-Q09A-ii 2024-111-Q09A-iii 2024-111-Q09A-iv 2024-121-Q07A-vi 2024-121-Q07B-iii 2024-121-Q08B-i 2024-121-Q08B-iv 2024-121-Q09A-iv 2024-121-Q09B-i 2024-131-Q07B-iii 2024-131-Q08A-i 2024-131-Q08A-ii 2024-131-Q08B-iv 2024-131-Q09A-ii 2024-131-Q09A-iv 2024-131-Q09B-v 2024-141-Q07A-ii 2024-141-Q07A-iv 2024-141-Q08B-i 2024-141-Q08B-ii 2024-141-Q09B-ii 2024-151-Q07A-iii 2024-151-Q07B-iv 2024-151-Q08A-i 2024-151-Q08A-iv 2024-151-Q09A-iv 2024-151-Q09B-i 2024-151-Q09B-iii 2024-151-Q09B-iv 2024-153-Q09B-i 2024C-1S1-Q07A-vi 2024C-1S1-Q07B-ii 2024C-1S1-Q07B-iv 2024C-1S1-Q08A-i 2024C-1S1-Q08B-i 2024C-1S1-Q08B-ii 2024C-1S1-Q09A-ii 2024C-1S1-Q09A-iii 2024C-1S1-Q09A-v 2024C-1S1-Q09A-vi 2024C-1S1-Q09B-i 2024C-1S1-Q09B-iv 2024C-1S1-Q09B-vi); detail 39 of 195 (2024-111-Q07A-iv 2024-111-Q07B-ii 2024-111-Q08B-i 2024-111-Q09A-i 2024-111-Q09B-i 2024-111-Q09B-ii 2024-111-Q09B-iii 2024-111-Q09B-vi 2024-121-Q07A-ii 2024-121-Q07B-ii 2024-121-Q08A-i 2024-121-Q08A-ii 2024-121-Q08B-iii 2024-121-Q09A-iii 2024-121-Q09B-iii 2024-121-Q09B-iv 2024-121-Q09B-v 2024-131-Q07A-ii 2024-131-Q07B-ii 2024-131-Q08B-i 2024-131-Q09A-iii 2024-131-Q09B-ii 2024-131-Q09B-iii 2024-133-Q07A-ii 2024-141-Q07A-v 2024-141-Q07B-iv 2024-141-Q08A-iv 2024-141-Q08B-iii 2024-141-Q09A-iii 2024-141-Q09B-iii 2024-151-Q08A-iii 2024-151-Q08B-iv 2024-151-Q09A-ii 2024-151-Q09A-vi 2024-151-Q09B-vi 2024C-1S1-Q07A-ii 2024C-1S1-Q07A-iii 2024C-1S1-Q08A-iii 2024C-1S1-Q08B-iii); character 32 of 195 (2024-111-Q08A-i 2024-111-Q08A-iv 2024-111-Q09A-v 2024-111-Q09B-iv 2024-121-Q08A-iv 2024-121-Q09A-v 2024-131-Q07A-i 2024-131-Q07B-iv 2024-131-Q08A-iii 2024-131-Q08B-ii 2024-131-Q08B-iii 2024-131-Q09A-v 2024-131-Q09B-iv 2024-141-Q07A-iii 2024-141-Q08A-ii 2024-141-Q08A-iii 2024-141-Q09B-i 2024-141-Q09B-vi 2024-151-Q07A-ii 2024-151-Q07A-iv 2024-151-Q07A-v 2024-151-Q07B-i 2024-151-Q07B-iii 2024-151-Q07B-v 2024-151-Q08B-i 2024-151-Q08B-iii 2024-151-Q09A-iii 2024-151-Q09A-v 2024C-1S1-Q07B-i 2024C-1S1-Q08A-iv 2024C-1S1-Q09A-i 2024C-1S1-Q09B-v); device 30 of 195 (2024-111-Q07A-v 2024-111-Q07A-vi 2024-111-Q07B-i 2024-111-Q07B-iii 2024-111-Q07B-v 2024-111-Q07B-vi 2024-121-Q07A-iii 2024-121-Q07A-iv 2024-121-Q07A-v 2024-121-Q07B-iv 2024-121-Q07B-v 2024-121-Q07B-vi 2024-131-Q07A-vi 2024-131-Q07B-v 2024-131-Q08A-iv 2024-131-Q09A-i 2024-131-Q09B-vi 2024-141-Q07A-i 2024-141-Q07A-vi 2024-141-Q07B-ii 2024-141-Q07B-iii 2024-141-Q07B-v 2024-141-Q07B-vi 2024-151-Q07A-i 2024-151-Q07A-vi 2024-151-Q08B-ii 2024-153-Q07A-vi 2024C-1S1-Q07A-v 2024C-1S1-Q07B-v 2024C-1S1-Q07B-vi).
 - **Assertion-reason items:** 0. **True or False items:** 22 (2024-111-Q02-v 2024-111-Q07A-iv 2024-111-Q07B-ii 2024-121-Q02-v 2024-121-Q07A-ii 2024-121-Q07B-ii 2024-121-Q09A-iii 2024-131-Q02-viii 2024-131-Q07A-ii 2024-131-Q07B-ii 2024-133-Q07A-ii 2024-141-Q02-vi 2024-141-Q07A-v 2024-141-Q07B-iv 2024-141-Q08A-iv 2024-141-Q09A-iii 2024-151-Q08A-iii 2024-151-Q08B-iv 2024-151-Q09A-vi 2024-151-Q09B-vi 2024C-1S1-Q02-viii 2024C-1S1-Q07A-ii).
 - **Long answers:** 31 of 52 set two or more texts side by side (2024-111-Q12A 2024-111-Q12B 2024-112-Q12A 2024-112-Q12B 2024-113-Q12A 2024-113-Q12B 2024-121-Q12A 2024-121-Q12B 2024-122-Q12A 2024-122-Q12B 2024-123-Q12A 2024-123-Q12B 2024-131-Q12A 2024-131-Q12B 2024-132-Q12A 2024-133-Q12A 2024-133-Q12B 2024-141-Q12A 2024-141-Q12B 2024-142-Q12A 2024-142-Q12B 2024-143-Q12A 2024-143-Q12B 2024-151-Q12A 2024-151-Q12B 2024-152-Q12A 2024-152-Q12B 2024-153-Q12A 2024-153-Q12B 2024C-1S1-Q12A 2024C-1S1-Q12B); those that ask for advice, a speech or an article drawn from one text: 8 (2024-141-Q13A 2024-141-Q13B 2024-142-Q13A 2024-142-Q13B 2024-143-Q13B 2024-151-Q13B 2024-152-Q13A 2024-153-Q13B).
 - **Likeness to the 2026-27 sample paper:** 21 of the sample paper's 62 patterns were asked in 2024: EN-01-001 (2024-121-Q01-i 2024-121-Q01-v 2024-131-Q01-i and 2 more); EN-01-002 (2024-111-Q01-ii 2024-111-Q01-viii 2024-151-Q01-ii and 3 more); EN-01-005 (2024-121-Q01-ix 2024-131-Q01-ix); EN-01-006 (2024-151-Q01-iii); EN-01-009 (2024C-1S1-Q01-i); EN-02-031 (2024-111-Q02-iv 2024-121-Q02-iv); EN-03-001 (2024-121-Q03A 2024-112-Q03A 2024-113-Q03A and 8 more); EN-04-003 (2024-121-Q04B 2024-131-Q04B 2024-151-Q04A and 7 more); EN-04-004 (2024-121-Q04A 2024-131-Q04A 2024-112-Q04A and 4 more); EN-05-001 (2024-111-Q05A 2024-121-Q05A 2024-131-Q05A and 13 more); EN-05-002 (2024-111-Q05B 2024-121-Q05B 2024-131-Q05B and 13 more); EN-06-001 (2024-111-Q06A 2024-131-Q06A 2024-141-Q06A and 11 more); EN-06-002 (2024-111-Q06B 2024-121-Q06B 2024-131-Q06B and 15 more); EN-17-012 (2024-111-Q07A-vi); EN-17-018 (2024-111-Q07A-ii 2024-121-Q07B-iii); EN-17-023 (2024-121-Q07B-iv); EN-23-025 (2024-111-Q13A); EN-24-004 (2024-111-Q08A-iii); EN-24-005 (2024-111-Q08A-i 2024-111-Q08A-iv); EN-24-022 (2024-151-Q13A 2024-153-Q13A); EN-25-009 (2024-141-Q08A-ii).
 - **Difficulty as judged at sorting:** easy 206, medium 312, hard 55. 52 of the hard ones are long answers; the others: 2024-141-Q01-ix 2024-141-Q07B-ii 2024C-1S1-Q10-vi.
-- **Borrowed scoring lines (unit FIX-3, 2026-12-24):** 2024-113-Q10-v, whose own scheme prints another set's answer, now carries the reasons of 2024-121-Q10-vi and 2026-111-Q10-ii as TRANSFERRED lines, on her word (Q-118). They are the only TRANSFERRED lines of 2024; every other 2024 line is PRINTED.
-
-
-
-## YEAR-CLOSE 2024: PASS
-
-| # | Definition of Done | Result | Left to do |
-|---|---|---|---|
-| 1 | every file of the year DONE / DUP-FILE / UNAVAILABLE | PASS |  |
-| 2 | blueprint + check-paper for every question paper | PASS |  |
-| 3 | every question paper has its rows | PASS |  |
-| 4 | chapter, topic, type, verb on every row | PASS |  |
-| 5 | every row classified to a VERIFIED code | PASS |  |
-| 6 | scoring lines for every question (396/396) | PASS |  |
-| 7 | figures, formulas, cases, constants complete | PASS |  |
-| 8 | every code used has name, asks_you_to, skeleton, traps | PASS |  |
-| 9 | registers, cards, index, year report, workbook generated | PASS |  |
-| 10 | all validation checks pass | PASS |  |
 

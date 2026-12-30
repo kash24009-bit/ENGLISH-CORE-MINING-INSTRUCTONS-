@@ -1,0 +1,9 @@
+instance_id,blind_code,confidence,reason
+2023-111-Q09B-i,EN-13-007,high,"Asks who Eco was, his professions; a fact about the speaker, not his nature."
+2023-111-Q09B-iii,EN-13-012,high,Asks the meaning of the underlined word interstices; the word inference does not change the demand (S7f).
+2023-111-Q09B-iv,EN-13-036,high,"Two statements checked against the extract, no assertion-reason instruction; S18 makes it statements to check."
+2023-131-Q09A-i,EN-13-006,high,"Options and key are words for how Kipling regarded interviews, his attitude; tone is not named."
+2023-131-Q09A-iv,EN-13-005,high,Nearest meaning of the quoted word wrecked in the extract.
+2023-131-Q09A-vi,EN-13-014,medium,"By what act he broke his view: a stated fact completes the sentence. Close: EN-13-016, claim supported."
+2023-141-Q09A-ii,EN-13-038,high,Word analogy with an antonym pair; the extract supplies the partner word.
+2023-141-Q09A-iv,EN-13-007,high,Asks who never agreed to be interviewed; one fact the extract states.

@@ -319,3 +319,11 @@ Every line below was written by eng_gate.py from the data, never typed.
 ## 2026-12-30T06:59:32Z | checkpoint | review of 2023 and 2022: brief, work lists, the no-trap line on every pattern
 - validate: 16/16 checks pass
 - pack: ENG-VAULT-B11-20261230-0659-20923r.json
+
+## 2026-12-30T07:09:18Z | S6-REVIEW-6 | OTHER | GATE PASS
+- part files: CLASSIFY 0, ERRATA 30
+- merged 0 row(s) into j/CLASSIFY.csv · now 5966
+- merged 30 row(s) into l1/ERRATA.csv · now 875
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: ENG-VAULT-B11-20261230-0709-20953r.json

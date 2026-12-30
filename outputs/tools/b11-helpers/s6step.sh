@@ -1,6 +1,7 @@
 #!/bin/bash
 # s6step.sh - the main session's steps for one chapter of 2023 and 2022 (B11). Unit S6-CH<cc>-Y2322.
 #   s6step.sh sheet <cc>     every row of the chapter still without a code (visually-impaired alternatives too) -> sheet
+#   s6step.sh wait <cc>      waits for the sort reader's mark work/<unit>__READY, then does commit and prints its new codes
 #   s6step.sh commit <cc>    checks, gate commit, coverage, blind sample, close pairs
 #   s6step.sh prove <cc>     blind compare, proof file, checkpoint "blind k of m"
 set -o pipefail
@@ -20,8 +21,28 @@ P
 import csv, sys
 t = {r['instance_id'] for r in csv.DictReader(open(sys.argv[1]))}
 x = [i.strip() for i in open(sys.argv[2]) if i.strip() and i.strip() not in t]
+vi = [i for i in x if i.endswith('-VI')]                  # the sheet never lists them: added to the TODO here
+with open(sys.argv[1], 'a', encoding='utf-8') as f:
+    f.write(''.join(i + '\n' for i in vi))
+x = [i for i in x if i not in vi]
+print('added to the TODO:', ' '.join(vi) or 'none')
 g = {r['instance_id']: r['group_id'] for r in csv.DictReader(open('/home/claude/vault/work/S6-GROUPS.csv'))}
-print('not on the TODO:', ' '.join(i + ('(repeat)' if i in g else '') for i in x) or 'none')
+print('not on the TODO:', len(x), 'repeats' if all(i in g for i in x) else ' '.join(i for i in x if i not in g))
+P
+  ;;
+wait)
+  for i in $(seq 1 116); do [ -e $W/${U}__READY ] && break; sleep 5; done
+  [ -e $W/${U}__READY ] || { echo "no READY mark yet for $U"; exit 3; }
+  rm -f $W/${U}__READY; sleep 1; "$0" commit $CC || exit 2
+  python3 - "$CC" "$U" <<'P'
+import csv, os, sys
+d = f'/home/claude/vault/work/done/{sys.argv[2]}-OTHER/'; p = d + sys.argv[2] + '__REGISTRY.csv'
+dec = {}
+for r in csv.DictReader(open(d + sys.argv[2] + '__DECISIONS.csv')): dec.setdefault(r['code'], []).append(r['instance_id'])
+if os.path.exists(p):
+    for r in csv.DictReader(open(p)):
+        new = r['issued_batch'] == 'B11'
+        print(('NEW ' if new else 'changed ') + r['code'], r['q_type'], '|', r['name'], '|', r['family'][:9], '|', (r['asks_you_to'] + ' | ' + r['skeleton'][:300]) if new else r['note'][:60], '|', ' '.join(dec.get(r['code'], [])))
 P
   ;;
 commit)

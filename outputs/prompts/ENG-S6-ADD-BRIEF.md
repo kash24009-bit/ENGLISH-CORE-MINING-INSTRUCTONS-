@@ -13,6 +13,8 @@
 7. q_type labels are uneven between years (E8): an OBJ row may join an INF code of the same demand. The format group (MCQ, AR, written) must match.
 8. New codes carry batch B11 in `issued_batch`; the decisions' other fields are as in the reader brief.
 
+**Close pairs.** After `expand` and the checks: `python3 T/eng_pairs.py --chapter <cc> --unit <unit>` lists the pairs of rows with close wording and different codes that no ruling covers yet and writes them to `W/PAIRS-<unit>.csv`. Read both rows of each pair whole. If they should share a code, correct your decision and run the checks again. If not, fill `ruling` with `different` and `reason` with one line by the rules (what each question's points or demand are, never only "different questions"). Leave no line empty; no pair, no work.
+
 **Your very last file action,** only when the three checks pass and nothing is left to write: `touch W/<unit>__READY`. The main session saves the unit as soon as that mark appears, so change nothing after it.
 
 **Never:** open an image or a PDF; touch git; run `eng_gate.py commit` or `checkpoint`; call an `mcp__hearthbot__` tool; start another agent; install anything; write anywhere but your unit's part files in W, REGISTRY through `eng_s6.py registry` (not in your first minute: the unit before may still be saving), and in chapters 03 to 06 the themes file.

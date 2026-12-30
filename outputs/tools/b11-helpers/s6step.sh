@@ -33,7 +33,7 @@ print('not on the TODO:', len(x), 'repeats' if all(i in g for i in x) else ' '.j
 P
   ;;
 wait)
-  for i in $(seq 1 116); do [ -e $W/${U}__READY ] && break; sleep 5; done
+  for i in 1 2 3; do [ -e $W/${U}__READY ] && break; sleep 5; done
   [ -e $W/${U}__READY ] || { echo "no READY mark yet for $U"; exit 3; }
   rm -f $W/${U}__READY; sleep 1; "$0" commit $CC || exit 2
   python3 - "$CC" "$U" <<'P'
@@ -43,13 +43,16 @@ dec = {}
 for r in csv.DictReader(open(d + sys.argv[2] + '__DECISIONS.csv')): dec.setdefault(r['code'], []).append(r['instance_id'])
 if os.path.exists(p):
     for r in csv.DictReader(open(p)):
-        new = r['issued_batch'] == 'B11'
-        print(('NEW ' if new else 'changed ') + r['code'], r['q_type'], '|', r['name'], '|', r['family'][:9], '|', (r['asks_you_to'] + ' | ' + r['skeleton'][:300]) if new else r['note'][:60], '|', ' '.join(dec.get(r['code'], [])))
+        new = True
+        if r['issued_batch'] == 'B11': print(('NEW ' if new else 'changed ') + r['code'], r['q_type'], '|', r['name'], '|', r['family'][:9], '|', (r['asks_you_to'] + ' | ' + r['skeleton'][:300]) if new else r['note'][:60], '|', ' '.join(dec.get(r['code'], [])))
+q = f'/home/claude/vault/work/PAIRS-{sys.argv[2]}.csv'
+if os.path.exists(q):
+    for r in csv.DictReader(open(q)): print('PAIR', r['row_a'], r['code_a'], r['row_b'], r['code_b'], r['overlap'], r['ruling'], '|', r['reason'])
 P
   ;;
 commit)
   $K6 check --unit $U | tail -4 && python3 $T/eng_s6_rules.py $U && $G commit $U --stage OTHER --no-progress | grep -iE 'PASS|FAIL|REFUS|push|error|x ' | head -12 && \
-  python3 $T/check_s6.py prepare $U && python3 $T/eng_pairs.py --chapter $CC --write | tail -1 && grep -c . $L/PAIRS-CH$CC.csv
+  python3 $T/check_s6.py prepare $U && python3 $T/eng_pairs.py --chapter $CC --write --take $U | tail -1 && grep -c . $L/PAIRS-CH$CC.csv
   $K6 coverage | grep -E '^ *202[23]:'
   ;;
 compare)

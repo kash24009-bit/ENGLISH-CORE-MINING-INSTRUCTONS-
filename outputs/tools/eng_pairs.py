@@ -10,6 +10,10 @@ word list eng_s6.py uses for repeats) but which carry different codes, in any ye
                                                  ruling and reason columns; rulings already written are kept
                                                  (a pair that now shares one code stays with ruling "same")
   python3 eng_pairs.py --unruled                 pairs with no ruling on file, all chapters (0 lines = none)
+  python3 eng_pairs.py --chapter 08 --unit S6-CH08-Y2322    before the commit (2026-12-29): the pairs as they will stand
+                                                 with work/<unit>__CLASSIFY.csv, only those no ruling covers yet ->
+                                                 work/PAIRS-<unit>.csv, for the sorting reader to rule
+  python3 eng_pairs.py --chapter 08 --write --take S6-CH08-Y2322    as --write, and the reader's rulings are filed
 
 ruling: "same" (the pair was given one code) or "different" (kept apart); reason: one line, by rules E1 to E10.
 """
@@ -33,8 +37,11 @@ def group(q):
     return q if q in ("MCQ", "AR") else "written"
 
 
-def pairs(chapter=None):
+def pairs(chapter=None, unit=None):
     cls = {r["instance_id"]: r["code"] for r in K.table(V, "j/CLASSIFY.csv")}
+    if unit:
+        with open(os.path.join(V, "work", f"{unit}__CLASSIFY.csv"), newline="", encoding="utf-8") as f:
+            cls.update({r["instance_id"]: r["code"] for r in csv.DictReader(f)})
     pool = defaultdict(list)
     for r in K.table(V, "l1/INSTANCES.csv"):
         if r["rel"] == "origin" and r.get("vi_alt") != "y" and r["instance_id"] in cls and chapter in (None, r["chapter"]):
@@ -63,8 +70,15 @@ def on_file(cc):
         return {(r["row_a"], r["row_b"]): r for r in csv.DictReader(f)}
 
 
-def write(cc, found):
+def write(cc, found, take=None):
     old = on_file(cc)
+    p = os.path.join(V, "work", f"PAIRS-{take}.csv")
+    if take and os.path.exists(p):
+        with open(p, newline="", encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                k = (r["row_a"], r["row_b"])
+                if r["ruling"].strip() == "different" and r["reason"].strip() and not old.get(k, {}).get("ruling"):
+                    old[k] = r
     cls = {r["instance_id"]: r["code"] for r in K.table(V, "j/CLASSIFY.csv")}
     rows, keys = [], set()
     for x in found:
@@ -91,9 +105,18 @@ def main():
     ap.add_argument("--chapter")
     ap.add_argument("--write", action="store_true")
     ap.add_argument("--unruled", action="store_true")
+    ap.add_argument("--unit")
+    ap.add_argument("--take")
     a = ap.parse_args()
     cc = a.chapter.zfill(2) if a.chapter else None
-    found = pairs(cc)
+    found = pairs(cc, a.unit)
+    if a.unit:
+        old = on_file(cc)
+        found = [x for x in found if not old.get((x["row_a"], x["row_b"]), {}).get("ruling")]
+        with open(os.path.join(V, "work", f"PAIRS-{a.unit}.csv"), "w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=COLS, lineterminator="\n")
+            w.writeheader()
+            w.writerows({**{c: x.get(c, "") for c in COLS}, "ruling": "", "reason": ""} for x in found)
     if a.unruled:
         n = 0
         for x in found:
@@ -109,7 +132,7 @@ def main():
     if a.write:
         if not cc:
             sys.exit("--write needs --chapter")
-        print(f"PAIRS-CH{cc}.csv written · {write(cc, found)} waiting for a ruling")
+        print(f"PAIRS-CH{cc}.csv written · {write(cc, found, a.take)} waiting for a ruling")
 
 
 if __name__ == "__main__":

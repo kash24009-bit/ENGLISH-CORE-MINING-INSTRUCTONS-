@@ -1,0 +1,9 @@
+instance_id,blind_code,confidence,reason
+2023-111-Q06A,EN-06-002,high,"Report on a school special assembly: date, time, venue, guests, event details; an organised event, not a disaster."
+2023-133-Q06A,EN-06-002,high,"Report on a street theatre festival attended: date, time, venue, event details; social cues are inputs, no opinion argued."
+2023-143-Q06B,EN-06-001,high,"Problems of the aged, role of society and government, suggestions: one-sided problem and solutions article; no advantages against disadvantages."
+2023-153-Q06A,EN-06-002,high,"Report on Annual Sports Day: what, when, where, details of the event, given cues."
+2023-153-Q06B,EN-06-001,medium,"Something to encourage: reasons for bringing cheetahs back, its benefits. EN-06-004 came near (a return), but no then-now contrast."
+2023C-1C2-Q06B,EN-06-001,high,"Problems of the elderly, then suggestions and volunteering: one-sided appeal article with problem and what to do."
+T2-2022-111-Q04B,EN-06-002,high,"Newspaper report on a yoga seminar: date, venue, guest, activities, response; an organised event, so not EN-06-005."
+T2-2022-151-Q04B,EN-06-002,high,"Report on Silver Jubilee celebration: what, when, where, theme, activities; organised school event."

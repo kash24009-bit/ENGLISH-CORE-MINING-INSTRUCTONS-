@@ -1,5 +1,7 @@
 # Added brief for 2023 and 2022: joining a codebook that exists · B11, 2026-12-29
-Read after ENG-S6-READER-BRIEF.md (and ENG-S6-LITERATURE-BRIEF.md in chapters 07 to 28). Where it differs from them, this file wins. The rules are ENG-S6-RULES.md: E1 to E10, S1 to S14, and S15 to S17 for these two years.
+**Start.** `T` = /home/claude/english-core-mining-instructons-/outputs/tools, `W` = /home/claude/vault/work, `P` = /home/claude/english-core-mining-instructons-/outputs/prompts, `L` = /home/claude/english-core-mining-instructons-/outputs/logs/s6eng.
+- Your message names your unit and the unit before it. `L/<unit before>__PROOF.md` must exist (the chapter before is proved). If it does not, stop at once and return "not started".
+- Read, in this order: `P/ENG-S6-READER-BRIEF.md`; in chapters 07 to 28 `P/ENG-S6-LITERATURE-BRIEF.md`; this file, which wins where it differs from them; then what they name: the rules `P/ENG-S6-RULES.md` whole (E1 to E10, S1 to S14, and S15 on for these two years), ENG-10 §3 to §8, your sheet, the cut rows, and `python3 T/eng_codes.py <cc>`.
 
 **The chapter already has a proved codebook.** `python3 T/eng_codes.py <cc>` prints every VERIFIED code whole (name, asks_you_to, skeleton, traps, note) with the rows it holds in each year. Read all of it before you decide anything: the sheet cuts it.
 1. **Join first (S16).** For each row, find the existing code whose demand (extracts, passages), prepared answer (short and long answers) or job (writing) is the row's own. Before you join a short or long answer, open one or two rows the code already holds (`python3 T/eng_full.py <id> ...`) and compare the printed points: would one prepared answer earn full content marks in both?

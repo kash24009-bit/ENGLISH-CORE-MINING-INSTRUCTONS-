@@ -1,0 +1,9 @@
+instance_id,blind_code,confidence,reason
+2023-111-Q07A-iii,EN-15-004,high,"Asks the meaning of one quoted word; the key is a synonym, not a feeling."
+2023-111-Q07A-vi,EN-15-017,medium,"Explain a quoted line, nothing else named; key says what the smiling means. Close: EN-15-016, feeling behind the line."
+2023-121-Q07A-iv,EN-15-032,high,Two full statements checked against the extract; no assertion and reason.
+2023-141-Q07B-i,EN-15-020,high,Find the phrase of the extract that indicates a stated idea.
+2023-141-Q07B-iv,EN-15-014,high,Analogy: find the phrase that uses the device named.
+2023-141-Q07B-v,EN-15-019,high,"What a sight helped the poet do; EN-15-016 less close, since the key gives an action, not a feeling."
+2023C-1C1-Q07A-iii,EN-15-006,high,Picks words describing the mother's condition; EN-15-032 excludes lists of describing words.
+2023C-1C1-Q07A-iv,EN-15-016,high,Blank asks the poet's feeling in one word; key lists feelings.

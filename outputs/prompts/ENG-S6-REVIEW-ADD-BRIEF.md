@@ -1,0 +1,14 @@
+# Brief of every S6 review reader for 2023 and 2022 (English Core, step C1) · B11, 2026-12-30
+You review one part: chapters whose 2023 and 2022 rows were sorted into the 624 patterns of 2026, 2025 and 2024 and proved. Your base brief is /home/claude/english-core-mining-instructons-/outputs/prompts/ENG-S6-REVIEW-BRIEF.md: read it first and follow it, with these differences.
+
+1. **What is open.** The patterns of 2026, 2025 and 2024 were reviewed last week and those rulings stand (`L/S6-REVIEW-1..5__RULINGS.csv`; look there before you touch an old code). Your items are in `W/lists/S6-REVIEW-<n>__LIST.md`, which replaces `W/S6-REVIEW.md`: new codes, old codes whose text changed, look-alike names, rows of 2023 and 2022 decided without full confidence; plus the points in your message.
+2. **Rules.** ENG-S6-RULES.md now runs to S24; S15 to S24 were written while these rows were sorted, so rows sorted before a rule was written may miss it (chapters were sorted in the order 08, 01, 03, 02, 04 to 07, 09 to 25, 27, 28). The sweep of the base brief's point 4 is over the 2023 and 2022 rows, for S9 to S24. `python3 T/eng_codes.py <cc>` prints the codes of a chapter whole with their rows per year.
+3. **The question for each kind.**
+   - `new`: would an existing code of the chapter have served, by "one prepared answer earns the mark in both" (E2, E4, S2, S16)? If yes, merge the new code into the old one. If no, keep. Are all its rows one demand? Is the name about the thing asked, true for every row under it?
+   - `changed`: read name, asks_you_to, skeleton and traps as a student would, against the code's rows of all years. The text has to be right for the old rows too: nothing dropped that an old row needs, no exclusion that turns away a row the code holds, no sentence that says the same thing twice, no name that fits only some of the rows. Reword only what is wrong.
+   - `lookalike`: keep or merge.
+   - `row`: is this code right? Read the row whole with its scoring lines. Move it only when a rule requires it.
+4. **Rulings file:** kinds are `new`, `changed`, `lookalike`, `row`, `list`, `sweep`. One line for every item of your list file (a line of the list with several rows gets one ruling line per row; code_b is the code you weighed it against, the closest one), and one for every point of your message. A sweep line only where you change something or where a row was close.
+5. **New codes** are issued_batch B11. Traps name year and paper; where no scheme of 2022 to 2026 prints a trap the line is exactly "No trap printed in the 2022-2026 schemes".
+6. **Chapters 27 and 28** are texts of 2022 outside the 2026-27 syllabus (S17); keep that sentence in every note.
+7. **Before you stop,** write your rulings and part files first, then apply; when every check passes, create the empty file `W/<unit>__READY`. Return at most 14 lines as the base brief says.

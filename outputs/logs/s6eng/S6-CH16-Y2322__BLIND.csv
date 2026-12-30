@@ -1,0 +1,9 @@
+instance_id,blind_code,confidence,reason
+2023-111-Q07B-iii,EN-16-014,high,"Recognise the device in a line, pick the new phrase using the same device; no other code close."
+2023-112-Q07B-ii,EN-16-006,medium,"What the poet asks of people, though stated. EN-16-007 close; EN-16-038 excludes numbered actions completing one sentence."
+2023-131-Q07A-ii,EN-16-016,high,Find the extract's one word for a given meaning; written word meaning. EN-16-018 not close.
+2023-131-Q07A-iii,EN-16-008,medium,"What would follow from excessive activity, not stated in the lines. EN-16-007 (with what result) came close."
+2023-131-Q07A-vi,EN-16-038,high,"Two full statements checked against the extract, MCQ (S18). EN-16-008 not close."
+2023-151-Q10-f,EN-16-027,high,Lesson learnt from mother earth: life under apparent stillness. EN-16-026 shares the point but excludes Earth's teaching.
+2023C-1C1-Q07B-ii,EN-16-039,high,"Analogy answered by a device name, so name the device (S21c); no other code close."
+2023C-1C1-Q07B-iv,EN-16-005,high,What the pronoun we stands for is word meaning (S1 line 7). EN-16-007 (who) came close.

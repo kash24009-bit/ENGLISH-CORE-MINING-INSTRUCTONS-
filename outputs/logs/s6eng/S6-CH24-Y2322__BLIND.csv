@@ -1,0 +1,9 @@
+instance_id,blind_code,confidence,reason
+2023-121-Q08B-iv,EN-24-007,high,"Asks what quoted words mean; key explains them. EN-24-008 near, as key says he is unsure."
+2023-131-Q08B-i,EN-24-005,medium,"Stem names Mr. Lamb's attitude, so character (S1 line 8). EN-24-032 or EN-24-030 near, as options are not feeling words."
+2023-131-Q08B-ii,EN-24-031,high,Stem itself says tone and the options are tone words; EN-24-005 excluded by S1 line 5.
+2023-131-Q08B-iv,EN-24-007,high,"Opposite of a given word from the extract, written: named in this code. None close."
+2023-143-Q11-b,EN-24-019,high,Startled because he thought the garden empty: printed in this skeleton. None close.
+T2-2022-111-Q05-v,EN-24-039,high,"Who Mr. Lamb is and how Derry gets in: both halves match. EN-24-019 asks why, not how."
+T2-2022-132-Q05-v,EN-24-020,high,"Points: ugly burnt face, stares, bus stop women, mirror: this skeleton. None close."
+T2-2022-133-Q05-v,EN-24-016,high,"Open gate, loves company, welcomes everyone: this skeleton. EN-24-036 near, through the loneliness point."

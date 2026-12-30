@@ -1,0 +1,9 @@
+instance_id,blind_code,confidence,reason
+2023-121-Q10-f,EN-17-025,high,"Short answer: lasting impression, joy forever; the content points are the skeleton's own."
+2023-151-Q07A-iii,EN-17-006,high,"Two statements to be checked against the extract, which hold (S18); no single fact asked."
+2023-151-Q07A-iv,EN-17-008,medium,"Asks what causes unhappiness, options are phrases of the extract; EN-17-006 close (six items to check)."
+2023C-1C1-Q10-d,EN-17-025,high,"Short answer on what nature does for health; skeleton names health, shelter, sleep, calm."
+T2-2022-112-Q06-i,EN-17-038,high,"Long answer, this poem alone: joy forever, uplifts spirit, examples named."
+T2-2022-121-Q06-ii,EN-17-038,high,"Long answer on the title; lasting joy, things listed, respite in sadness; title named in the code."
+T2-2022-142-Q05-iii,EN-17-029,high,Lovely tales as endless fountain: heroes' tales inspire generations; named in the code.
+T2-2022C-162-Q05-iv,EN-17-036,high,Causes of suffering and pain; EN-17-027 only explains the phrase dark spirits.

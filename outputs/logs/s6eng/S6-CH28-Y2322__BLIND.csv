@@ -1,0 +1,9 @@
+instance_id,blind_code,confidence,reason
+T2-2022-111-Q06-ii,EN-28-007,high,"Asks for Evans's character; points are planner, shrewd, judge of character. EN-28-008 close by 'planning', but steps not asked."
+T2-2022-113-Q06-ii,EN-28-008,high,"Asks for the steps of the escape plan; points are the steps, not traits. EN-28-007 excluded."
+T2-2022-122-Q06-iii,EN-28-009,high,"Gullible Governor: three earlier escapes known (1), then any two lapses (2), as skeleton. EN-28-010 not asked."
+T2-2022-132-Q06-ii,EN-28-009,high,"Asks for the authorities' blunders; any three lapses rewarded. EN-28-011 is precautions, the opposite."
+T2-2022-133-Q06-ii,EN-28-007,high,Character sketch of Evans; any three traits rewarded.
+T2-2022-141-Q05-vi,EN-28-002,high,"How the Governor traced Evans: map number (0.5), hotel name from correction slip (0.5)."
+T2-2022-143-Q05-iv,EN-28-003,high,"Bobble hat hid cropped hair, so he could pass as McLeery; the only point printed."
+T2-2022C-163-Q05-vi,EN-28-006,high,"How he walks out of the cell: planning, disguise, escorted, negligence; any one. EN-28-004 needs the blood trick."

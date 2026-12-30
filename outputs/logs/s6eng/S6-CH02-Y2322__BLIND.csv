@@ -1,0 +1,11 @@
+instance_id,blind_code,confidence,reason
+2023-131-Q02-i,EN-02-034,H,"One statement judged True, False or Not Given against paragraph 1, as an MCQ; 030 is the written one."
+2023-141-Q02-i,EN-02-034,H,"One statement judged True, False or Not Given against paragraph 1; key Not Given."
+2023-141-Q02-ix,EN-02-005,H,"Sentence completed with two internal factors the passage states; no claim, no why; two facts share the mark."
+2023-141-Q02-x,EN-02-035,H,"Quality the concluding sentence makes a case for, picked from options; 028 (main idea) further off."
+2023C-1C1-Q02-ii,EN-02-037,H,"View put by the question, answered No with a supporting point; 009 close, but no claim is given to prove."
+2023C-1C1-Q02-ix,EN-02-001,H,"Lowest value in the Education column names the age group; rank read from a table, written."
+2023C-1C1-Q02-viii,EN-02-035,H,"Quality the concluding sentence argues for; 028 close, as it speaks of all forms of travel."
+T2-2022-111-Q02-v,EN-02-005,H,"Names two bases the passage states; plain fact, no claim or reason."
+T2-2022-131-Q02-iv-VI,EN-02-005,H,Who controls three jobs: one fact stated in the passage.
+T2-2022-151-Q02-vi,EN-02-006,H,"What a quoted line suggests, nothing else named to conclude; key rewords the line."

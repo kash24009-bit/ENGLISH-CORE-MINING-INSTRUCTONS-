@@ -1,0 +1,9 @@
+instance_id,blind_code,confidence,reason
+2023-131-Q04A,EN-04-001,high,"Many guests (parents, others), no letter named; scheme rewards card, third person. Close: EN-04-004, but no named guest."
+2023-131-Q04B,EN-04-005,high,"Formal letter declining: thanks, inability to attend, reason (sudden illness), event details. No other code close."
+2023-142-Q04A,EN-04-001,high,"Task says printed formal invitation card for a wedding; occasion, details, RSVP. No other code close."
+2023-142-Q04B,EN-04-003,high,"Formal letter of acceptance, keynote speaker; acceptance and event details rewarded. No other code close."
+2023-143-Q04B,EN-04-003,high,Informal letter accepting a stay; the code covers formal and informal acceptance alike. No other code close.
+2023-151-Q04A,EN-04-002,high,"Task says informal letter inviting friends and relatives. Close: EN-04-001 shares such guests, but a letter is named."
+2023-152-Q04B,EN-04-003,high,Letter accepting the invitation to chair a panel; scheme format slip (informal) does not change the job.
+T2-2022-132-Q03,EN-04-001,high,"Task says invitation card; scheme: card layout, host, occasion, details, RSVP. EN-04-002 excluded: neither informal nor letter."

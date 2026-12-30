@@ -1,0 +1,71 @@
+kind,code_a,code_b,rows,ruling,reason
+new,EN-06-004,EN-06-001,2023-132-Q06B 2023-141-Q06A,keep,"S8: both tasks print THEN and NOW cues, and how things were before is a content point no article of EN-06-001 asks for; two papers with the same structure"
+new,EN-06-005,EN-06-002,2023C-1C1-Q06B,keep,"S8: areas hit, loss of life and property, rescue and the government's measures are points no report of an organised event asks for, and guests, participants and purpose have no place here"
+changed,EN-06-001,EN-06-004,,reword,"A measure already taken named in asks and skeleton, as 2023-153-Q06B is one; the trap on suggestions stood twice, now once with every paper"
+changed,EN-06-002,EN-06-005,,reword,"An organised event, not a disaster: the old wording would have taken a disaster report; the trap on the chief guest stood twice, now once with every paper"
+row,EN-06-001,EN-06-003,2023-113-Q06B,keep,"E6: freedom and responsibilities are what college life offers and asks, not its advantages and disadvantages; career goals and maturity are among the points; the skeleton has the line on a new stage of life"
+row,EN-06-001,EN-06-004,2023-152-Q06A,keep,E6: a good habit praised and encouraged; no before and after though the metro is ten years old
+row,EN-06-002,EN-06-001,2023-121-Q06A,keep,"E6: the task and the scheme say report; a community initiative, as the reading club of 2024-111-Q06B; what it does and why it deserves praise is in the skeleton"
+list,EN-06-004,EN-06-001,2023-132-Q06B 2023-141-Q06A,reword,"(1) A job, not a topic: education is the topic of both, but the points come from setting then against now, which would serve any other change; asks_you_to now says that the task or its cues set the two times side by side"
+list,EN-06-005,EN-06-002,2023C-1C1-Q06B,keep,"(1) A job, not a topic: see the new line; floods, a fire or a train accident would all ask for the same points"
+list,EN-06-001,EN-06-004,2023-153-Q06B,keep,"(1) The border: a measure already taken, argued by its reasons and effects, is EN-06-001 (the cheetahs brought back); only a task or cues with a before and an after is EN-06-004; both texts now say so"
+new,EN-07-038,EN-07-030,2023-151-Q12A,keep,"E5 and S2: a long answer on this text alone; EN-07-030 needs a point from Deep Water, and the short EN-07-018 never shares a code with a long one; same family as EN-07-018"
+new,EN-07-039,EN-07-026,2023-141-Q10-d,keep,"S2, over the whole list: the order and the last lesson stand on both lists, but three of the five points here are the honour he does the day; EN-07-026 asks what the news was, as last week's ruling on EN-07-026 and EN-07-020"
+new,EN-07-040,EN-07-039,2023C-1C1-Q10-a,keep,"S24 (a): what the dress was (0.5) and how he behaved (0.5); no code holds either half, and why he dressed so earns nothing here"
+changed,EN-07-020,EN-07-026,,reword,"See list 2: asks and skeleton right for both rows, the name was not"
+changed,EN-07-024,EN-07-025,,keep,"Feeling, reason and what he had to prepare each have a row; the half-mark trap is right for paper 111"
+lookalike,EN-07-021,EN-07-039,3 and 1 rows,keep,S2: why the language matters against why he wore his best clothes; no point in common
+list,EN-07-020,,2023-121-Q10-a 2026-132-Q10-i,reword,"(2) Renamed: Explain why or when people realise their language is precious; one answer, it is their last French lesson by order from Berlin, is full in both rows (S2)"
+new,EN-08-035,EN-08-007,2023-121-Q09A-ii 2023-151-Q09A-iv,keep,S18: several statements to be checked are a code of their own beside the one stated fact; both rows set statements
+new,EN-08-036,EN-08-007,2023-151-Q09A-iii,keep,E8 and S20: the written partner of the MCQ fact code; both blanks complete a plain statement of the extract
+new,EN-08-037,EN-08-018,2023-141-Q10-a,keep,"S2: the place itself, its huts and missing services; why people came there and what garbage means to them (EN-08-021) earn nothing here"
+new,EN-08-038,EN-08-020,2023C-1C1-Q10-c,keep,"S2, over the whole list: children who earn for the family; EN-08-020 rewards a childhood lost, and adding to the family income is not among its points"
+new,EN-08-039,EN-08-023,2023-131-Q12B,keep,S2: a long answer never shares a code with a short one; EN-08-040 is about the two boys and those who fail them; same family as EN-08-023
+new,EN-08-040,EN-08-030,2023C-1C1-Q12A,keep,E4 and E5: on this text alone and on both boys; EN-08-030 needs points from Indigo
+changed,EN-08-016,EN-08-017,,keep,The vicious circle is a printed point of 2026 too; asks and skeleton fit the three rows
+changed,EN-08-017,EN-08-016,,keep,Mind-numbing toil is a printed point of 2023; nothing dropped
+changed,EN-08-030,,,keep,The common man as victim and the points on both texts come from 2023; the points of 2024 all stand; each trap names its paper
+changed,EN-08-031,,,keep,The opposite of a given word has its row (2023-121-Q09A-vi) and the seven rows fit asks and skeleton
+row,EN-08-016,EN-08-017,2023-111-Q10-b,keep,"S2: asks what traps the bangle makers, which is this code's idea; a cooperative, a leader and the police are not mentioned"
+row,EN-08-031,EN-08-036,2023-121-Q09A-vi,keep,S1 line 7: an antonym found in the extract
+new,EN-09-023,EN-09-007,2023-141-Q09B-i,keep,E8: the MCQ partner of the written reason code; same family
+new,EN-09-024,EN-09-005,2023-141-Q09B-iii,keep,"S18: two statements to be checked, not one fact"
+new,EN-09-025,EN-09-008,2023-141-Q09B-ii 2023-141-Q09B-vi,keep,S1 line 7: the only word-meaning code of this text; the sense of a phrase and a synonym from the extract are one demand
+new,EN-09-026,EN-09-014,2023-111-Q10-c,reword,"Kept and renamed, see list 3"
+new,EN-09-027,EN-09-012,2023-131-Q10-f,keep,S2: why the pool and not the river; how the fear began (EN-09-012) or why he had to end it (EN-09-013) earns nothing here
+new,EN-09-028,EN-09-014,2023-151-Q10-e,keep,S2 and S24 (a): the handicap (0.5) and the steps that ended it (0.5); these steps give at most one of the two qualities EN-09-014 needs
+lookalike,EN-09-005,EN-09-023,1 and 1 rows,keep,S1 lines 14 and 13: a stated fact against a reason
+row,EN-09-028,EN-09-013,2023-151-Q10-e,keep,"S2: that the fear was a handicap is one point of EN-09-013, but how he overcame it is on none of its lists"
+list,EN-09-014,EN-09-026,2024-141-Q10-ii 2024-143-Q10-ii 2026-113-Q10-iii 2026-122-Q10-iii 2023-111-Q10-c,reword,"(3) Kept apart: qualities to be named (resilient, calm, systematic) against what he thought and planned (jump up, lie flat, paddle); neither answer is full in the other (S2). EN-09-026 renamed, as its calm is a quality of EN-09-014"
+new,EN-10-034,EN-10-013,2023-121-Q09B-i 2023C-1C1-Q09B-i,keep,E8: the MCQ partner of the written reason code; both stems end in because; why a person wishes something is reason (S21 (b))
+new,EN-10-035,EN-10-008,2023-121-Q09B-iv 2023C-1C1-Q09B-iii,keep,"S18: statements to be checked, nothing else named to conclude"
+new,EN-10-036,EN-10-011,2023-121-Q09B-ii 2023C-1C1-Q09B-iv,keep,S7 (a): a word analogy has a code of its own; see list 6
+new,EN-10-037,EN-10-022,T2-2022-111-Q05-i,reword,Kept: why he felt trapped himself; the symbol (EN-10-027) and the refused invitation (EN-10-022) are other ideas (S2). One phrase of the skeleton (like thoughts) could not be understood; reworded
+new,EN-10-038,EN-10-016,T2-2022-131-Q05-i T2-2022-133-Q05-i,keep,S24 (a): what the gift was carries half the mark and stands in no other code; its meaning alone would fit EN-10-016 or EN-10-027 by turns; both rows are one question
+new,EN-10-039,EN-10-016,T2-2022C-162-Q05-i,merge,"S16, S2 and S24 (c): all three points are what Edla's respect and kindness did to him, and her kindness brought a change in him is printed here and in 2026-151; one answer earns the content mark in both. EN-10-016 now names the signature"
+new,EN-10-040,EN-10-043,T2-2022-132-Q05-i T2-2022-142-Q05-i,keep,S2: a short answer never shares a code with a long one; no short code has the world's unkindness
+new,EN-10-041,EN-10-040,T2-2022C-161-Q05-ii,keep,S2: a trade that does not pay and the need to live; the world's unkindness is not among the points
+new,EN-10-042,EN-10-044,2023-141-Q12B,keep,E4: three contrasts needed; what Edla alone does earns no point without the father
+new,EN-10-043,EN-10-030,T2-2022-141-Q06-ii,keep,E5: on this text alone; EN-10-030 needs the office boy
+new,EN-10-044,EN-10-042,T2-2022-151-Q06-i,keep,"E4: her acts one by one; no contrast is asked, and EN-10-016 is a short answer"
+changed,EN-10-006,,,reword,"The name said Word, but three of the nine rows give clauses or statements as options (2025-111-Q09A-iv, 2023C-1C1-Q09B-ii and -vi); renamed, the rest is right"
+changed,EN-10-011,,,keep,What a speaker says fits 2026-111-Q09B-iv; refers to fits 2023-121-Q09B-v; the trap is as the row's note has it
+changed,EN-10-017,EN-10-025,,keep,The points of 2022 are marked as serving only when the question is why she invited him; those of 2026 all stand
+changed,EN-10-018,,,keep,Compassion and goodness of heart are printed points of 2023
+changed,EN-10-022,,,keep,Prison and not being the man he was taken for are printed points of 2023
+changed,EN-10-023,,,keep,The comrade's hard times and Christmas are printed points of 2023 and 2022
+changed,EN-10-025,EN-10-026,,keep,Who she was and why she came carry half a mark each in 2023; the row of 2026 still fits
+changed,EN-10-026,EN-10-025,,keep,What made him accept is the same trust; all four points of 2022 are in the skeleton
+changed,EN-10-027,EN-10-037,,keep,"Metaphor, title and letter each have a row; the two-halves trap is right for paper 141 of 2022"
+row,EN-10-006,EN-10-012,2023C-1C1-Q09B-ii,keep,S1 line 8 and S14: the options are states or reactions of one person
+row,EN-10-006,EN-10-035,2023C-1C1-Q09B-vi,keep,See list 5
+row,EN-10-011,EN-10-014,2023-121-Q09B-v,keep,"S1 line 7 and S23 (b): what the expression refers to, which the extract never says"
+row,EN-10-017,EN-10-025,T2-2022-121-Q05-i,keep,"S2: four of the five points are her kindness and Christmas, this code's idea; only one, her father sent her, is EN-10-025's"
+row,EN-10-040,EN-10-019,T2-2022-132-Q05-i,keep,S2: why the peddler was surprised; the crofter's loneliness is not among the points
+row,EN-10-040,EN-10-027,T2-2022-142-Q05-i,keep,"S2 and S24 (c): why the idea pleased him, not what the rattrap stands for; the world was not kind to him, sour faces, is on both lists of this code"
+list,EN-10-020,EN-10-019,2026C-172-Q10-i T2-2022C-163-Q05-i,reword,"(4) Loneliness, generous with his confidences and wanted to show off added to the skeleton; as loneliness is now on both lists, asks_you_to turns away why he took the peddler in (EN-10-019)"
+list,EN-10-006,EN-10-035,2023C-1C1-Q09B-vi,keep,"(5) Right: S1 line 8 comes before line 14, and S18 lets a question go that names something to conclude, here the ironmaster; three of four options and the key are qualities, as 2025-111-Q09A-iv. The pair with 2023-121-Q09B-iv was ruled different at the sorting"
+list,EN-10-036,EN-10-010,2023-121-Q09B-ii 2023C-1C1-Q09B-iv,keep,"(6) The only analogies of chapters 07 to 10 in any year: both turn on opposites and are answered by a plain word, so S7 (a), not S21 (c)"
+sweep,EN-10-016,EN-10-039,2026-151-Q10-iii SQP2627-301-Q10-IV T2-2022C-162-Q05-i,reword,"Takes the row of EN-10-039: the signature and its three points added; name unchanged, nothing dropped"
+sweep,EN-08-036,EN-08-031,2023-151-Q09A-iii,keep,S20: nothing is quoted to be explained; the blanks want the extract's own words
+sweep,EN-08-031,EN-08-012,2023-121-Q09A-v,keep,"S7 (f): quoted words that suggest, nothing else named; same as 2026-131-Q09A-i"

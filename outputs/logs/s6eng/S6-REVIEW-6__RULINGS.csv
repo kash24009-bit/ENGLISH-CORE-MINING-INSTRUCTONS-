@@ -1,0 +1,100 @@
+kind,code_a,code_b,rows,ruling,reason
+new,EN-02-034,EN-02-030,2023-111-Q02-i 2023-121-Q02-i 2023-131-Q02-i 2023-141-Q02-i 2023-151-Q02-i 2023C-1C1-Q02-i,keep,"S18 and E8: one statement with True, False or Not Given as options has an MCQ code beside the written one; EN-02-031 checks every option against the whole passage, another demand; all six rows are one item type"
+new,EN-02-035,EN-02-018,2023-111-Q02-viii 2023-131-Q02-viii 2023-141-Q02-x 2023-151-Q02-v 2023C-1C1-Q02-viii,keep,"S19 (e) and E8: the MCQ of EN-02-018's demand, same family; EN-02-028 asks for the message of the whole passage, these five for the point one closing line or paragraph argues for"
+new,EN-02-036,EN-02-009,2023-121-Q02-ix 2023-131-Q02-x 2023-141-Q02-viii 2023-151-Q02-viii 2023C-1C1-Q02-x,keep,"S19 (a): the mark is for a point against the statement; a point that proves it, which EN-02-009 asks for, earns nothing; all five stems say challenge"
+new,EN-02-037,EN-02-004,2023-151-Q02-iv 2023C-1C1-Q02-ii,keep,S19 (d) and S5: a view judged with one point for one mark; EN-02-004 needs a judgement on the extent (1) and a justification (1)
+changed,EN-01-002,EN-01-023,,reword,"asks_you_to turned no stated wish away and the skeleton was silent on a stated feeling (list 2); the trap said the two-points line twice, now once with every year"
+changed,EN-01-004,EN-01-018,,reword,"The words any one reason had been dropped, though SQP2627-301-Q01-V needs them (How can we say ... with any one reason reads like evidence without them); restored"
+changed,EN-01-006,,,keep,"Name, asks and skeleton cover title (4 rows of 2023), main idea and point of view; only the note, which said widened twice, is cleaned"
+changed,EN-01-007,,,keep,"Quoted words, a statement, a reference and the word for a meaning are each in the text, and every row of 2022 to 2026 fits; only the doubled note is cleaned"
+changed,EN-01-010,,,keep,"confirms takes 2025-121-Q01-x (reaffirms), describes takes the two rows of 2023; only the doubled note is cleaned"
+changed,EN-01-011,,,keep,"Synonym, opposite and blank are in asks and skeleton; the two-keys trap is right for papers 111 and 131"
+changed,EN-01-014,,,reword,Text right for the 4 rows of 2024 and the 6 of 2023; only the family name changes (list 4)
+changed,EN-01-015,,,keep,compared to added as S1 line 4c and S22 (b) read it; the skeleton's comparison half fits all three rows
+changed,EN-01-016,,,reword,The name said change of a person; 2023-131-Q01-ix is a shift in people's attitude and asks_you_to already said group and attitude
+changed,EN-01-020,,,keep,"writer or a speaker, remark and example fit the 5 rows (S10, S24 (b)); the old word-choice rows still fall inside"
+changed,EN-01-023,EN-01-002,,reword,"feeling added to asks and skeleton (the name had feels, the text did not); a response to something is turned away to EN-01-002 (list 2)"
+changed,EN-02-001,EN-02-002,,keep,"Value, order, trend, conclusion and correction (S19 (c)) each have rows; the comparison of two growths still falls to EN-02-002 and a claim to prove to EN-02-009"
+changed,EN-02-003,,,reword,"Its trap change is right; but items added to asks and skeleton: 2023-111-Q02-v-VI picks rows off a table that holds no figure, and 2026-151-Q02-viii picks two items"
+changed,EN-02-005,,,reword,"The trap said the two-answers line twice; now once, with every year; asks and skeleton right for all rows"
+changed,EN-02-006,,,keep,"A line of the passage and nothing else named (S7 (f), S11) added for 8 rows of 2022; the two-terms row of 2024 still fits"
+changed,EN-02-009,,,reword,"The trap said two points for one mark twice; now once, both schemes giving half a mark each; asks and skeleton right"
+changed,EN-02-011,,,keep,what shows the claim takes 2023-131-Q02-iii; 2026-111-Q02-ii still fits
+changed,EN-02-012,,,keep,what brought it about takes the rows of 2022 on what created or accelerated something (S1 line 13)
+changed,EN-02-013,,,keep,"The new trap is right: the key of paper 121 is an occasion, that of paper 141 a condition of time"
+changed,EN-02-017,,,keep,The new trap is right for paper 151 (two keys)
+changed,EN-02-021,,,keep,aim and what it sets out to find take the two rows of 2023 (S19 (f)); the goal-for-stakeholders rows of 2025 still fit
+changed,EN-03-001,,,keep,"course, fee and the volunteers' work each have a row and a printed point of 2023; the purpose trap is right for the four papers"
+changed,EN-03-003,,,keep,visit and what to bring come from 2023C-1C3-Q03B; both cost traps are as printed
+changed,EN-03-005,,,keep,"functions, new time and venue, and regret are printed points (2023, papers 111, 113 and 132; 2024, paper 131)"
+changed,EN-03-006,,,keep,"Clubs to join, an editorial board and coaching classes are the regular use of S8; the points what, who, purpose, timings fit the old rows too"
+changed,EN-03-007,,,keep,"See list 1: name, asks and skeleton hold for the row of 2026 and the three of 2023"
+changed,EN-04-001,EN-04-004,,reword,"Two lines stood twice in the trap (RSVP and chief guest; many guests marked as a card); now once each, no fact dropped"
+changed,EN-04-002,,,keep,"The new traps are right for papers 141, 151, 152 and 153 of 2023 and 152 of 2022"
+changed,EN-04-003,EN-04-005,,reword,"congratulations stood twice in the trap and the date, time and venue line was split; now once each; asks and skeleton right, the open choice of 2023-123-Q04B included"
+changed,EN-04-004,,,reword,The request to confirm stood twice in the trap; now once with every year
+changed,EN-04-005,,,reword,The reason stood twice in the trap; now once with every year; skeleton right
+changed,EN-05-001,,,reword,Rewarded bio-data stood twice and references twice in the trap; now once; the mixed-styles line now names every paper of 2022 that prints it
+changed,EN-05-002,,,reword,Suggestions as a part of their own stood twice in the trap; now once with both years
+lookalike,EN-02-019,EN-02-035,2026-111-Q02-i; 2023-111-Q02-viii 2023-131-Q02-viii 2023-141-Q02-x 2023-151-Q02-v 2023C-1C1-Q02-viii,keep,"S9 and S19 (e): the means the writer uses (figures, appeal, humour) against the point made; no option of one could answer the other; both texts name the border"
+row,EN-01-002,EN-01-023,2023-121-Q01-iii,keep,"What a match gives rise to is asked, an effect; no person is named and one key (entertainment) is no feeling; same as 2026-131-Q01-i (how countries reacted)"
+row,EN-01-004,EN-02-037,2023-111-Q01-x,keep,"Why does he say so asks the reason, and the scheme gives the mark without yes or no; S19 (d) needs the view itself to be judged; the trap says it"
+row,EN-01-004,EN-01-021,2023-121-Q01-vii,keep,"The keys are what makes games like the play, the ground for saying so; as 2025-171-Q09A-i, kept as reason by last week's review (S10)"
+row,EN-01-007,EN-01-002,2023-121-Q01-ii,keep,S21 (a): the accepted answers say what the statement means
+row,EN-01-007,EN-01-002,2023-151-Q01-ii,keep,S1 line 7: the key says what the reference refers to
+row,EN-01-007,EN-01-002,2023-151-Q01-vi,keep,S1 line 7: the key says what the reference refers to
+row,EN-01-007,EN-01-023,2023C-1C1-Q01-ii,keep,"S21 (a): the key gives the sense of the quoted word, innate"
+row,EN-01-010,EN-01-016,2023-141-Q01-vii,keep,"S14: the solutions are things, not people, so inference, not character; the conclusion is named by the stem"
+row,EN-01-010,EN-01-016,2023C-1C1-Q01-ix,keep,"S14: the ways of starting are things, not people; same item as 2023-141-Q01-vii"
+row,EN-01-015,EN-01-011,2023-121-Q01-vi,keep,S1 line 4c comes before line 7: the stem itself says is compared to
+row,EN-01-016,EN-01-010,2023-131-Q01-ix,keep,S1 line 8: every option is an attitude and what it turns into
+row,EN-01-020,EN-01-004,2023-111-Q01-viii,keep,S24 (b): what a speaker wants to bring about by a remark (in order to) is purpose
+row,EN-01-023,EN-01-002,2023-111-Q01-vi,keep,"S21 (b) with S23 (a): the wish itself is the answer, not a thing or place wanted"
+row,EN-01-023,EN-01-004,2023-111-Q01-vii,keep,"S22 (c): a person's worry, asked as what, not why"
+row,EN-02-001,EN-02-036,2023-111-Q02-x,keep,S19 (c): a false statement corrected from printed figures
+row,EN-02-001,EN-02-037,T2-2022C-161-Q02-iii,keep,S1 line 12: what is asked is read off the graph; EN-02-037 turns a graph away in its text
+row,EN-02-005,EN-02-012,2023-141-Q02-vii,keep,S20: the blank completes a plain statement of paragraph 3
+row,EN-02-006,EN-02-005,T2-2022-111-Q02-iii,keep,S21 (a): the answer says what the line means (no middlemen)
+row,EN-02-006,EN-02-005,T2-2022-131-Q02-iii,keep,S21 (a): same question and key as T2-2022-111-Q02-iii
+row,EN-02-007,EN-02-011,2023-121-Q02-v,keep,S20: the options finish a plain statement; no claim is proved
+row,EN-02-009,EN-02-012,2023-121-Q02-vi,keep,S19 (b): We can say this because after a stated claim
+row,EN-02-009,EN-02-012,2023-141-Q02-iv,keep,S1 line 3: two factors that show a stated claim
+row,EN-02-009,EN-02-012,2023-151-Q02-iii,keep,S19 (b): we can say this because after a stated claim
+row,EN-02-009,EN-02-012,2023C-1C1-Q02-iv,keep,S19 (b): We can say this because after a stated claim
+row,EN-02-009,EN-02-001,T2-2022-143-Q02-iii,keep,"S1 line 3: what suggests that, before a claim; no key is printed (Q-280), so the question decides"
+row,EN-02-009,EN-02-001,2023-141-Q02-v,keep,"S19 (b), and S1 line 3 comes before line 12: the graph is the proof of a stated claim"
+row,EN-02-009,EN-02-006,T2-2022-111-Q02-iv,keep,S1 line 3: a stated description explained with the table's groups and products
+row,EN-02-009,EN-02-006,T2-2022-131-Q02-iv,keep,Same question and key as T2-2022-111-Q02-iv
+row,EN-02-011,EN-02-007,2023-131-Q02-iii,keep,S1 line 3: the option that shows a stated claim
+row,EN-02-012,EN-02-005,T2-2022-121-Q02-iii,keep,S1 line 13: what created a demand asks for the cause
+row,EN-02-012,EN-02-005,T2-2022-141-Q02-iii,keep,S1 line 13: same question as T2-2022-121-Q02-iii
+row,EN-02-012,EN-02-005,T2-2022-151-Q02-iii,keep,S1 line 13: same question as T2-2022-121-Q02-iii
+row,EN-02-021,EN-02-007,2023C-1C1-Q02-vi,keep,The survey aims to identify: the aim of a study
+row,EN-02-021,EN-02-013,2023-151-Q02-ii,keep,"S19 (f): the options finish in order to find out, so the aim, though the stem says reason"
+row,EN-02-037,EN-02-012,2023-151-Q02-iv,keep,"S19 (d): Do you think ... with support, one mark"
+row,EN-02-037,EN-02-021,2023C-1C1-Q02-ii,keep,"S19 (d): a view on the aim is judged, no aim is asked for (the key says no)"
+row,EN-03-001,EN-03-004,2023-133-Q03B,keep,"S8: the points are the event, day, date, time and venue; no agenda or topic for discussion"
+row,EN-03-003,EN-03-002,2023C-1C3-Q03B,keep,"S8: a visit away from school with what to bring; the food is one point of the trip, not the job"
+row,EN-03-006,EN-03-001,2023-141-Q03B,keep,S8: a board that works weekly through the session; no single dated event
+row,EN-03-006,EN-03-001,2023-152-Q03B,keep,"S8: coaching run regularly, as the yoga classes of 2024-141-Q03B"
+row,EN-03-006,EN-03-001,2023C-1C2-Q03B,keep,"S8: classes run regularly, as the yoga classes of 2024-141-Q03B"
+row,EN-03-007,EN-03-005,2023-111-Q03A,keep,Nothing known changes or stops; people are told of a danger and what to do (list 1)
+row,EN-03-007,EN-03-006,2023-112-Q03A,keep,"Spots and timings are fixed as a rule to obey, for the good of other residents (list 1)"
+row,EN-03-007,EN-03-005,2023-143-Q03B,keep,"Students are told not to do a thing, with the danger as the reason (list 1)"
+row,EN-04-003,EN-04-005,2023-123-Q04B,keep,"The task leaves the answer open; accepting earns the marks with no extra point, declining needs reasons; the text covers it"
+row,EN-04-003,EN-04-005,T2-2022C-161-Q03,keep,"The task says accepting; asking for date, time and venue is a cue, and the scheme prints those three as value points"
+list,EN-03-007,EN-03-005,2026-133-Q03A 2023-111-Q03A 2023-112-Q03A 2023-143-Q03B,keep,"(1) One prepared answer (E6, S8): who it is for, the problem or danger, what exactly to do or not do, contact. 2023-143 is rule and warning at once, so a split would cut through a row; the storm's expected dates are the when of the danger, in the skeleton"
+list,EN-01-023,EN-01-002,2023-111-Q01-vi 2023-111-Q01-vii 2023-121-Q01-iii 2026-131-Q01-i,reword,"(2) A person's or group's own feeling, wish or worry goes to EN-01-023 also when stated (S21 (b), S22 (c)); what a thing calls up in those who watch or meet it is an effect, so EN-01-002. Neither text said it; both do now"
+list,EN-02-019,EN-02-035,2026-111-Q02-i and 5 rows of 2023,keep,(3) How the writer makes a point against which point is made; see look-alike; EN-02-018 is the written partner of EN-02-035 and asks for the point too
+list,EN-01-014,,2024-111-Q01-ix 2024-141-Q01-ix 2024-151-Q01-v 2024C-1S1-Q01-ix 2023-111-Q01-v 2023-121-Q01-v 2023-131-Q01-v 2023-141-Q01-iv 2023-151-Q01-viii 2023C-1C1-Q01-v,reword,(4) Family FAM-01-14 is now Headlines and statements checked against a passage; the family field of the rows follows by ERRATA; no code moves
+list,EN-01-007,EN-01-002,T2-2022-121-Q01-ii T2-2022-141-Q01-ii T2-2022-151-Q01-ii T2-2022-153-Q01-ii; T2-2022C-161-Q01-i; 29 rows on EN-01-002,keep,"(5) All 34 OBJ rows of 2022 read: two-uses-attitude is a term to explain (word meaning; attitude there is no person's), one asks for evidence (EN-01-018), 29 ask what, how, how long or which; no OBJ row asks a reason, an attitude or how do we know; E8 lets OBJ sit on these codes"
+list,EN-02-037,EN-02-036,2023-151-Q02-iv 2023C-1C1-Q02-ii; 2023-121-Q02-ix 2023-131-Q02-x 2023-141-Q02-viii 2023-151-Q02-viii 2023C-1C1-Q02-x,keep,"(6) Each is one demand and S19 has both: (a) a point against a given statement, (d) Do you think with support for one mark; both names and texts say what is asked"
+list,EN-02-001,EN-02-003,15 written and 6 MCQ rows,keep,"(7) One skill: S1 line 12 names value, trend, rank and conclusion as one demand, one code per format group; last week's review merged EN-02-032 into EN-02-003 on the same ground; no conclusion row prints a point beyond what the graph shows"
+sweep,EN-01-004,EN-01-018,2023-141-Q01-viii 2023-151-Q01-ix,keep,"S19 (b) read: Why is it fair to say asks why, and the keys give causes; same reading as SQP2627-301-Q01-V (How can we say, any one reason), proved last week; S19 (b) is for We can say this because"
+sweep,EN-02-003,EN-02-007,2023-111-Q02-v-VI,keep,"Alternative for the visually impaired, not on the list: items picked off Table I, so data (S1 line 12, a table); the text of EN-02-003 now says items"
+sweep,EN-02-024,EN-02-007,2023-121-Q02-x-VI,keep,"Alternative for the visually impaired, confidence L: advice the passage never states (Q-206), so application (S1 line 9); a new step that fits a need is in the text"
+sweep,EN-02-007,EN-02-005,2023-141-Q02-vi,keep,S20 and S23 (a): which workers are loyal is a fact the passage states; chapter 02 has no character code and needs none for it
+sweep,EN-02-005,EN-02-026,2023-121-Q02-iii,keep,S20: the blank completes a plain statement; the question does not ask how the two differ
+sweep,EN-02-012,EN-02-037,2023-141-Q02-ii,keep,"S19 (d) read: Why do you think asks a reason, no view is put to be judged"
+sweep,EN-01-002,EN-01-020,T2-2022C-161-Q01-ii,keep,"S10 read: the purpose of a device, not of the writer's words: an aim the passage states"
+sweep,EN-01-006 EN-01-007 EN-01-010,,,reword,Note only: widened at B11 stood twice; EN-01-002 and EN-01-004 had it too and are cleaned with their texts

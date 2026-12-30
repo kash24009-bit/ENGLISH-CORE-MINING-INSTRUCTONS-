@@ -14,6 +14,10 @@ ENG-SKILLS.csv, one line per count:
   key, section, chapter, text, skill, code, name, format, theme, year, questions, question_ids, papers_n, papers
   sections: T total (skill by year) · A skill by text by year · B ideas in short and long answers by text and year ·
             C long answers on two or more texts, for every text they name · D writing jobs by year · E writing themes
+            X total (skill by year) of the texts outside the 2026-27 syllabus (every topic row DELETED), which T leaves out
+
+Edition 2026-12-29: 2023 and 2022 added; texts outside the 2026-27 syllabus (chapters 27 and 28, asked in 2022) are
+counted apart, in X and in a part of their own at the end of the .md (truth rule 10: method layer only).
 """
 import csv, os, re, sys
 from collections import defaultdict
@@ -23,8 +27,8 @@ V = os.environ.get('ENG_VAULT', '/home/claude/vault')
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(os.path.dirname(HERE), 'reports')
 THEMES = os.path.join(os.path.dirname(HERE), 'logs', 's6eng', 'THEMES.csv')
-YEARS = ['2026', '2025', '2024', '2027']
-YNAME = {'2026': '2026', '2025': '2025', '2024': '2024', '2027': 'Sample paper 2026-27'}
+YEARS = ['2026', '2025', '2024', '2023', '2022', '2027']
+YNAME = {**{y: y for y in YEARS}, '2027': 'Sample paper 2026-27'}
 SKILLS = ['detail', 'inference', 'word-meaning', 'tone', 'purpose', 'main-idea', 'device', 'evidence-line', 'data',
           'comparison', 'evaluation', 'application', 'character', 'theme', 'incident', 'format', 'other']
 HEAD = ['key', 'section', 'chapter', 'text', 'skill', 'code', 'name', 'format', 'theme', 'year', 'questions',
@@ -34,6 +38,14 @@ HEAD = ['key', 'section', 'chapter', 'text', 'skill', 'code', 'name', 'format', 
 def table(rel):
     t = K.table(V, rel)
     return list(t[1] if isinstance(t, tuple) else t)
+
+
+def deleted():
+    """chapters whose every topic row is DELETED in the 2026-27 syllabus table"""
+    st = defaultdict(set)
+    for x in table('j/SYLLABUS.csv'):
+        st[x['chapter']].add(x['status'])
+    return {c for c, v in st.items() if v == {'DELETED'}}
 
 
 def load():
@@ -61,9 +73,10 @@ def load():
 
 def build(rows, text):
     cells = defaultdict(list)      # key tuple -> rows
+    out_of = deleted()
     for r in rows:
         y = r['year']
-        cells[('T', '', r['skill'], '', '', y)].append(r)
+        cells[('X' if r['chapter'] in out_of else 'T', '', r['skill'], '', '', y)].append(r)
         for c in r['texts']:
             cells[('A', c, r['skill'], '', '', y)].append(r)
             if c >= '07' and r['qt'] in ('SAQ', 'LAQ'):
@@ -80,7 +93,7 @@ def build(rows, text):
         pp = sorted({p for r in rs for p in r['papers']})
         key = '-'.join(x for x in (s, c, code or sk, th.replace(' ', '_'), y) if x)
         q = {r['qt'] for r in rs}
-        fmt = '' if s in 'TA' else ('writing' if s in 'DE' else 'long' if q == {'LAQ'} else 'short')
+        fmt = '' if s in 'TAX' else ('writing' if s in 'DE' else 'long' if q == {'LAQ'} else 'short')
         out.append(dict(key=key, section=s, chapter=c, text=text.get(c, 'all texts'), skill=sk, code=code,
                         name=rs[0]['name'] if code else '', format=fmt, theme=th, year=y, questions=len(rs),
                         question_ids=' '.join(r['id'] for r in rs), papers_n=len(pp), papers=' '.join(pp)))
@@ -100,41 +113,49 @@ def md(rows, out, reg, text):
         rest = [p.split('-')[-1] for p in r['papers'] if p != own]
         return i + (' (also ' + ', '.join(rest) + ')' if rest else '')
 
-    w('# English Core: what the papers ask, 2024 to 2026 and the 2026-27 sample paper')
+    w('# English Core: what the papers ask, 2022 to 2026 and the 2026-27 sample paper')
     w('')
     w('Written by `outputs/tools/eng_skills.py` from the vault. The same counts, one line each, are in `ENG-SKILLS.csv`.')
     w('')
     w('- **A question** is counted once, even when several sets of a series print it. Those sets are named after "also".')
     w('- **A long answer on two or more texts** is counted for every text it names, so the texts add up to more than the total.')
-    w('- **The ids** behind a count are the vault\'s: year, paper, question. 2026C is the July 2026 compartment paper; 2024C and 2025C the same for their years.')
+    w('- **The ids** behind a count are the vault\'s: year, paper, question. 2026C is the July 2026 compartment paper; 2023C, 2024C and 2025C the same for their years. T2-2022 is Term II of 2022 and T2-2022C its compartment paper.')
+    w('- **2022 is Term II only:** 40 marks, six questions, no notice, and ten of the texts and tasks below. Its counts are small for that reason.')
+    w('- **Marks:** a short answer is 2 marks in every year. A long answer is 5 marks, 4 in 2022. A notice, invitation or reply is 4 marks from 2024, 5 in 2023 (invitations and replies 3 in 2022). The patterns are the same.')
+    w('- **Two texts of 2022 are not in the 2026-27 syllabus** (Should Wizard Hit Mommy? and Evans Tries an O-level). They are left out of the table of all questions and stand in a part of their own at the end.')
     w('')
+    ny = len(YEARS)
+
+    def total_table(sec):
+        w('| Skill | ' + ' | '.join(YNAME[y] for y in YEARS) + ' | Total |')
+        w('|---|' + '---|' * (ny + 1))
+        tot = defaultdict(int)
+        for sk in SKILLS:
+            n = [by.get(f'{sec}-{sk}-{y}', {}).get('questions', 0) for y in YEARS]
+            if sum(n):
+                w(f'| {sk} | ' + ' | '.join(str(a) if a else '' for a in n) + f' | {sum(n)} |')
+            for y, a in zip(YEARS, n):
+                tot[y] += a
+        w('| **All** | ' + ' | '.join(str(tot[y]) if tot[y] else '' for y in YEARS) + f' | {sum(tot.values())} |')
+        w('')
+        w('<details><summary>The questions behind these counts</summary>')
+        w('')
+        for sk in SKILLS:
+            for y in YEARS:
+                o = by.get(f'{sec}-{sk}-{y}')
+                if o:
+                    w(f"- `{o['key']}` = {o['questions']}: {o['question_ids']}")
+        w('')
+        w('</details>')
+        w('')
+
     w('## All questions by skill')
     w('')
-    w('| Skill | ' + ' | '.join(YNAME[y] for y in YEARS) + ' | Total |')
-    w('|---|' + '---|' * 5)
-    tot = defaultdict(int)
-    for sk in SKILLS:
-        n = [by.get(f'T-{sk}-{y}', {}).get('questions', 0) for y in YEARS]
-        if sum(n):
-            w(f'| {sk} | ' + ' | '.join(str(a) if a else '' for a in n) + f' | {sum(n)} |')
-        for y, a in zip(YEARS, n):
-            tot[y] += a
-    w('| **All** | ' + ' | '.join(str(tot[y]) for y in YEARS) + f' | {sum(tot.values())} |')
-    w('')
-    w('<details><summary>The questions behind these counts</summary>')
-    w('')
-    for sk in SKILLS:
-        for y in YEARS:
-            o = by.get(f'T-{sk}-{y}')
-            if o:
-                w(f"- `{o['key']}` = {o['questions']}: {o['question_ids']}")
-    w('')
-    w('</details>')
-    w('')
+    total_table('T')
 
     def skill_table(c):
         w('| Skill | ' + ' | '.join(YNAME[y] for y in YEARS) + ' | Total |')
-        w('|---|' + '---|' * 5)
+        w('|---|' + '---|' * (ny + 1))
         for sk in SKILLS:
             n = [by.get(f'A-{c}-{sk}-{y}', {}).get('questions', 0) for y in YEARS]
             if sum(n):
@@ -153,7 +174,7 @@ def md(rows, out, reg, text):
 
     def idea_table(sec, c, codes, first):
         w(f'| {first} | Skill | Asked | ' + ' | '.join(YNAME[y] for y in YEARS) + ' |')
-        w('|---|---|---|' + '---|' * 4)
+        w('|---|---|---|' + '---|' * ny)
         def total(k):
             return sum(by.get(f'{sec}-{c}-{k}-{y}', {}).get('questions', 0) for y in YEARS)
         def rank(k):
@@ -192,18 +213,16 @@ def md(rows, out, reg, text):
                     w(f"- **{reg[k]['name']}, {YNAME[y]}:** " + '; '.join(
                         o['theme'] + (f" ({o['questions']})" if o['questions'] > 1 else '') + f" [{o['question_ids'].replace(' ', ', ')}]" for o in th))
         w('')
-    w('## Literature: every text')
-    w('')
-    for c in sorted(text):
-        if not ('07' <= c <= '25') or not any(o['section'] == 'A' and o['chapter'] == c for o in out):
-            continue
+    out_of = deleted()
+
+    def literature(c):
         w(f'### {c} {text[c]}')
         w('')
         w('**Skills**')
         w('')
         skill_table(c)
+        two = {o['code'] for o in out if o['section'] == 'C' and o['chapter'] == c}
         for fmt, q in (('Ideas asked in short answers', 'short'), ('Ideas asked in long answers', 'long')):
-            two = {o['code'] for o in out if o['section'] == 'C' and o['chapter'] == c}
             codes = {o['code'] for o in out if o['section'] == 'B' and o['chapter'] == c and o['format'] == q} - two
             if codes:
                 w(f'**{fmt}**')
@@ -213,6 +232,22 @@ def md(rows, out, reg, text):
             w('**Long answers with another text**')
             w('')
             idea_table('C', c, two, 'Shared idea')
+
+    asked = [c for c in sorted(text) if c.isdigit() and int(c) >= 7 and any(o['section'] == 'A' and o['chapter'] == c for o in out)]
+    w('## Literature: every text')
+    w('')
+    for c in asked:
+        if c not in out_of:
+            literature(c)
+    if any(c in out_of for c in asked):
+        w('## Texts outside the 2026-27 syllabus')
+        w('')
+        w('Asked in 2022 and no longer prescribed. They are here for the method only and never belong in a mock or a prediction for 2027.')
+        w('')
+        total_table('X')
+        for c in asked:
+            if c in out_of:
+                literature(c)
     return '\n'.join(L).rstrip() + '\n'
 
 

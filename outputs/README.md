@@ -1,27 +1,22 @@
 # English Core (301) PYQ mining · dashboard
-*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-29T07:28:30Z · batch B10.*
+*Rewritten by eng_gate.py at every save, from the vault itself. Updated 2026-12-30T08:59:11Z · batch B11.*
 
 ## Where things stand
-- Newest vault: [ENG-VAULT-B10-20261229-0728-18932r.json](vault/ENG-VAULT-B10-20261229-0728-18932r.json) · 18932 rows in all
+- Newest vault: [ENG-VAULT-B11-20261230-0859-21006r.json](vault/ENG-VAULT-B11-20261230-0859-21006r.json) · 21006 rows in all
 - Checks: 16/16 pass
 
-Status - batch 10 · 5966 question rows saved · years closed: 2026, 2025, 2024
+Status - batch 11 · 5966 question rows saved · years closed: 2026, 2025, 2024, 2022, 2023
 
 Done
 - 2027: 1 file(s) fully mined
 - 2026: 36 file(s) fully mined
 - 2025: 42 file(s) fully mined
 - 2024: 36 file(s) fully mined
-- 2023: 18 file(s) fully mined
-- 2022: 18 file(s) fully mined
+- 2023: 36 file(s) fully mined
+- 2022: 36 file(s) fully mined
 
 Next (my work, in order)
-- Y2023 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; ENG-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2023 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2023 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2022 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; ENG-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2022 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2022 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
+- Waiting for the next year's files.
 - 2 received file(s) waiting to be mined.
 
 Optional (yours)
@@ -129,6 +124,10 @@ Optional (yours)
 - [ENG-S6-VERIFICATION.md](reports/ENG-S6-VERIFICATION.md)
 - [ENG-SKILLS.csv](reports/ENG-SKILLS.csv)
 - [ENG-SKILLS.md](reports/ENG-SKILLS.md)
+- [ENG-YEAR-2022-REPORT.md](reports/ENG-YEAR-2022-REPORT.md)
+- [ENG-YEAR-2022.xlsx](reports/ENG-YEAR-2022.xlsx)
+- [ENG-YEAR-2023-REPORT.md](reports/ENG-YEAR-2023-REPORT.md)
+- [ENG-YEAR-2023.xlsx](reports/ENG-YEAR-2023.xlsx)
 - [ENG-YEAR-2024-REPORT.md](reports/ENG-YEAR-2024-REPORT.md)
 - [ENG-YEAR-2024.xlsx](reports/ENG-YEAR-2024.xlsx)
 - [ENG-YEAR-2025-REPORT.md](reports/ENG-YEAR-2025-REPORT.md)
@@ -154,3 +153,4 @@ Optional (yours)
 - [GATE-LOG-B08.md](logs/GATE-LOG-B08.md)
 - [GATE-LOG-B09.md](logs/GATE-LOG-B09.md)
 - [GATE-LOG-B10.md](logs/GATE-LOG-B10.md)
+- [GATE-LOG-B11.md](logs/GATE-LOG-B11.md)

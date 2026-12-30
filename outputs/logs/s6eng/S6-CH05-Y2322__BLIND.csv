@@ -1,0 +1,9 @@
+instance_id,blind_code,confidence,reason
+2023-111-Q05B,EN-05-001,high,"Applies for advertised Marketing Executive post with biodata; covering letter plus bio-data points; no public issue, so not 002."
+2023-113-Q05B,EN-05-001,high,Applies for advertised Sales Manager post with resume; same covering letter and bio-data points; 'resume' is only wording.
+2023-122-Q05B,EN-05-001,high,Applies for advertised accountant post with bio-data; same points; the two possible addressees touch format only.
+2023-131-Q05A,EN-05-001,high,Applies for advertised Receptionist post with detailed biodata; covering letter plus bio-data points; no public issue.
+2023-143-Q05B,EN-05-001,high,Applies for advertised receptionist post with bio-data; covering letter plus bio-data points; no public issue.
+2023-152-Q05A,EN-05-001,high,Applies for advertised Manager post with bio-data; same covering letter and bio-data points; no public issue.
+T2-2022-131-Q04A,EN-05-001,high,Applies for advertised Dance teacher post with detailed bio-data; same points; 1+3+1 split never makes a code.
+T2-2022C-161-Q04A,EN-05-001,high,Applies for advertised teacher post with curriculum vitae; same covering letter and bio-data points; 'CV' is only wording.

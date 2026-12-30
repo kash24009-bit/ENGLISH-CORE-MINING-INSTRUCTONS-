@@ -1,0 +1,11 @@
+instance_id,blind_code,confidence,reason
+2023-111-Q01-i,EN-01-009,high,"Blank follows ""as"": options are causes; key gives the reason the gulls fly short distances. EN-01-001 not close."
+2023-111-Q01-vii,EN-01-023,medium,"Asks for a person's worry, which this code names. EN-01-002 close, since the passage states it."
+2023-121-Q01-iii,EN-01-002,medium,"Two responses a passage states, sharing one mark. EN-01-023 close, since accepted answers are feelings."
+2023-141-Q01-ii,EN-01-002,high,Which resources the passage names; two stated facts share the mark. No other code close.
+2023-141-Q01-ix,EN-01-020,high,"""In order to"" asks what the writer uses the example for: purpose. No other code close."
+2023-151-Q01-v,EN-01-002,high,"Completes a sentence with an effect the passage states; EN-01-019 ruled out, nothing concluded from quoted words."
+T2-2022-111-Q01-9,EN-01-007,high,"Find the passage word for a given meaning, one mark."
+T2-2022-121-Q01-viii,EN-01-007,high,"Find the passage word for a given meaning, one mark."
+T2-2022-141-Q01-ii,EN-01-007,high,Asks what a phrase of the passage means; key explains the words. EN-01-002 second.
+T2-2022-153-Q01-ii,EN-01-007,high,Asks what a phrase of the passage means; key explains the words. EN-01-002 second.

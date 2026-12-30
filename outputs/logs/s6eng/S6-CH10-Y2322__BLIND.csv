@@ -1,0 +1,9 @@
+instance_id,blind_code,confidence,reason
+2023-121-Q09B-i,EN-10-034,high,"Sentence completed after ""because"": picks the reason for a wish. EN-10-006 (person) further off."
+2023-121-Q09B-ii,EN-10-036,high,Word analogy completed with one word of the extract.
+2023-121-Q10-e,EN-10-027,high,"Rattrap as metaphor: world a trap, material things its baits."
+2023-131-Q10-b,EN-10-023,high,Why the ironmaster invited him: mistaken for old regimental comrade; Christmas time also accepted.
+2023C-1C1-Q09B-v,EN-10-015,high,"Textual clue proving a named quality (sympathetic): evidence line. EN-10-012 rejected, since the quality is given."
+T2-2022-132-Q05-i,EN-10-040,high,"Surprise at crofter's welcome: world never kind, sour faces. EN-10-019 asks why the crofter welcomed him."
+T2-2022-133-Q05-i,EN-10-038,high,"Gift (0.5) and its significance (0.5), same points as skeleton."
+T2-2022-141-Q05-i,EN-10-027,high,Metaphor as the peddler explains it; both half-mark points are in the skeleton.

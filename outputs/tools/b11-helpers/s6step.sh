@@ -4,6 +4,7 @@
 #   s6step.sh wait <cc>      waits for the sort reader's mark work/<unit>__READY, then does commit and prints its new codes
 #   s6step.sh commit <cc>    checks, gate commit, coverage, blind sample, close pairs
 #   s6step.sh compare <cc>   blind codes against the decisions, and the close pairs still to rule (nothing saved)
+#   s6step.sh finish <cc>    compare, then prove at once when nothing disagrees and no pair is open
 #   s6step.sh prove <cc>     blind compare, proof file, checkpoint "blind k of m"
 set -o pipefail
 CC=$2; U=S6-CH$CC-Y2322
@@ -63,5 +64,9 @@ prove)
   python3 $T/check_s6.py compare $U && python3 $T/check_s6.py proof $U && \
   $G checkpoint --message "$U proved: $(grep -o 'blind [0-9]* of [0-9]*' $L/${U}__PROOF.md | head -1)" | grep -iE 'PASS|FAIL|REFUS|push|error' | head -8
   ;;
-*) sed -n 2,9p "$0";;
+finish)
+  O=$("$0" compare $CC); echo "$O"
+  if echo "$O" | grep -q 'disagree 0 ' && echo "$O" | grep -q '^0 pair(s) to rule'; then "$0" prove $CC; else echo "NOT PROVED: a ruling is needed"; exit 4; fi
+  ;;
+*) sed -n 2,10p "$0";;
 esac

@@ -1,0 +1,9 @@
+instance_id,blind_code,confidence,reason
+2023-121-Q07B-i,EN-18-006,high,Asks sentiment; every option is a feeling; stem never says tone. Close: EN-18-011 tone.
+2023-121-Q07B-iv,EN-18-036,high,"Analogy whose answer is a device name, so name the device (S21c). Close: EN-18-035 word analogy."
+2023-121-Q07B-v,EN-18-007,high,"Two statements checked against the extract, which hold (S18). Not assertion-reason, EN-18-004."
+2023-121-Q07B-vi,EN-18-016,high,Asks only what quoted words imply; nothing else named to conclude.
+2023-141-Q07A-iv,EN-18-034,high,"Picks where the stand is, a stated fact. Close: EN-18-015, but no quoted words or condition asked."
+2023-141-Q07A-v,EN-18-017,medium,"One-mark written item on owners' expectations, a wish (S21b). Close: EN-18-033 fact, which excludes wishes."
+2023-151-Q12B,EN-18-039,high,"Long answer, this poem alone, two contrasting worlds; village and city points match. EN-18-032 needs Lost Spring."
+2023-152-Q10-b,EN-18-028,high,"Polished traffic: what it refers to, half; what it reveals of city people, half. Not contrast, EN-18-027."

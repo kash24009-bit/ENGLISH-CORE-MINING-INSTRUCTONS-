@@ -1,0 +1,9 @@
+instance_id,blind_code,confidence,reason
+2023-111-Q09A-i,EN-12-008,medium,"Asks how; key is the staff list the extract states. EN-12-012 close, but options are not lines of the extract."
+2023-111-Q09A-ii,EN-12-036,high,Complete the analogy with one word from the extract.
+2023-111-Q09A-iv,EN-12-005,high,Asks what the quoted word pancake means in the extract; nothing else named.
+2023-111-Q09A-v,EN-12-009,high,Options are statements to check; pick the one that is true (S18). EN-12-008 less close.
+2023-111-Q09A-vi,EN-12-015,high,Question itself names irony; key gives the clash of make-up that makes people hideous.
+2023-111-Q13B,EN-12-037,high,"Long answer, any three instances of gentle humour about foibles; same content points."
+2023-131-Q09B-i,EN-12-010,high,"Completes 'because': the reason the audience were dazed, multiple choice."
+2023-131-Q09B-vi,EN-12-017,high,"Explain a quoted phrase, nothing else named. EN-12-020 close, but only the words are asked about."

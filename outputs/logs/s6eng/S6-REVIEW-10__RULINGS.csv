@@ -1,0 +1,115 @@
+kind,code_a,code_b,rows,ruling,reason
+new,EN-21-035,EN-21-030,2023-131-Q13B,merge,"E4, S16 and ENG-10 3.1: every printed point (mission against the prophecy, ban, neglect, marriage, British officer and bribe, taxes, dismissals) stands on the lists of EN-21-030; one answer earns three points in all three rows; EN-21-035 is ALIAS of EN-21-030, whose text now takes the mission"
+new,EN-21-036,EN-21-019,2023-113-Q11-a,keep,"S2: another person, the shopkeeper, and his motive; the points on the gift earn nothing here"
+new,EN-21-037,EN-21-017,2023-121-Q11-b,keep,"S2: a view on self-defence; the hour of the bull and the wooden tiger, the points of EN-21-017, are not printed"
+new,EN-21-038,EN-21-022,2023-123-Q11-b,reword,"S26 (a): refusal and bribe are two of five points, the ban, the marriage and the taxes earn nothing on the rings; no merge. Family now FAM-21-10, with the long answer on the same acts (S2)"
+new,EN-21-039,EN-21-015,2023-132-Q11-a,reword,"S24 (a): who he is stands on no other code, so a code of its own, and the name now says both halves; family now FAM-21-08, since the second half is the prophecy"
+new,EN-21-040,EN-21-021,2023-141-Q11-c,keep,"S2: a lesson for the reader (no cruelty, duty before self) against a fault of the king"
+new,EN-21-041,EN-21-028,2023-152-Q11-b,keep,S2: what is foretold against the infant who speaks; no point in common
+new,EN-21-042,EN-21-022,2023-153-Q11-b,keep,"S2: another person, the duraisani, and what she does; the story of the bribe earns nothing here"
+new,EN-22-031,EN-22-023,2023-121-Q11-a,keep,S2: what Gondwana was like (any two features) against why it broke up; no point in common
+new,EN-22-032,EN-22-026,2023-122-Q11-a,keep,"S24 (a): the ice that stops the ship stands nowhere else, and the walk is only the captain's order here; the name says both halves"
+new,EN-22-033,EN-22-025,2023-131-Q11-a,keep,S2: relief and wonder are printed on no other list
+new,EN-22-034,EN-22-030,2023-132-Q11-b,keep,S2: a short and a long answer never share a code; one family
+new,EN-23-030,EN-23-017,2023-143-Q11-c,keep,S26 (a): traitor and arrest earn the mark in one row of EN-23-017 only (the unfinished report); the dilemma earns nothing here; same family
+new,EN-23-031,EN-23-017,2023C-1C3-Q11-c,keep,"S2: another event, the man seen in the sea and the run to him"
+new,EN-24-029,EN-24-034,2023-111-Q08B-i 2023-141-Q08B-iii,keep,"E8: MCQ and written stay apart, one family; both rows ask a stated fact, the numbered list read by its stem (S22 a)"
+new,EN-24-030,EN-24-009,2023-121-Q08B-iii,keep,"E8: MCQ and written stay apart, one family; S1 line 13"
+new,EN-24-031,EN-24-005,2023-131-Q08B-ii,keep,S1 line 5 comes before line 8: the question says tone
+new,EN-24-032,EN-24-004,2023-131-Q08B-iii,reword,"S24 (b): in order to, so purpose; the only purpose code of the text; asks_you_to and skeleton now part it from words that tell the listener something"
+new,EN-24-033,EN-24-004,2023C-1C1-Q08B-iv,keep,S1 line 6: a title for the whole extract; no other code of the text holds it
+new,EN-24-034,EN-24-029,2023C-1C1-Q08B-ii,keep,"E8: written partner of the MCQ code, one family; what interests him is stated in the lines"
+new,EN-24-035,EN-24-016,2023-111-Q11-b,keep,"S26 (a): only the open gate is on both lists; no anger, the warning about the apples and the jokes earn nothing as openness"
+new,EN-24-036,EN-24-016,T2-2022-113-Q05-v T2-2022C-161-Q05-v,reword,"S26 (a): see list 6; both rows are one question; the border is said plainly, and the skill is incident by S23 (c)"
+new,EN-24-037,EN-24-017,2023-132-Q11-c,keep,"S2: one episode, the nickname (sporting, unaffected, it fits); no point in common with the full house or the bees"
+new,EN-24-038,EN-24-028,2023-153-Q11-c,keep,S2: short against long; same family; the points here are the likeness Mr Lamb claims
+new,EN-24-039,EN-24-019,T2-2022-111-Q05-v,keep,S24 (a): who he is and how Derry gets in; EN-24-019 holds only why he goes in; the name says both halves
+new,EN-24-040,EN-24-013,T2-2022-142-Q05-v,keep,S24 (a): Derry's change is one half only; what Mr Lamb gains stands nowhere else; the name says both
+new,EN-24-041,EN-24-028,T2-2022-152-Q06-iii,keep,S2 and S3: the title and appearances that deceive; two of eleven points touch the comparison
+new,EN-25-035,EN-25-005,2023-151-Q08B-iii,keep,S18: two full statements to be checked have a code of their own
+new,EN-25-036,EN-25-012,2023-151-Q08B-iv,keep,"E8: MCQ partner of the written word code, one family"
+new,EN-25-037,EN-25-023,2023-122-Q11-c 2023-133-Q11-a,keep,"S24 (a): the warning is the idea in both rows, its effect the second half in one; EN-25-023 rewards what kind of person Judewin is"
+new,EN-25-038,EN-25-016,2023C-1C1-Q11-b,keep,"S2 and S3: how the two girls differ, so comparison; not submitting and struggling stand on both lists, hiding and kicking earn nothing here, Judewin's giving up nothing there (S26 a)"
+changed,EN-21-022,EN-21-042,,reword,"The name fitted 2026 and 2023-143 but not 2023-122, how the throne is saved; it now fits all three; text and trap right"
+changed,EN-21-023,EN-21-024,,reword,The name spoke only of hiding the shot; 2023-112 asks whether he killed the tiger and 2025-152 what the hunters see; the new name fits all four rows
+changed,EN-21-025,EN-21-026,,reword,"See list 1: the name, not the row"
+changed,EN-21-030,EN-21-035,,reword,"Takes in EN-21-035: name, asks_you_to and skeleton now hold the mission and what he does for it; every point of the 2025 and 2023 rows kept; trap from paper 131"
+changed,EN-22-018,EN-22-019,,reword,See list 3
+changed,EN-22-028,EN-22-030,,reword,See list 4: the border to the geological history was said on one side only; skeleton right
+changed,EN-22-030,EN-22-028,,keep,"Gondwana, folds and drift (2025) and glaciers and ecosystem (2023) each have a row; both questions fit the text"
+changed,EN-23-004,EN-23-006,,keep,Physical states stand among the options of 2023-131; the text fits all seven rows
+changed,EN-23-016,EN-23-015,,keep,See list 5
+changed,EN-23-022,EN-23-020,,keep,The discovery and the distrust of German doctors are printed in 2023-151; the rest is from 2025
+changed,EN-23-025,EN-23-026,,keep,"Saviour (2026 compartment, 2023-151), dilemma and difficulties each have rows; the three traps are in schemes and stems"
+changed,EN-24-005,EN-24-031,,reword,See list 6: the skeleton asked for a word where some options are phrases; traps right
+changed,EN-24-006,EN-24-029,,keep,S18: one true statement (2024) and two statements to judge (2023) both in the text
+changed,EN-24-007,EN-24-032,,keep,"Refers to, tells the listener, means and the opposite word each have a row; the border to purpose now stands in EN-24-032"
+changed,EN-24-008,EN-24-007,,keep,"Quoted line (2023-111, sample paper) and blank (2025, 2023-141) each have rows; trap in the scheme"
+changed,EN-24-009,EN-24-034,,keep,"Why and because, with and without a blank, each have rows; trap right"
+changed,EN-24-013,EN-24-012,,reword,"S16: two printed points of 2023-152 were missing, wanting to find out more about life and helping with the crab apples; nothing dropped"
+changed,EN-24-014,EN-24-020,,keep,The warnings and the fear that he might feel bad are printed in 2023-133; the 2026 points unchanged
+changed,EN-24-015,EN-24-012,,keep,"Talk (2025) and ways (2022) both in the text; his positive, unusual view earns the mark in both"
+changed,EN-24-016,EN-24-036,,keep,"Curtains (2025), open gate and calm at Derry's entry (2022) each have a row; welcoming company earns the mark in all three"
+changed,EN-24-017,EN-24-037,,keep,Full house (2025) and singing bees (2022); optimism earns in both; the split of 2022 is a trap
+changed,EN-24-019,EN-24-035,,keep,"Why he came, why he is startled and the half on Mr Lamb's reaction each have rows; all printed points there"
+changed,EN-24-020,EN-24-019,,reword,"The name fitted those who shun people, not T2-2022-131 and 132, which ask what makes him self-conscious; it now names shame and withdrawal; text right"
+changed,EN-24-027,EN-24-026,,keep,"Wise and experienced (2025), symbol of optimism (2023); Mr Lamb alone in both"
+changed,EN-24-028,EN-24-022,,keep,The comparison (2025) and both characters under loneliness (2022) are served by the two parts; both traps right
+changed,EN-25-004,EN-25-035,,keep,"Only a trap was added, and it is in the stem and key of 2023, paper 111 (S22 a)"
+changed,EN-25-005,EN-25-035,,keep,"Speaker, stated view and what someone realises each have rows; trap right"
+changed,EN-25-006,EN-25-010,,keep,"Why, reason and as: both rows ask the cause; the trap is in the options"
+changed,EN-25-016,EN-25-017,,keep,Slipping away unnoticed is printed in 2023-123; the rest unchanged
+changed,EN-25-018,EN-25-016,,reword,See list 7
+changed,EN-25-021,EN-25-020,,keep,"By rule and regimented, with the other order of the bells, are printed in 2023-131; the trap names both papers"
+changed,EN-25-031,EN-25-033,,keep,"Marked for life and dignity for the community are printed in 2023; both rows name the fight, so not the prejudices alone"
+lookalike,EN-21-018,EN-21-039,1 and 1 rows,keep,S2: how the toy kills him against who he is and why he is so called; the name of EN-21-039 is changed too
+lookalike,EN-24-004,EN-24-032,4 and 1 rows,keep,"S1 lines 7 and 10, S24 (b): what the words tell against what they are used for; EN-24-032 says so now"
+lookalike,EN-24-012,EN-24-015,3 and 2 rows,keep,S2: the aim of Mr Lamb for Derry against what strikes Derry in him
+lookalike,EN-24-029,EN-24-030,2 and 1 rows,keep,S1 lines 14 and 13: stated fact against cause
+lookalike,EN-24-031,EN-24-032,1 and 1 rows,keep,S1 lines 5 and 10: tone against purpose
+row,EN-21-022,EN-21-038,2023-122-Q11-b,keep,S2: the bribe and the fifty rings are the whole key; the danger to the throne is the danger the rings end
+row,EN-21-023,EN-21-018,2023-112-Q11-a,keep,"S2: fainted, killed by a hunter: the account that serves the other three rows; no and the reason half a mark each"
+row,EN-21-025,EN-21-038,2023-142-Q11-b,keep,See list 1
+row,EN-21-035,EN-21-030,2023-131-Q13B,merge,See the new line: the row goes to EN-21-030 with the merge
+row,EN-22-028,EN-22-030,2023-141-Q13A,keep,"S2: the first three points (new respect for the planet, small changes, global warming is real) are those of the wake-up call; none on Gondwana or drift"
+row,EN-22-030,EN-22-028,2023C-1C1-Q13B,keep,"S2: past, present and future are what the question names; folds, shields, ice cores and evolution stand on the list of 2025-123"
+row,EN-23-004,EN-23-006,2023-131-Q08A-iii,keep,"S14: a cause is asked, but every option is a feeling or a state, and the key is a feeling"
+row,EN-23-009,EN-23-010,2023-131-Q08A-i,keep,"S9: apprehensive of with a blank, keyed by what she fears (arrest, discovery): reason"
+row,EN-23-016,EN-23-015,2023-131-Q11-b,keep,See list 5
+row,EN-23-025,EN-23-026,2023-151-Q13B,keep,"S2: conflict of duty, risk, report to the General, escape; education and ethics are not printed"
+row,EN-24-008,EN-24-007,2023-111-Q08B-iv,keep,"S21 (a): explain the statement, accepted answers mostly a wish or fear of his (no pity, scared, afraid of his scar)"
+row,EN-24-009,EN-24-008,2023-111-Q08B-iii,keep,"S9: afraid of with a blank, keyed by what causes the fear (his burnt face): reason"
+row,EN-24-013,EN-24-012,2023-113-Q11-c,keep,S2: the change in Derry is the answer (outlook transformed); the influence of Mr Lamb is its cause
+row,EN-24-015,EN-24-016,T2-2022C-163-Q05-v,keep,"S2: what surprises Derry in him, his attitude first; welcoming is one of five points"
+row,EN-24-016,EN-24-036,T2-2022-133-Q05-v,keep,S2: why the gate is open: he loves company and welcomes everyone; see list 6
+row,EN-24-016,EN-24-035,T2-2022C-162-Q05-v,keep,"S2: why he does not mind the entry: welcoming, wants someone to talk to; what he does for Derry is not asked"
+row,EN-24-017,EN-24-018,T2-2022-141-Q05-v,keep,"S2: a trait read from his words, optimistic, positive; the weeds rest on the oneness of all life"
+row,EN-24-019,EN-24-035,T2-2022-112-Q05-v,keep,"S24 (a): why Derry comes in is the older idea and the first half; the reaction is the second half, in the skeleton"
+row,EN-24-020,EN-24-024,T2-2022-121-Q05-v,keep,"S2: withdrawn, bitter, away from everyone: the effects of his scar; EN-24-024 is a long answer"
+row,EN-24-027,EN-24-026,2023-151-Q13A,keep,"S2: Mr Lamb alone, with examples; no general points on optimism, as the speeches print"
+row,EN-24-028,EN-24-022,T2-2022-121-Q06-iii,keep,"S2: both characters side by side, neither changing the other; loneliness is the likeness"
+row,EN-24-032,EN-24-007,2023-131-Q08B-iii,keep,S24 (b): in order to; see list 6
+row,EN-25-005,EN-25-004,2023-111-Q08A-iv,keep,"S1 line 14: a view the lines state (study leads to progress); options are views, not feelings, as 2025-121-Q08A-iv"
+row,EN-25-006,EN-25-005,2023-151-Q08B-ii,keep,"S1 line 13: as she ___, keyed by why she is slow"
+row,EN-25-018,EN-25-016,2023C-1C2-Q11-b,keep,"S2: what short hair means in her culture, shame; the words of the mother stand on the list of 2024C-1S2"
+row,EN-25-038,EN-25-023,2023C-1C1-Q11-b,keep,"S3: comparison; four of five points are on Zitkala-Sa, none of them on EN-25-023"
+list,EN-21-025,EN-21-026,2023-142-Q11-b,reword,"(1) The name. S2: no tigers left and the target hard to meet are the first points of the 2025 answer, so the row asks for a part of it; the name now speaks of the tiger shortage behind the marriage and fits all four rows"
+list,EN-21-035,EN-21-030,2023-131-Q13B,merge,(2) Yes for this one: see the new line
+list,EN-21-036 EN-21-037 EN-21-040 EN-21-041 EN-21-042,EN-21-019 EN-21-017 EN-21-021 EN-21-028 EN-21-022,2023-113-Q11-a 2023-121-Q11-b 2023-141-Q11-c 2023-152-Q11-b 2023-153-Q11-b,keep,"(2) No: none prints a point of the nearest old code, so no prepared answer there earns the mark (S16)"
+list,EN-21-038,EN-21-022 EN-21-035,2023-123-Q11-b,keep,"(2) S26 (a) against the rings: two of five points. S2 against the long answer: never one code, but one family, so EN-21-038 joins FAM-21-10"
+list,EN-21-039,EN-21-035,2023-132-Q11-a,reword,"(2) Short against long, and half the mark is who he is: own code; name and family changed"
+list,EN-22-018,EN-22-019,2023-123-Q11-c 2023-152-Q11-c 2023-151-Q11-c,reword,"(3) The skeleton gave only the limited giving back; now also that Green was tired of taking celebrities and the retired rich. asks_you_to says aim, features or value. EN-22-019 stays apart: eleven of the fourteen rows do not print the celebrities (S26 a)"
+list,EN-22-028,EN-22-030,2023-141-Q13A 2023C-1C1-Q13B,reword,"(4) The point stays in both: schemes of both codes print it (2025-121, 2023-141; 2025-123). The question decides: past, present and future or geological history asked for goes to EN-22-030, enlightening or awakening to EN-22-028, whose asks_you_to now shuts out the history"
+list,EN-23-016,EN-23-015,2025-113-Q11-iii 2023-131-Q11-b,keep,"(5) Right by S24 (c): one portrait of the father, farsighted and serious, earns the mark in both; both lists are printed and the name takes from each"
+list,EN-23-017,EN-23-030,2023-143-Q11-c 2026-151-Q11-ii,keep,(5) S26 (a): being seen as a traitor or arrested is a point of one row of EN-23-017; treat him or hand him over earns nothing as a risk
+list,EN-24-016,EN-24-036,T2-2022-133-Q05-v T2-2022C-162-Q05-v 2025-112-Q11-iii T2-2022-113-Q05-v T2-2022C-161-Q05-v,reword,"(6) Keep apart, S26 (a): the open gate and welcome would pass in all five by count, but books, bees, toffees and weeds are ways out of loneliness, not openness; EN-24-036 now sends why the gate is open to EN-24-016"
+list,EN-24-005,EN-24-031,2023-131-Q08B-i 2023-111-Q08B-ii,reword,"(6) Place right: S1 line 8 and S22 (c), an attitude towards a thing is character whatever the options are, and nobody asks for a tone; the skeleton now takes a phrase"
+list,EN-24-032,EN-24-007,2023-131-Q08B-iii 2025C-1S1-Q08A-iv,reword,"(6) Two demands, and MCQ against written: used in order to (S24 b) against the message the words convey (S1 line 7); EN-24-032 says so"
+list,EN-25-018,EN-25-017,2023C-1C3-Q11-b 2024C-1S2-Q11-i,reword,(7) asks_you_to now has why she resists: two rows ask it and both rest on what the mother taught; not what breaks her spirit stays
+list,EN-25-011,EN-25-004,2023-111-Q08A-iii,reword,"(7) S14: how a community is treated is a situation, not a quality of the group: inference; the text says so now"
+list,EN-23-014,EN-23-013,2023-131-Q08A-iv,keep,"(8) The only analogy of 2023 in these chapters, answered by a plain word: S7 (a), so its own code; S21 (c) does not apply"
+list,EN-24-031,EN-24-005,2023-131-Q08B-ii 2023-131-Q08B-i,keep,(8) The only tone row: the word tone is in the question. The attitude row beside it is character (S22 c)
+sweep,EN-22-029,EN-22-028,2023-111-Q12B 2023-113-Q13A,reword,S16: growing pollution and harm to creatures small and big are printed in 2023 and were missing; rows right
+sweep,EN-24-036,EN-24-016,T2-2022-113-Q05-v T2-2022C-161-Q05-v,reword,"S23 (c): several things he does, so skill incident, not character"
+sweep,EN-24-005,EN-24-009,2023-111-Q08B-ii,keep,"What people feel about him, options feelings: character (S1 line 8); no cause is asked"
+sweep,EN-23-006,EN-23-004,2023-131-Q08A-ii,keep,"S14 read: because, and the options are events, not feelings: reason"

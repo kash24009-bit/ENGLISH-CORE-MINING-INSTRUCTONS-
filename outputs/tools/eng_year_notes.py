@@ -63,13 +63,14 @@ def main():
             w(f"- **Literature ideas asked in {nm} answers that another year also asked:** {len(back)} ideas, {n} of the year's {len(q)} {nm} answers: "
               + '; '.join(f"{reg[c]['name']} {c} (" + ' '.join(by[c][y]) + ' with ' + ' '.join(i for z in others for i in by[c][z]) + ')' for c in back) + '.')
         sk = Counter(r['skill'] for r in ext).most_common(4)
-        w(f"- **What the extracts test most:** " + '; '.join(f"{k} {n} of {len(ext)} ({ids(r for r in ext if r['skill'] == k)})" for k, n in sk) + '.')
+        w(f"- **What the extracts test most:** " + ('; '.join(f"{k} {n} of {len(ext)} ({ids(r for r in ext if r['skill'] == k)})" for k, n in sk)
+          or 'no extract was set in this year') + '.')
         ar = [r for r in rs if r['qt'] == 'AR']
-        tf = [r for r in rs if reg[r['code']]['name'].lower().find('true or false') >= 0]
+        tf = [r for r in rs if re.search(r'true(,| or) false', reg[r['code']]['name'].lower())]
         w(f"- **Assertion-reason items:** {len(ar)}" + (f" ({ids(ar)})" if ar else '') + f". **True or False items:** {len(tf)}" + (f" ({ids(tf)})" if tf else '') + '.')
         two = [r for r in laq if len(r['texts']) > 1]
         app = [r for r in laq if r['skill'] == 'application']
-        w(f"- **Long answers:** {len(two)} of {len(laq)} set two or more texts side by side ({ids(two)}); those that ask for advice, a speech or an article "
+        w(f"- **Long answers:** {len(two)} of {len(laq)} set two or more texts side by side" + (f" ({ids(two)})" if two else '') + f"; those that ask for advice, a speech or an article "
           f"drawn from one text: {len(app)}" + (f" ({ids(app)})" if app else '') + '.')
         sp = sorted(c for c in codes if '2027' in by[c])
         allsp = [c for c in by if '2027' in by[c]]

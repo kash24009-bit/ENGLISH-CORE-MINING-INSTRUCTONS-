@@ -228,7 +228,7 @@ CHECKS = [('every row is coded to a VERIFIED code', c_verified), ("every shuffle
 
 
 REVIEWS = {1: '01 to 05', 2: '06 to 10', 3: '11 to 15', 4: '16 to 20', 5: '21 to 25'}   # last week's parts
-for _n in (6, 7, 8, 9):                                      # the parts of 2023 and 2022, chapters from their first line
+for _n in range(6, 12):                                      # the parts of 2023 and 2022, chapters from their first line
     _p = os.path.join(LOG, f'S6-REVIEW-{_n}__RULINGS.csv')
     if os.path.exists(_p):
         _c = sorted({x[3:5] for r in csv.DictReader(open(_p, encoding='utf-8')) for x in (r['code_a'], r['code_b']) if x.startswith('EN-')})

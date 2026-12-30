@@ -176,3 +176,10 @@ Every line below was written by eng_gate.py from the data, never typed.
 ## 2026-12-30T06:05:09Z | checkpoint | S6-CH15-Y2322 proved: blind 7 of 8
 - validate: 16/16 checks pass
 - pack: ENG-VAULT-B11-20261230-0605-20308r.json
+
+## 2026-12-30T06:08:27Z | S6-CH16-Y2322 | OTHER | GATE PASS
+- part files: CLASSIFY 60
+- merged 60 row(s) into j/CLASSIFY.csv · now 5485
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: ENG-VAULT-B11-20261230-0608-20370r.json
